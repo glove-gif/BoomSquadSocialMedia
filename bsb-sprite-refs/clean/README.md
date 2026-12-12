@@ -1,0 +1,1221 @@
+# Cleaned sprites (Dec 12 2026)
+
+Made with `bsb-sprite-refs/tools/clean_sprite.py` after Aaron's Dec 11 2026 report (stray lines beside sprites, noisy outlines). Use ONLY these sprites (or the Drive folder "Sprites - CLEAN", same files).
+
+- Top level: cleaned copies of Drive "BSB Sprites" (same file names).
+- `social/<subfolder>/`: cleaned copies of Drive "Images for social media" (`root` = files directly in that folder).
+- Only sprites that PASS the quality checker are stored here. Each was also rendered on mid-blue and black with 3x edge zooms for review.
+
+Totals: 1145 cleaned and passing, 55 FAIL (not stored, do not use), 87 skipped (whole sprite sheets, not single sprites).
+
+Not cleaned yet (this run): the rest of "Images for social media" (about 2,900 more files: BSB Sprites 8-frame Hero/Civilian folders, retired/backup folders, older root files), and the civilian variants in Drive "BSB Sprites" (scoutciv, gavelciv, ratchetciv, baboomciv, busterciv). Run them through clean_sprite.py before use.
+
+## FAIL: do not use
+
+| Sprite | Why |
+|---|---|
+| bsb/air-blastcaptain-bsb-1_SYNC-2026-11-23.png | stroke_width |
+| bsb/air-blastcaptain-bsb-3_SYNC-2026-11-23.png | stroke_width |
+| bsb/air-blastcaptainciv-bsb-2_SYNC-2026-11-23.png | stroke_width |
+| bsb/air-blastcaptainciv-bsb_SYNC-2026-11-23.png | stroke_width |
+| bsb/air-buster-hero-bsb-3_FIXED-2026-11-22.png | stroke_width |
+| bsb/atk-nobots-bsb-3.png | gray_fringe |
+| bsb/atk-speedbots-bsb-0.png | gray_fringe |
+| bsb/atk-speedbots-bsb-1.png | stroke_width |
+| bsb/base-baboom-hero-bsb-3_FIXED-2026-11-22.png | stroke_width |
+| bsb/base-bebot-bsb-0_FIXED-2026-11-22.png | stroke_width |
+| bsb/base-bebot-bsb-1_FIXED-2026-11-22.png | stroke_width |
+| bsb/base-bebot-bsb-2_SYNC-2026-11-23.png | stroke_width |
+| bsb/base-nobots-bsb-3.png | gray_fringe |
+| bsb/block-bebot-bsb-2_SYNC-2026-11-23.png | stroke_width |
+| bsb/block-buster-bsb-1_SYNC-2026-11-23.png | stroke_width |
+| bsb/block-buster-bsb-3_SYNC-2026-11-23.png | stroke_width |
+| bsb/block-buster-bsb_SYNC-2026-11-23.png | stroke_width |
+| bsb/block-speedbots-bsb-3.png | gray_fringe |
+| bsb/dance-bebot-bsb-1.png | gray_fringe |
+| bsb/dance-bebot-bsb-1_SYNC-2026-11-23.png | stroke_width |
+| bsb/dance-bebot-bsb-3_FIXED-2026-11-22.png | stroke_width |
+| bsb/dance-bebot-bsb-3_SYNC-2026-11-23.png | stroke_width |
+| bsb/dance-bebot-bsb_SYNC-2026-11-23.png | stroke_width |
+| bsb/gloves-blastcaptainciv-bsb-2_SYNC-2026-11-23.png | stroke_width |
+| bsb/react-bebot-bsb-2_SYNC-2026-11-23.png | stroke_width |
+| bsb/run-baboom-hero-bsb-0_FIXED-2026-11-22.png | stroke_width |
+| bsb/run-speedbots-bsb-3.png | gray_fringe |
+| bsb/sp-baboom-bsb-0_SYNC-2026-11-23.png | stroke_width |
+| bsb/sp-baboom-hero-bsb-0_FIXED-2026-11-22.png | stroke_width |
+| bsb/sp-bebot-bsb-2_SYNC-2026-11-23.png | stroke_width |
+| bsb/sp-bebot-bsb-3_SYNC-2026-11-23.png | stroke_width |
+| bsb/sp-blastcaptain-bsb-0_SYNC-2026-11-23.png | stroke_width |
+| bsb/sp-blastcaptain-bsb-2_SYNC-2026-11-23.png | stroke_width |
+| bsb/sp-blastcaptain-bsb_SYNC-2026-11-23.png | stroke_width |
+| bsb/sp-buster-bsb-0_SYNC-2026-11-23.png | stroke_width |
+| bsb/sp-buster-bsb-2_SYNC-2026-11-23.png | stroke_width |
+| bsb/sp-buster-bsb-3_SYNC-2026-11-23.png | stroke_width |
+| bsb/sp-buster-bsb_SYNC-2026-11-23.png | stroke_width |
+| bsb/sp-buster-hero-bsb-2_FIXED-2026-11-22.png | stroke_width |
+| bsb/sp-gavel-bsb-2.png | gray_fringe |
+| bsb/sp-gavel-bsb-2_SYNC-2026-11-23.png | stroke_width |
+| bsb/sp-gavel-hero-bsb-0_FIXED-2026-11-22.png | stroke_width |
+| bsb/sp-gavel-hero-bsb-2_FIXED-2026-11-22.png | gray_fringe |
+| bsb/sp-gavel-hero-bsb-3_FIXED-2026-11-22.png | stroke_width |
+| bsb/sp-scout-bsb-2_SYNC-2026-11-23.png | stroke_width |
+| bsb/sp-scout-bsb_SYNC-2026-11-23.png | stroke_width |
+| bsb/sp-speedbots-bsb-1.png | gray_fringe |
+| bsb/sp-speedbots-bsb-2.png | gray_fringe |
+| social/BeBot/base-bebot-bsb-2.png | stroke_width |
+| social/BeBot/base-bebot-bsb-ib-2.png | stroke_width |
+| social/BeBot/block-bebot-bsb-2.png | stroke_width |
+| social/BeBot/block-bebot-bsb-ib-3.png | stroke_width |
+| social/BeBot/dance-bebot-bsb-1.png | stroke_width |
+| social/Brute/base-brute-bsb-3.png | stroke_width |
+| social/Civilian/air-baboomciv-bsb-2.png | stroke_width |
+
+Reasons: stroke_width = the white sticker stroke is uneven and could not be rebuilt without changing the art (usually a sprite with a big white effect); gray_fringe = light gray fringe left on the edge; border = art touching the crop edge; specks/fragments = loose bits left.
+
+## Cleaned (PASS)
+
+- air-baboom-bsb-0.png
+- air-baboom-bsb-0_SYNC-2026-11-23.png
+- air-baboom-bsb-1.png
+- air-baboom-bsb-1_SYNC-2026-11-23.png
+- air-baboom-bsb-2.png
+- air-baboom-bsb-2_SYNC-2026-11-23.png
+- air-baboom-bsb-3.png
+- air-baboom-bsb-3_SYNC-2026-11-23.png
+- air-baboom-bsb_SYNC-2026-11-23.png
+- air-baboom-hero-bsb-0_FIXED-2026-11-22.png
+- air-baboom-hero-bsb-1_FIXED-2026-11-22.png
+- air-baboom-hero-bsb-2_FIXED-2026-11-22.png
+- air-baboom-hero-bsb-3_FIXED-2026-11-22.png
+- air-bebot-bsb-0.png
+- air-bebot-bsb-0_FIXED-2026-11-22.png
+- air-bebot-bsb-0_SYNC-2026-11-23.png
+- air-bebot-bsb-1.png
+- air-bebot-bsb-1_FIXED-2026-11-22.png
+- air-bebot-bsb-1_SYNC-2026-11-23.png
+- air-bebot-bsb-2.png
+- air-bebot-bsb-2_FIXED-2026-11-22.png
+- air-bebot-bsb-2_SYNC-2026-11-23.png
+- air-bebot-bsb-3.png
+- air-bebot-bsb-3_FIXED-2026-11-22.png
+- air-bebot-bsb-3_SYNC-2026-11-23.png
+- air-bebot-bsb_SYNC-2026-11-23.png
+- air-blastcaptain-bsb-0.png
+- air-blastcaptain-bsb-0_SYNC-2026-11-23.png
+- air-blastcaptain-bsb-1.png
+- air-blastcaptain-bsb-2.png
+- air-blastcaptain-bsb-2_SYNC-2026-11-23.png
+- air-blastcaptain-bsb-3.png
+- air-blastcaptain-bsb_SYNC-2026-11-23.png
+- air-blastcaptainciv-bsb-0.png
+- air-blastcaptainciv-bsb-0_SYNC-2026-11-23.png
+- air-blastcaptainciv-bsb-1.png
+- air-blastcaptainciv-bsb-1_SYNC-2026-11-23.png
+- air-blastcaptainciv-bsb-2.png
+- air-blastcaptainciv-bsb-3.png
+- air-blastcaptainciv-bsb-3_SYNC-2026-11-23.png
+- air-buster-bsb-0.png
+- air-buster-bsb-0_SYNC-2026-11-23.png
+- air-buster-bsb-1.png
+- air-buster-bsb-1_SYNC-2026-11-23.png
+- air-buster-bsb-2.png
+- air-buster-bsb-2_SYNC-2026-11-23.png
+- air-buster-bsb-3.png
+- air-buster-bsb-3_SYNC-2026-11-23.png
+- air-buster-bsb_SYNC-2026-11-23.png
+- air-buster-hero-bsb-0_FIXED-2026-11-22.png
+- air-buster-hero-bsb-1_FIXED-2026-11-22.png
+- air-buster-hero-bsb-2_FIXED-2026-11-22.png
+- air-gavel-bsb-0.png
+- air-gavel-bsb-0_SYNC-2026-11-23.png
+- air-gavel-bsb-1.png
+- air-gavel-bsb-1_SYNC-2026-11-23.png
+- air-gavel-bsb-2.png
+- air-gavel-bsb-2_SYNC-2026-11-23.png
+- air-gavel-bsb-3.png
+- air-gavel-bsb-3_SYNC-2026-11-23.png
+- air-gavel-bsb_SYNC-2026-11-23.png
+- air-gavel-hero-bsb-0_FIXED-2026-11-22.png
+- air-gavel-hero-bsb-1_FIXED-2026-11-22.png
+- air-gavel-hero-bsb-2_FIXED-2026-11-22.png
+- air-gavel-hero-bsb-3_FIXED-2026-11-22.png
+- air-nobots-bsb-0.png
+- air-nobots-bsb-1.png
+- air-nobots-bsb-2.png
+- air-nobots-bsb-3.png
+- air-ratchet-bsb-0.png
+- air-ratchet-bsb-0_SYNC-2026-11-23.png
+- air-ratchet-bsb-1.png
+- air-ratchet-bsb-1_SYNC-2026-11-23.png
+- air-ratchet-bsb-2.png
+- air-ratchet-bsb-2_SYNC-2026-11-23.png
+- air-ratchet-bsb-3.png
+- air-ratchet-bsb-3_SYNC-2026-11-23.png
+- air-ratchet-bsb_SYNC-2026-11-23.png
+- air-scout-bsb-0.png
+- air-scout-bsb-0_SYNC-2026-11-23.png
+- air-scout-bsb-1.png
+- air-scout-bsb-1_SYNC-2026-11-23.png
+- air-scout-bsb-2.png
+- air-scout-bsb-2_SYNC-2026-11-23.png
+- air-scout-bsb-3.png
+- air-scout-bsb-3_SYNC-2026-11-23.png
+- air-scout-bsb_SYNC-2026-11-23.png
+- air-speedbots-bsb-0.png
+- air-speedbots-bsb-1.png
+- air-speedbots-bsb-2.png
+- air-speedbots-bsb-3.png
+- air-wreckobot-bsb-0.png
+- air-wreckobot-bsb-1.png
+- air-wreckobot-bsb-2.png
+- air-wreckobot-bsb-3.png
+- atk-baboom-bsb-0.png
+- atk-baboom-bsb-0_SYNC-2026-11-23.png
+- atk-baboom-bsb-1.png
+- atk-baboom-bsb-1_SYNC-2026-11-23.png
+- atk-baboom-bsb-2.png
+- atk-baboom-bsb-2_SYNC-2026-11-23.png
+- atk-baboom-bsb-3.png
+- atk-baboom-bsb-3_SYNC-2026-11-23.png
+- atk-baboom-bsb_SYNC-2026-11-23.png
+- atk-baboom-hero-bsb-0_FIXED-2026-11-22.png
+- atk-baboom-hero-bsb-1_FIXED-2026-11-22.png
+- atk-baboom-hero-bsb-2_FIXED-2026-11-22.png
+- atk-baboom-hero-bsb-3_FIXED-2026-11-22.png
+- atk-blastcaptain-bsb-0.png
+- atk-blastcaptain-bsb-0_SYNC-2026-11-23.png
+- atk-blastcaptain-bsb-1.png
+- atk-blastcaptain-bsb-1_SYNC-2026-11-23.png
+- atk-blastcaptain-bsb-2.png
+- atk-blastcaptain-bsb-2_SYNC-2026-11-23.png
+- atk-blastcaptain-bsb-3.png
+- atk-blastcaptain-bsb-3_SYNC-2026-11-23.png
+- atk-blastcaptain-bsb_SYNC-2026-11-23.png
+- atk-blastcaptainciv-bsb-0.png
+- atk-blastcaptainciv-bsb-0_SYNC-2026-11-23.png
+- atk-blastcaptainciv-bsb-1.png
+- atk-blastcaptainciv-bsb-1_SYNC-2026-11-23.png
+- atk-blastcaptainciv-bsb-2.png
+- atk-blastcaptainciv-bsb-2_SYNC-2026-11-23.png
+- atk-blastcaptainciv-bsb-3.png
+- atk-blastcaptainciv-bsb-3_SYNC-2026-11-23.png
+- atk-blastcaptainciv-bsb_SYNC-2026-11-23.png
+- atk-buster-bsb-0.png
+- atk-buster-bsb-0_SYNC-2026-11-23.png
+- atk-buster-bsb-1.png
+- atk-buster-bsb-1_SYNC-2026-11-23.png
+- atk-buster-bsb-2.png
+- atk-buster-bsb-2_SYNC-2026-11-23.png
+- atk-buster-bsb-3.png
+- atk-buster-bsb-3_SYNC-2026-11-23.png
+- atk-buster-bsb_SYNC-2026-11-23.png
+- atk-buster-hero-bsb-0_FIXED-2026-11-22.png
+- atk-buster-hero-bsb-1_FIXED-2026-11-22.png
+- atk-buster-hero-bsb-2_FIXED-2026-11-22.png
+- atk-buster-hero-bsb-3_FIXED-2026-11-22.png
+- atk-gavel-bsb-0.png
+- atk-gavel-bsb-0_SYNC-2026-11-23.png
+- atk-gavel-bsb-1.png
+- atk-gavel-bsb-1_SYNC-2026-11-23.png
+- atk-gavel-bsb-2.png
+- atk-gavel-bsb-2_SYNC-2026-11-23.png
+- atk-gavel-bsb-3.png
+- atk-gavel-bsb-3_SYNC-2026-11-23.png
+- atk-gavel-bsb_SYNC-2026-11-23.png
+- atk-gavel-hero-bsb-0_FIXED-2026-11-22.png
+- atk-gavel-hero-bsb-1_FIXED-2026-11-22.png
+- atk-gavel-hero-bsb-2_FIXED-2026-11-22.png
+- atk-gavel-hero-bsb-3_FIXED-2026-11-22.png
+- atk-nobots-bsb-0.png
+- atk-nobots-bsb-1.png
+- atk-nobots-bsb-2.png
+- atk-ratchet-bsb-0.png
+- atk-ratchet-bsb-0_SYNC-2026-11-23.png
+- atk-ratchet-bsb-1.png
+- atk-ratchet-bsb-1_SYNC-2026-11-23.png
+- atk-ratchet-bsb-2.png
+- atk-ratchet-bsb-2_SYNC-2026-11-23.png
+- atk-ratchet-bsb-3.png
+- atk-ratchet-bsb-3_SYNC-2026-11-23.png
+- atk-ratchet-bsb_SYNC-2026-11-23.png
+- atk-scout-bsb-0.png
+- atk-scout-bsb-0_SYNC-2026-11-23.png
+- atk-scout-bsb-1.png
+- atk-scout-bsb-1_SYNC-2026-11-23.png
+- atk-scout-bsb-2.png
+- atk-scout-bsb-2_SYNC-2026-11-23.png
+- atk-scout-bsb-3.png
+- atk-scout-bsb-3_SYNC-2026-11-23.png
+- atk-scout-bsb_SYNC-2026-11-23.png
+- atk-speedbots-bsb-2.png
+- atk-speedbots-bsb-3.png
+- atk-vylex-bsb-0.png
+- atk-vylex-bsb-1.png
+- atk-vylex-bsb-2.png
+- atk-vylex-bsb-3.png
+- atk-wreckobot-bsb-0.png
+- atk-wreckobot-bsb-1.png
+- atk-wreckobot-bsb-2.png
+- atk-wreckobot-bsb-3.png
+- base-baboom-bsb-0.png
+- base-baboom-bsb-0_SYNC-2026-11-23.png
+- base-baboom-bsb-1.png
+- base-baboom-bsb-1_SYNC-2026-11-23.png
+- base-baboom-bsb-2.png
+- base-baboom-bsb-2_SYNC-2026-11-23.png
+- base-baboom-bsb-3.png
+- base-baboom-bsb-3_SYNC-2026-11-23.png
+- base-baboom-bsb_SYNC-2026-11-23.png
+- base-baboom-hero-bsb-0_FIXED-2026-11-22.png
+- base-baboom-hero-bsb-1_FIXED-2026-11-22.png
+- base-baboom-hero-bsb-2_FIXED-2026-11-22.png
+- base-bebot-bsb-0.png
+- base-bebot-bsb-0_SYNC-2026-11-23.png
+- base-bebot-bsb-1.png
+- base-bebot-bsb-1_SYNC-2026-11-23.png
+- base-bebot-bsb-2.png
+- base-bebot-bsb-2_FIXED-2026-11-22.png
+- base-bebot-bsb-3.png
+- base-bebot-bsb-3_FIXED-2026-11-22.png
+- base-bebot-bsb-3_SYNC-2026-11-23.png
+- base-bebot-bsb_SYNC-2026-11-23.png
+- base-blastcaptain-bsb-0.png
+- base-blastcaptain-bsb-0_SYNC-2026-11-23.png
+- base-blastcaptain-bsb-1.png
+- base-blastcaptain-bsb-1_SYNC-2026-11-23.png
+- base-blastcaptain-bsb-2.png
+- base-blastcaptain-bsb-2_SYNC-2026-11-23.png
+- base-blastcaptain-bsb-3.png
+- base-blastcaptain-bsb-3_SYNC-2026-11-23.png
+- base-blastcaptain-bsb_SYNC-2026-11-23.png
+- base-blastcaptainciv-bsb-0.png
+- base-blastcaptainciv-bsb-0_SYNC-2026-11-23.png
+- base-blastcaptainciv-bsb-1.png
+- base-blastcaptainciv-bsb-1_SYNC-2026-11-23.png
+- base-blastcaptainciv-bsb-2.png
+- base-blastcaptainciv-bsb-2_SYNC-2026-11-23.png
+- base-blastcaptainciv-bsb-3.png
+- base-blastcaptainciv-bsb-3_SYNC-2026-11-23.png
+- base-blastcaptainciv-bsb_SYNC-2026-11-23.png
+- base-buster-bsb-0.png
+- base-buster-bsb-0_SYNC-2026-11-23.png
+- base-buster-bsb-1.png
+- base-buster-bsb-1_SYNC-2026-11-23.png
+- base-buster-bsb-2.png
+- base-buster-bsb-2_SYNC-2026-11-23.png
+- base-buster-bsb-3.png
+- base-buster-bsb-3_SYNC-2026-11-23.png
+- base-buster-bsb_SYNC-2026-11-23.png
+- base-buster-hero-bsb-0_FIXED-2026-11-22.png
+- base-buster-hero-bsb-1_FIXED-2026-11-22.png
+- base-buster-hero-bsb-2_FIXED-2026-11-22.png
+- base-buster-hero-bsb-3_FIXED-2026-11-22.png
+- base-gavel-bsb-0.png
+- base-gavel-bsb-0_SYNC-2026-11-23.png
+- base-gavel-bsb-1.png
+- base-gavel-bsb-1_SYNC-2026-11-23.png
+- base-gavel-bsb-2.png
+- base-gavel-bsb-2_SYNC-2026-11-23.png
+- base-gavel-bsb-3.png
+- base-gavel-bsb-3_SYNC-2026-11-23.png
+- base-gavel-bsb_SYNC-2026-11-23.png
+- base-gavel-hero-bsb-0_FIXED-2026-11-22.png
+- base-gavel-hero-bsb-1_FIXED-2026-11-22.png
+- base-gavel-hero-bsb-2_FIXED-2026-11-22.png
+- base-gavel-hero-bsb-3_FIXED-2026-11-22.png
+- base-nobots-bsb-0.png
+- base-nobots-bsb-1.png
+- base-nobots-bsb-2.png
+- base-ratchet-bsb-0.png
+- base-ratchet-bsb-0_SYNC-2026-11-23.png
+- base-ratchet-bsb-1.png
+- base-ratchet-bsb-1_SYNC-2026-11-23.png
+- base-ratchet-bsb-2.png
+- base-ratchet-bsb-2_SYNC-2026-11-23.png
+- base-ratchet-bsb-3.png
+- base-ratchet-bsb-3_SYNC-2026-11-23.png
+- base-ratchet-bsb_SYNC-2026-11-23.png
+- base-scout-bsb-0.png
+- base-scout-bsb-0_SYNC-2026-11-23.png
+- base-scout-bsb-1.png
+- base-scout-bsb-1_SYNC-2026-11-23.png
+- base-scout-bsb-2.png
+- base-scout-bsb-2_SYNC-2026-11-23.png
+- base-scout-bsb-3.png
+- base-scout-bsb-3_SYNC-2026-11-23.png
+- base-scout-bsb_SYNC-2026-11-23.png
+- base-speedbots-bsb-0.png
+- base-speedbots-bsb-1.png
+- base-speedbots-bsb-2.png
+- base-speedbots-bsb-3.png
+- base-vylex-bsb-0.png
+- base-vylex-bsb-1.png
+- base-vylex-bsb-2.png
+- base-vylex-bsb-3.png
+- base-wreckobot-bsb-0.png
+- base-wreckobot-bsb-1.png
+- base-wreckobot-bsb-2.png
+- base-wreckobot-bsb-3.png
+- block-baboom-bsb-0.png
+- block-baboom-bsb-0_SYNC-2026-11-23.png
+- block-baboom-bsb-1.png
+- block-baboom-bsb-1_SYNC-2026-11-23.png
+- block-baboom-bsb-2.png
+- block-baboom-bsb-2_SYNC-2026-11-23.png
+- block-baboom-bsb-3.png
+- block-baboom-bsb-3_SYNC-2026-11-23.png
+- block-baboom-bsb_SYNC-2026-11-23.png
+- block-baboom-hero-bsb-0_FIXED-2026-11-22.png
+- block-baboom-hero-bsb-1_FIXED-2026-11-22.png
+- block-baboom-hero-bsb-2_FIXED-2026-11-22.png
+- block-baboom-hero-bsb-3_FIXED-2026-11-22.png
+- block-bebot-bsb-0.png
+- block-bebot-bsb-0_FIXED-2026-11-22.png
+- block-bebot-bsb-0_SYNC-2026-11-23.png
+- block-bebot-bsb-1.png
+- block-bebot-bsb-1_FIXED-2026-11-22.png
+- block-bebot-bsb-1_SYNC-2026-11-23.png
+- block-bebot-bsb-2.png
+- block-bebot-bsb-2_FIXED-2026-11-22.png
+- block-bebot-bsb-3.png
+- block-bebot-bsb-3_FIXED-2026-11-22.png
+- block-bebot-bsb-3_SYNC-2026-11-23.png
+- block-bebot-bsb_SYNC-2026-11-23.png
+- block-blastcaptain-bsb-0.png
+- block-blastcaptain-bsb-0_SYNC-2026-11-23.png
+- block-blastcaptain-bsb-1.png
+- block-blastcaptain-bsb-1_SYNC-2026-11-23.png
+- block-blastcaptain-bsb-2.png
+- block-blastcaptain-bsb-2_SYNC-2026-11-23.png
+- block-blastcaptain-bsb-3.png
+- block-blastcaptain-bsb-3_SYNC-2026-11-23.png
+- block-blastcaptain-bsb_SYNC-2026-11-23.png
+- block-blastcaptainciv-bsb-0.png
+- block-blastcaptainciv-bsb-0_SYNC-2026-11-23.png
+- block-blastcaptainciv-bsb-1.png
+- block-blastcaptainciv-bsb-1_SYNC-2026-11-23.png
+- block-blastcaptainciv-bsb-2.png
+- block-blastcaptainciv-bsb-2_SYNC-2026-11-23.png
+- block-blastcaptainciv-bsb-3.png
+- block-blastcaptainciv-bsb-3_SYNC-2026-11-23.png
+- block-blastcaptainciv-bsb_SYNC-2026-11-23.png
+- block-buster-bsb-0.png
+- block-buster-bsb-0_SYNC-2026-11-23.png
+- block-buster-bsb-1.png
+- block-buster-bsb-2.png
+- block-buster-bsb-2_SYNC-2026-11-23.png
+- block-buster-bsb-3.png
+- block-buster-hero-bsb-0_FIXED-2026-11-22.png
+- block-buster-hero-bsb-1_FIXED-2026-11-22.png
+- block-buster-hero-bsb-2_FIXED-2026-11-22.png
+- block-buster-hero-bsb-3_FIXED-2026-11-22.png
+- block-gavel-bsb-0.png
+- block-gavel-bsb-0_SYNC-2026-11-23.png
+- block-gavel-bsb-1.png
+- block-gavel-bsb-1_SYNC-2026-11-23.png
+- block-gavel-bsb-2.png
+- block-gavel-bsb-2_SYNC-2026-11-23.png
+- block-gavel-bsb-3.png
+- block-gavel-bsb-3_SYNC-2026-11-23.png
+- block-gavel-bsb_SYNC-2026-11-23.png
+- block-gavel-hero-bsb-0_FIXED-2026-11-22.png
+- block-gavel-hero-bsb-1_FIXED-2026-11-22.png
+- block-gavel-hero-bsb-2_FIXED-2026-11-22.png
+- block-gavel-hero-bsb-3_FIXED-2026-11-22.png
+- block-nobots-bsb-0.png
+- block-nobots-bsb-1.png
+- block-nobots-bsb-2.png
+- block-nobots-bsb-3.png
+- block-ratchet-bsb-0.png
+- block-ratchet-bsb-0_SYNC-2026-11-23.png
+- block-ratchet-bsb-1.png
+- block-ratchet-bsb-1_SYNC-2026-11-23.png
+- block-ratchet-bsb-2.png
+- block-ratchet-bsb-2_SYNC-2026-11-23.png
+- block-ratchet-bsb-3.png
+- block-ratchet-bsb-3_SYNC-2026-11-23.png
+- block-ratchet-bsb_SYNC-2026-11-23.png
+- block-scout-bsb-0.png
+- block-scout-bsb-0_SYNC-2026-11-23.png
+- block-scout-bsb-1.png
+- block-scout-bsb-1_SYNC-2026-11-23.png
+- block-scout-bsb-2.png
+- block-scout-bsb-2_SYNC-2026-11-23.png
+- block-scout-bsb-3.png
+- block-scout-bsb-3_SYNC-2026-11-23.png
+- block-scout-bsb_SYNC-2026-11-23.png
+- block-speedbots-bsb-0.png
+- block-speedbots-bsb-1.png
+- block-speedbots-bsb-2.png
+- block-vylex-bsb-0.png
+- block-vylex-bsb-1.png
+- block-vylex-bsb-2.png
+- block-vylex-bsb-3.png
+- block-wreckobot-bsb-0.png
+- block-wreckobot-bsb-1.png
+- block-wreckobot-bsb-2.png
+- block-wreckobot-bsb-3.png
+- dance-baboom-bsb-0.png
+- dance-baboom-bsb-0_SYNC-2026-11-23.png
+- dance-baboom-bsb-1.png
+- dance-baboom-bsb-1_SYNC-2026-11-23.png
+- dance-baboom-bsb-2.png
+- dance-baboom-bsb-2_SYNC-2026-11-23.png
+- dance-baboom-bsb-3.png
+- dance-baboom-bsb-3_SYNC-2026-11-23.png
+- dance-baboom-bsb_SYNC-2026-11-23.png
+- dance-baboom-hero-bsb-0_FIXED-2026-11-22.png
+- dance-baboom-hero-bsb-1_FIXED-2026-11-22.png
+- dance-baboom-hero-bsb-2_FIXED-2026-11-22.png
+- dance-baboom-hero-bsb-3_FIXED-2026-11-22.png
+- dance-bebot-bsb-0.png
+- dance-bebot-bsb-0_FIXED-2026-11-22.png
+- dance-bebot-bsb-0_SYNC-2026-11-23.png
+- dance-bebot-bsb-1_FIXED-2026-11-22.png
+- dance-bebot-bsb-2.png
+- dance-bebot-bsb-2_FIXED-2026-11-22.png
+- dance-bebot-bsb-2_SYNC-2026-11-23.png
+- dance-bebot-bsb-3.png
+- dance-blastcaptain-bsb-0.png
+- dance-blastcaptain-bsb-0_SYNC-2026-11-23.png
+- dance-blastcaptain-bsb-1.png
+- dance-blastcaptain-bsb-1_SYNC-2026-11-23.png
+- dance-blastcaptain-bsb-2.png
+- dance-blastcaptain-bsb-2_SYNC-2026-11-23.png
+- dance-blastcaptain-bsb-3.png
+- dance-blastcaptain-bsb-3_SYNC-2026-11-23.png
+- dance-blastcaptain-bsb_SYNC-2026-11-23.png
+- dance-blastcaptainciv-bsb-0.png
+- dance-blastcaptainciv-bsb-0_SYNC-2026-11-23.png
+- dance-blastcaptainciv-bsb-1.png
+- dance-blastcaptainciv-bsb-1_SYNC-2026-11-23.png
+- dance-blastcaptainciv-bsb-2.png
+- dance-blastcaptainciv-bsb-2_SYNC-2026-11-23.png
+- dance-blastcaptainciv-bsb-3.png
+- dance-blastcaptainciv-bsb-3_SYNC-2026-11-23.png
+- dance-blastcaptainciv-bsb_SYNC-2026-11-23.png
+- dance-buster-bsb-0.png
+- dance-buster-bsb-0_SYNC-2026-11-23.png
+- dance-buster-bsb-1.png
+- dance-buster-bsb-1_SYNC-2026-11-23.png
+- dance-buster-bsb-2.png
+- dance-buster-bsb-2_SYNC-2026-11-23.png
+- dance-buster-bsb-3.png
+- dance-buster-bsb-3_SYNC-2026-11-23.png
+- dance-buster-bsb_SYNC-2026-11-23.png
+- dance-buster-hero-bsb-0_FIXED-2026-11-22.png
+- dance-buster-hero-bsb-1_FIXED-2026-11-22.png
+- dance-buster-hero-bsb-2_FIXED-2026-11-22.png
+- dance-buster-hero-bsb-3_FIXED-2026-11-22.png
+- dance-gavel-bsb-0.png
+- dance-gavel-bsb-0_SYNC-2026-11-23.png
+- dance-gavel-bsb-1.png
+- dance-gavel-bsb-1_SYNC-2026-11-23.png
+- dance-gavel-bsb-2.png
+- dance-gavel-bsb-2_SYNC-2026-11-23.png
+- dance-gavel-bsb-3.png
+- dance-gavel-bsb-3_SYNC-2026-11-23.png
+- dance-gavel-bsb_SYNC-2026-11-23.png
+- dance-gavel-hero-bsb-0_FIXED-2026-11-22.png
+- dance-gavel-hero-bsb-1_FIXED-2026-11-22.png
+- dance-gavel-hero-bsb-2_FIXED-2026-11-22.png
+- dance-gavel-hero-bsb-3_FIXED-2026-11-22.png
+- dance-ratchet-bsb-0.png
+- dance-ratchet-bsb-0_SYNC-2026-11-23.png
+- dance-ratchet-bsb-1.png
+- dance-ratchet-bsb-1_SYNC-2026-11-23.png
+- dance-ratchet-bsb-2.png
+- dance-ratchet-bsb-2_SYNC-2026-11-23.png
+- dance-ratchet-bsb-3.png
+- dance-ratchet-bsb-3_SYNC-2026-11-23.png
+- dance-ratchet-bsb_SYNC-2026-11-23.png
+- dance-scout-bsb-0.png
+- dance-scout-bsb-0_SYNC-2026-11-23.png
+- dance-scout-bsb-1.png
+- dance-scout-bsb-1_SYNC-2026-11-23.png
+- dance-scout-bsb-2.png
+- dance-scout-bsb-2_SYNC-2026-11-23.png
+- dance-scout-bsb-3.png
+- dance-scout-bsb-3_SYNC-2026-11-23.png
+- dance-scout-bsb_SYNC-2026-11-23.png
+- enter-vylex-bsb-0.png
+- enter-vylex-bsb-1.png
+- enter-vylex-bsb-2.png
+- enter-vylex-bsb-3.png
+- escape-vylex-bsb-0.png
+- escape-vylex-bsb-1.png
+- escape-vylex-bsb-2.png
+- escape-vylex-bsb-3.png
+- gloves-blastcaptainciv-bsb-0.png
+- gloves-blastcaptainciv-bsb-0_SYNC-2026-11-23.png
+- gloves-blastcaptainciv-bsb-1.png
+- gloves-blastcaptainciv-bsb-1_SYNC-2026-11-23.png
+- gloves-blastcaptainciv-bsb-2.png
+- gloves-blastcaptainciv-bsb-3.png
+- gloves-blastcaptainciv-bsb-3_SYNC-2026-11-23.png
+- gloves-blastcaptainciv-bsb_SYNC-2026-11-23.png
+- react-baboom-bsb-0.png
+- react-baboom-bsb-0_SYNC-2026-11-23.png
+- react-baboom-bsb-1.png
+- react-baboom-bsb-1_SYNC-2026-11-23.png
+- react-baboom-bsb-2.png
+- react-baboom-bsb-2_SYNC-2026-11-23.png
+- react-baboom-bsb-3.png
+- react-baboom-bsb-3_SYNC-2026-11-23.png
+- react-baboom-bsb_SYNC-2026-11-23.png
+- react-baboom-hero-bsb-0_FIXED-2026-11-22.png
+- react-baboom-hero-bsb-1_FIXED-2026-11-22.png
+- react-baboom-hero-bsb-2_FIXED-2026-11-22.png
+- react-baboom-hero-bsb-3_FIXED-2026-11-22.png
+- react-bebot-bsb-0.png
+- react-bebot-bsb-0_FIXED-2026-11-22.png
+- react-bebot-bsb-0_SYNC-2026-11-23.png
+- react-bebot-bsb-1.png
+- react-bebot-bsb-1_FIXED-2026-11-22.png
+- react-bebot-bsb-1_SYNC-2026-11-23.png
+- react-bebot-bsb-2.png
+- react-bebot-bsb-2_FIXED-2026-11-22.png
+- react-bebot-bsb-3.png
+- react-bebot-bsb-3_FIXED-2026-11-22.png
+- react-bebot-bsb-3_SYNC-2026-11-23.png
+- react-bebot-bsb_SYNC-2026-11-23.png
+- react-blastcaptain-bsb-0.png
+- react-blastcaptain-bsb-0_SYNC-2026-11-23.png
+- react-blastcaptain-bsb-1.png
+- react-blastcaptain-bsb-1_SYNC-2026-11-23.png
+- react-blastcaptain-bsb-2.png
+- react-blastcaptain-bsb-2_SYNC-2026-11-23.png
+- react-blastcaptain-bsb-3.png
+- react-blastcaptain-bsb-3_SYNC-2026-11-23.png
+- react-blastcaptain-bsb_SYNC-2026-11-23.png
+- react-blastcaptainciv-bsb-0.png
+- react-blastcaptainciv-bsb-0_SYNC-2026-11-23.png
+- react-blastcaptainciv-bsb-1.png
+- react-blastcaptainciv-bsb-1_SYNC-2026-11-23.png
+- react-blastcaptainciv-bsb-2.png
+- react-blastcaptainciv-bsb-2_SYNC-2026-11-23.png
+- react-blastcaptainciv-bsb-3.png
+- react-blastcaptainciv-bsb-3_SYNC-2026-11-23.png
+- react-blastcaptainciv-bsb_SYNC-2026-11-23.png
+- react-buster-bsb-0.png
+- react-buster-bsb-0_SYNC-2026-11-23.png
+- react-buster-bsb-1.png
+- react-buster-bsb-1_SYNC-2026-11-23.png
+- react-buster-bsb-2.png
+- react-buster-bsb-2_SYNC-2026-11-23.png
+- react-buster-bsb-3.png
+- react-buster-bsb-3_SYNC-2026-11-23.png
+- react-buster-bsb_SYNC-2026-11-23.png
+- react-buster-hero-bsb-0_FIXED-2026-11-22.png
+- react-buster-hero-bsb-1_FIXED-2026-11-22.png
+- react-buster-hero-bsb-2_FIXED-2026-11-22.png
+- react-buster-hero-bsb-3_FIXED-2026-11-22.png
+- react-gavel-bsb-0.png
+- react-gavel-bsb-0_SYNC-2026-11-23.png
+- react-gavel-bsb-1.png
+- react-gavel-bsb-1_SYNC-2026-11-23.png
+- react-gavel-bsb-2.png
+- react-gavel-bsb-2_SYNC-2026-11-23.png
+- react-gavel-bsb-3.png
+- react-gavel-bsb-3_SYNC-2026-11-23.png
+- react-gavel-bsb_SYNC-2026-11-23.png
+- react-gavel-hero-bsb-0_FIXED-2026-11-22.png
+- react-gavel-hero-bsb-1_FIXED-2026-11-22.png
+- react-gavel-hero-bsb-2_FIXED-2026-11-22.png
+- react-gavel-hero-bsb-3_FIXED-2026-11-22.png
+- react-ratchet-bsb-0.png
+- react-ratchet-bsb-0_SYNC-2026-11-23.png
+- react-ratchet-bsb-1.png
+- react-ratchet-bsb-1_SYNC-2026-11-23.png
+- react-ratchet-bsb-2.png
+- react-ratchet-bsb-2_SYNC-2026-11-23.png
+- react-ratchet-bsb-3.png
+- react-ratchet-bsb-3_SYNC-2026-11-23.png
+- react-ratchet-bsb_SYNC-2026-11-23.png
+- react-scout-bsb-0.png
+- react-scout-bsb-0_SYNC-2026-11-23.png
+- react-scout-bsb-1.png
+- react-scout-bsb-1_SYNC-2026-11-23.png
+- react-scout-bsb-2.png
+- react-scout-bsb-2_SYNC-2026-11-23.png
+- react-scout-bsb-3.png
+- react-scout-bsb-3_SYNC-2026-11-23.png
+- react-scout-bsb_SYNC-2026-11-23.png
+- run-baboom-bsb-0.png
+- run-baboom-bsb-0_SYNC-2026-11-23.png
+- run-baboom-bsb-1.png
+- run-baboom-bsb-1_SYNC-2026-11-23.png
+- run-baboom-bsb-2.png
+- run-baboom-bsb-2_SYNC-2026-11-23.png
+- run-baboom-bsb-3.png
+- run-baboom-bsb-3_SYNC-2026-11-23.png
+- run-baboom-bsb_SYNC-2026-11-23.png
+- run-baboom-hero-bsb-1_FIXED-2026-11-22.png
+- run-baboom-hero-bsb-2_FIXED-2026-11-22.png
+- run-baboom-hero-bsb-3_FIXED-2026-11-22.png
+- run-bebot-bsb-0.png
+- run-bebot-bsb-0_FIXED-2026-11-22.png
+- run-bebot-bsb-0_SYNC-2026-11-23.png
+- run-bebot-bsb-1.png
+- run-bebot-bsb-1_FIXED-2026-11-22.png
+- run-bebot-bsb-1_SYNC-2026-11-23.png
+- run-bebot-bsb-2.png
+- run-bebot-bsb-2_FIXED-2026-11-22.png
+- run-bebot-bsb-2_SYNC-2026-11-23.png
+- run-bebot-bsb-3.png
+- run-bebot-bsb-3_FIXED-2026-11-22.png
+- run-bebot-bsb-3_SYNC-2026-11-23.png
+- run-bebot-bsb_SYNC-2026-11-23.png
+- run-blastcaptain-bsb-0.png
+- run-blastcaptain-bsb-0_SYNC-2026-11-23.png
+- run-blastcaptain-bsb-1.png
+- run-blastcaptain-bsb-1_SYNC-2026-11-23.png
+- run-blastcaptain-bsb-2.png
+- run-blastcaptain-bsb-2_SYNC-2026-11-23.png
+- run-blastcaptain-bsb-3.png
+- run-blastcaptain-bsb-3_SYNC-2026-11-23.png
+- run-blastcaptain-bsb_SYNC-2026-11-23.png
+- run-blastcaptainciv-bsb-0.png
+- run-blastcaptainciv-bsb-0_SYNC-2026-11-23.png
+- run-blastcaptainciv-bsb-1.png
+- run-blastcaptainciv-bsb-1_SYNC-2026-11-23.png
+- run-blastcaptainciv-bsb-2.png
+- run-blastcaptainciv-bsb-2_SYNC-2026-11-23.png
+- run-blastcaptainciv-bsb-3.png
+- run-blastcaptainciv-bsb-3_SYNC-2026-11-23.png
+- run-blastcaptainciv-bsb_SYNC-2026-11-23.png
+- run-buster-bsb-0.png
+- run-buster-bsb-0_SYNC-2026-11-23.png
+- run-buster-bsb-1.png
+- run-buster-bsb-1_SYNC-2026-11-23.png
+- run-buster-bsb-2.png
+- run-buster-bsb-2_SYNC-2026-11-23.png
+- run-buster-bsb-3.png
+- run-buster-bsb-3_SYNC-2026-11-23.png
+- run-buster-bsb_SYNC-2026-11-23.png
+- run-buster-hero-bsb-0_FIXED-2026-11-22.png
+- run-buster-hero-bsb-1_FIXED-2026-11-22.png
+- run-buster-hero-bsb-2_FIXED-2026-11-22.png
+- run-buster-hero-bsb-3_FIXED-2026-11-22.png
+- run-gavel-bsb-0.png
+- run-gavel-bsb-0_SYNC-2026-11-23.png
+- run-gavel-bsb-1.png
+- run-gavel-bsb-1_SYNC-2026-11-23.png
+- run-gavel-bsb-2.png
+- run-gavel-bsb-2_SYNC-2026-11-23.png
+- run-gavel-bsb-3.png
+- run-gavel-bsb-3_SYNC-2026-11-23.png
+- run-gavel-bsb_SYNC-2026-11-23.png
+- run-gavel-hero-bsb-0_FIXED-2026-11-22.png
+- run-gavel-hero-bsb-1_FIXED-2026-11-22.png
+- run-gavel-hero-bsb-2_FIXED-2026-11-22.png
+- run-gavel-hero-bsb-3_FIXED-2026-11-22.png
+- run-nobots-bsb-0.png
+- run-nobots-bsb-1.png
+- run-nobots-bsb-2.png
+- run-nobots-bsb-3.png
+- run-ratchet-bsb-0.png
+- run-ratchet-bsb-0_SYNC-2026-11-23.png
+- run-ratchet-bsb-1.png
+- run-ratchet-bsb-1_SYNC-2026-11-23.png
+- run-ratchet-bsb-2.png
+- run-ratchet-bsb-2_SYNC-2026-11-23.png
+- run-ratchet-bsb-3.png
+- run-ratchet-bsb-3_SYNC-2026-11-23.png
+- run-ratchet-bsb_SYNC-2026-11-23.png
+- run-scout-bsb-0.png
+- run-scout-bsb-0_SYNC-2026-11-23.png
+- run-scout-bsb-1.png
+- run-scout-bsb-1_SYNC-2026-11-23.png
+- run-scout-bsb-2.png
+- run-scout-bsb-2_SYNC-2026-11-23.png
+- run-scout-bsb-3.png
+- run-scout-bsb-3_SYNC-2026-11-23.png
+- run-scout-bsb_SYNC-2026-11-23.png
+- run-speedbots-bsb-0.png
+- run-speedbots-bsb-1.png
+- run-speedbots-bsb-2.png
+- run-wreckobot-bsb-0.png
+- run-wreckobot-bsb-1.png
+- run-wreckobot-bsb-2.png
+- run-wreckobot-bsb-3.png
+- scheme-vylex-bsb-0.png
+- scheme-vylex-bsb-1.png
+- scheme-vylex-bsb-2.png
+- scheme-vylex-bsb-3.png
+- sp-baboom-bsb-0.png
+- sp-baboom-bsb-1.png
+- sp-baboom-bsb-1_SYNC-2026-11-23.png
+- sp-baboom-bsb-2.png
+- sp-baboom-bsb-2_SYNC-2026-11-23.png
+- sp-baboom-bsb-3.png
+- sp-baboom-bsb-3_SYNC-2026-11-23.png
+- sp-baboom-bsb_SYNC-2026-11-23.png
+- sp-baboom-hero-bsb-1_FIXED-2026-11-22.png
+- sp-baboom-hero-bsb-2_FIXED-2026-11-22.png
+- sp-baboom-hero-bsb-3_FIXED-2026-11-22.png
+- sp-bebot-bsb-0.png
+- sp-bebot-bsb-0_FIXED-2026-11-22.png
+- sp-bebot-bsb-0_SYNC-2026-11-23.png
+- sp-bebot-bsb-1.png
+- sp-bebot-bsb-1_FIXED-2026-11-22.png
+- sp-bebot-bsb-1_SYNC-2026-11-23.png
+- sp-bebot-bsb-2.png
+- sp-bebot-bsb-2_FIXED-2026-11-22.png
+- sp-bebot-bsb-3.png
+- sp-bebot-bsb-3_FIXED-2026-11-22.png
+- sp-bebot-bsb_SYNC-2026-11-23.png
+- sp-blastcaptain-bsb-0.png
+- sp-blastcaptain-bsb-1.png
+- sp-blastcaptain-bsb-1_SYNC-2026-11-23.png
+- sp-blastcaptain-bsb-2.png
+- sp-blastcaptain-bsb-3.png
+- sp-blastcaptain-bsb-3_SYNC-2026-11-23.png
+- sp-buster-bsb-0.png
+- sp-buster-bsb-1.png
+- sp-buster-bsb-1_SYNC-2026-11-23.png
+- sp-buster-bsb-2.png
+- sp-buster-bsb-3.png
+- sp-buster-hero-bsb-0_FIXED-2026-11-22.png
+- sp-buster-hero-bsb-1_FIXED-2026-11-22.png
+- sp-buster-hero-bsb-3_FIXED-2026-11-22.png
+- sp-gavel-bsb-0.png
+- sp-gavel-bsb-0_SYNC-2026-11-23.png
+- sp-gavel-bsb-1.png
+- sp-gavel-bsb-1_SYNC-2026-11-23.png
+- sp-gavel-bsb-3.png
+- sp-gavel-bsb-3_SYNC-2026-11-23.png
+- sp-gavel-bsb_SYNC-2026-11-23.png
+- sp-gavel-hero-bsb-1_FIXED-2026-11-22.png
+- sp-ratchet-bsb-0.png
+- sp-ratchet-bsb-0_SYNC-2026-11-23.png
+- sp-ratchet-bsb-1.png
+- sp-ratchet-bsb-1_SYNC-2026-11-23.png
+- sp-ratchet-bsb-2.png
+- sp-ratchet-bsb-2_SYNC-2026-11-23.png
+- sp-ratchet-bsb-3.png
+- sp-ratchet-bsb-3_SYNC-2026-11-23.png
+- sp-ratchet-bsb_SYNC-2026-11-23.png
+- sp-scout-bsb-0.png
+- sp-scout-bsb-0_SYNC-2026-11-23.png
+- sp-scout-bsb-1.png
+- sp-scout-bsb-1_SYNC-2026-11-23.png
+- sp-scout-bsb-2.png
+- sp-scout-bsb-3.png
+- sp-scout-bsb-3_SYNC-2026-11-23.png
+- sp-speedbots-bsb-0.png
+- sp-speedbots-bsb-3.png
+- sp-wreckobot-bsb-0.png
+- sp-wreckobot-bsb-1.png
+- sp-wreckobot-bsb-2.png
+- sp-wreckobot-bsb-3.png
+- tantrum-vylex-bsb-0.png
+- tantrum-vylex-bsb-1.png
+- tantrum-vylex-bsb-2.png
+- tantrum-vylex-bsb-3.png
+- taunt-vylex-bsb-1.png
+- taunt-vylex-bsb-2.png
+- taunt-vylex-bsb-3.png
+- social/BeBot/air-bebot-bsb-0.png
+- social/BeBot/air-bebot-bsb-1.png
+- social/BeBot/air-bebot-bsb-2.png
+- social/BeBot/air-bebot-bsb-3.png
+- social/BeBot/air-bebot-bsb-ib-0.png
+- social/BeBot/air-bebot-bsb-ib-1.png
+- social/BeBot/air-bebot-bsb-ib-2.png
+- social/BeBot/air-bebot-bsb-ib-3.png
+- social/BeBot/base-bebot-bsb-0.png
+- social/BeBot/base-bebot-bsb-1.png
+- social/BeBot/base-bebot-bsb-3.png
+- social/BeBot/base-bebot-bsb-ib-0.png
+- social/BeBot/base-bebot-bsb-ib-1.png
+- social/BeBot/base-bebot-bsb-ib-3.png
+- social/BeBot/block-bebot-bsb-0.png
+- social/BeBot/block-bebot-bsb-1.png
+- social/BeBot/block-bebot-bsb-3.png
+- social/BeBot/block-bebot-bsb-ib-0.png
+- social/BeBot/block-bebot-bsb-ib-1.png
+- social/BeBot/block-bebot-bsb-ib-2.png
+- social/BeBot/dance-bebot-bsb-0.png
+- social/BeBot/dance-bebot-bsb-2.png
+- social/BeBot/dance-bebot-bsb-3.png
+- social/BeBot/dance-bebot-bsb-ib-0.png
+- social/BeBot/dance-bebot-bsb-ib-1.png
+- social/BeBot/dance-bebot-bsb-ib-2.png
+- social/BeBot/dance-bebot-bsb-ib-3.png
+- social/Brute/base-brute-bsb-0.png
+- social/Brute/base-brute-bsb-1.png
+- social/Brute/base-brute-bsb-2.png
+- social/Brute/base-brute-bsb-ib-0.png
+- social/Brute/base-brute-bsb-ib-1.png
+- social/Brute/base-brute-bsb-ib-2.png
+- social/Brute/base-brute-bsb-ib-3.png
+- social/Civilian/air-baboomciv-bsb-0.png
+- social/Civilian/air-baboomciv-bsb-1.png
+- social/Civilian/air-baboomciv-bsb-3.png
+- social/Civilian/air-baboomciv-bsb-ib-0.png
+- social/Civilian/air-baboomciv-bsb-ib-1.png
+- social/Civilian/air-baboomciv-bsb-ib-2.png
+- social/Civilian/air-baboomciv-bsb-ib-3.png
+- social/baboom hi-res/air-baboom-0.png
+- social/baboom hi-res/air-baboom-1.png
+- social/baboom hi-res/air-baboom-2.png
+- social/baboom hi-res/air-baboom-3.png
+- social/baboom hi-res/air-baboom-4.png
+- social/baboom hi-res/air-baboom-5.png
+- social/baboom hi-res/air-baboom-6.png
+- social/baboom hi-res/air-baboom-7.png
+- social/baboom hi-res/atk-baboom-0.png
+- social/baboom hi-res/atk-baboom-1.png
+- social/baboom hi-res/atk-baboom-2.png
+- social/baboom hi-res/atk-baboom-3.png
+- social/baboom hi-res/atk-baboom-4.png
+- social/baboom hi-res/atk-baboom-5.png
+- social/baboom hi-res/atk-baboom-6.png
+- social/baboom hi-res/atk-baboom-7.png
+- social/baboom hi-res/base-baboom-0.png
+- social/baboom hi-res/base-baboom-1.png
+- social/baboom hi-res/base-baboom-2.png
+- social/baboom hi-res/base-baboom-3.png
+- social/baboom hi-res/base-baboom-4.png
+- social/baboom hi-res/base-baboom-5.png
+- social/baboom hi-res/block-baboom-0.png
+- social/baboom hi-res/block-baboom-1.png
+- social/baboom hi-res/block-baboom-2.png
+- social/baboom hi-res/block-baboom-3.png
+- social/baboom hi-res/block-baboom-4.png
+- social/baboom hi-res/block-baboom-5.png
+- social/baboom hi-res/block-baboom-6.png
+- social/baboom hi-res/block-baboom-7.png
+- social/baboom hi-res/dance-baboom-0.png
+- social/baboom hi-res/dance-baboom-1.png
+- social/baboom hi-res/dance-baboom-2.png
+- social/baboom hi-res/dance-baboom-3.png
+- social/baboom hi-res/dance-baboom-4.png
+- social/baboom hi-res/dance-baboom-5.png
+- social/baboom hi-res/dance-baboom-6.png
+- social/baboom hi-res/dance-baboom-7.png
+- social/baboom hi-res/run-baboom-0.png
+- social/baboom hi-res/run-baboom-1.png
+- social/baboom hi-res/run-baboom-2.png
+- social/baboom hi-res/run-baboom-3.png
+- social/baboom hi-res/run-baboom-4.png
+- social/baboom hi-res/run-baboom-5.png
+- social/baboom hi-res/sp-baboom-0.png
+- social/baboom hi-res/sp-baboom-1.png
+- social/baboom hi-res/sp-baboom-2.png
+- social/baboom hi-res/sp-baboom-3.png
+- social/baboom hi-res/sp-baboom-4.png
+- social/buster hi-res/air-buster-0.png
+- social/buster hi-res/air-buster-1.png
+- social/buster hi-res/air-buster-2.png
+- social/buster hi-res/air-buster-3.png
+- social/buster hi-res/air-buster-4.png
+- social/buster hi-res/air-buster-5.png
+- social/buster hi-res/atk-buster-0.png
+- social/buster hi-res/atk-buster-1.png
+- social/buster hi-res/atk-buster-2.png
+- social/buster hi-res/atk-buster-3.png
+- social/buster hi-res/atk-buster-4.png
+- social/buster hi-res/atk-buster-5.png
+- social/buster hi-res/base-buster-0.png
+- social/buster hi-res/base-buster-1.png
+- social/buster hi-res/base-buster-2.png
+- social/buster hi-res/base-buster-3.png
+- social/buster hi-res/base-buster-4.png
+- social/buster hi-res/base-buster-5.png
+- social/buster hi-res/block-buster-0.png
+- social/buster hi-res/block-buster-1.png
+- social/buster hi-res/block-buster-2.png
+- social/buster hi-res/block-buster-3.png
+- social/buster hi-res/block-buster-4.png
+- social/buster hi-res/block-buster-5.png
+- social/buster hi-res/dance-buster-0.png
+- social/buster hi-res/dance-buster-1.png
+- social/buster hi-res/dance-buster-2.png
+- social/buster hi-res/dance-buster-3.png
+- social/buster hi-res/dance-buster-4.png
+- social/buster hi-res/dance-buster-5.png
+- social/buster hi-res/run-buster-0.png
+- social/buster hi-res/run-buster-1.png
+- social/buster hi-res/run-buster-2.png
+- social/buster hi-res/sp-buster-0.png
+- social/buster hi-res/sp-buster-1.png
+- social/buster hi-res/sp-buster-2.png
+- social/buster hi-res/sp-buster-3.png
+- social/buster hi-res/sp-buster-4.png
+- social/buster hi-res/sp-buster-5.png
+- social/root/Baboom - Boomerang Glowing Windup - Transparent.png
+- social/root/Baboom - Boomerang Over Shoulder - Transparent.png
+- social/root/Baboom - Boomerang Throw Green Streak - Transparent.png
+- social/root/Baboom - Boxing Guard Stance - Transparent.png
+- social/root/Baboom - Fighting Stance Grin - Transparent 2.png
+- social/root/Baboom - Fighting Stance Grin - Transparent.png
+- social/root/Baboom - Fists Ready Grin - Transparent 2.png
+- social/root/Baboom - Fists Ready Grin - Transparent.png
+- social/root/Baboom - Guard Stance Determined - Transparent.png
+- social/root/Baboom - Guard Stance Grin - Transparent.png
+- social/root/Baboom - High Kick Swoosh - Transparent 2.png
+- social/root/Baboom - High Kick Swoosh - Transparent.png
+- social/root/Baboom - Hit Impact Burst - Transparent.png
+- social/root/Baboom - Jump Fist Pump - Transparent 2.png
+- social/root/Baboom - Jump Fist Pump - Transparent.png
+- social/root/Baboom - Knee Raise Kick Windup - Transparent 2.png
+- social/root/Baboom - Knee Raise Kick Windup - Transparent.png
+- social/root/Baboom - Knocked Back Midair - Transparent.png
+- social/root/Baboom - Knocked Out Dizzy Stars - Transparent 2.png
+- social/root/Baboom - Knocked Out Dizzy Stars - Transparent.png
+- social/root/Baboom - Pointing Battle Shout - Transparent.png
+- social/root/Baboom - Punch Jab Swoosh - Transparent.png
+- social/root/Baboom - Throw Follow-Through - Transparent.png
+- social/root/Baboom - Victory Fist Raise - Transparent.png
+- social/root/BeBot - Antenna Spark Surprise - Transparent 2.png
+- social/root/BeBot - Antenna Spark Surprise - Transparent.png
+- social/root/BeBot - Arm Cannons Charging - Transparent.png
+- social/root/BeBot - Back to Stance - Transparent.png
+- social/root/BeBot - Block Impact - Transparent.png
+- social/root/BeBot - Fist to Guard - Transparent 2.png
+- social/root/BeBot - Fist to Guard - Transparent.png
+- social/root/BeBot - Flying Kick - Transparent 2.png
+- social/root/BeBot - Flying Kick - Transparent.png
+- social/root/BeBot - Flying Punch - Transparent 2.png
+- social/root/BeBot - Flying Punch - Transparent.png
+- social/root/BeBot - Full Guard With Shield - Transparent 2.png
+- social/root/BeBot - Full Guard With Shield - Transparent.png
+- social/root/BeBot - Gadget Crouch - Transparent.png
+- social/root/BeBot - Hands Up Cheer - Transparent.png
+- social/root/BeBot - Happy Fist Pump - Transparent 2.png
+- social/root/BeBot - Happy Fist Pump - Transparent.png
+- social/root/BeBot - Head Tilt Wave - Transparent 2.png
+- social/root/BeBot - Head Tilt Wave - Transparent.png
+- social/root/BeBot - Idle Guard Stance - Transparent 2.png
+- social/root/BeBot - Idle Guard Stance - Transparent.png
+- social/root/BeBot - Jump Ready - Transparent.png
+- social/root/BeBot - Kick Extended - Transparent 2.png
+- social/root/BeBot - Kick Extended - Transparent.png
+- social/root/BeBot - Knee Raised - Transparent.png
+- social/root/BeBot - Knees Tucked - Transparent.png
+- social/root/BeBot - Landing - Transparent.png
+- social/root/BeBot - Lowering Guard Peeking - Transparent.png
+- social/root/BeBot - Midair Guard - Transparent.png
+- social/root/BeBot - Proud Stance - Transparent 2.png
+- social/root/BeBot - Proud Stance - Transparent.png
+- social/root/BeBot - Punch Extended - Transparent 2.png
+- social/root/BeBot - Punch Extended - Transparent.png
+- social/root/BeBot - Punch Windup - Transparent 2.png
+- social/root/BeBot - Punch Windup - Transparent.png
+- social/root/BeBot - Raising Guard - Transparent.png
+- social/root/BeBot - Rocket Barrage - Transparent.png
+- social/root/BeBot - Run Frame 1 - Transparent.png
+- social/root/BeBot - Run Frame 2 - Transparent.png
+- social/root/BeBot - Run Frame 3 - Transparent 2.png
+- social/root/BeBot - Run Frame 3 - Transparent.png
+- social/root/BeBot - Run Frame 4 - Transparent 2.png
+- social/root/BeBot - Run Frame 4 - Transparent.png
+- social/root/BeBot - Run Frame 5 - Transparent.png
+- social/root/BeBot - Run Frame 6 - Transparent 2.png
+- social/root/BeBot - Run Frame 6 - Transparent.png
+- social/root/BeBot - Sliding Back - Transparent.png
+- social/root/BeBot - Smoke Cloud - Transparent 2.png
+- social/root/BeBot - Smoke Cloud - Transparent.png
+- social/root/BeBot - Thumbs Point Kick - Transparent.png
+- social/root/BeBot - Thumbs Up - Transparent.png
+- social/root/BeBot - Victory Fist Raise - Transparent.png
+- social/root/Flying No-Bot - Defeated Smoking - Transparent 2.png
+- social/root/Flying No-Bot - Defeated Smoking - Transparent.png
+- social/root/Flying No-Bot - Flying Dive Dash - Transparent.png
+- social/root/Flying No-Bot - Ground Blast Beam - Transparent.png
+- social/root/Flying No-Bot - Hit Dizzy - Transparent 2.png
+- social/root/Flying No-Bot - Hit Dizzy - Transparent.png
+- social/root/Flying No-Bot - Hover Frame 1 - Transparent 2.png
+- social/root/Flying No-Bot - Hover Frame 1 - Transparent.png
+- social/root/Flying No-Bot - Hover Frame 2 - Transparent.png
+- social/root/Flying No-Bot - Hover Frame 3 - Transparent 2.png
+- social/root/Flying No-Bot - Hover Frame 3 - Transparent.png
+- social/root/Flying No-Bot - Hover Frame 4 - Transparent 2.png
+- social/root/Flying No-Bot - Hover Frame 4 - Transparent.png
+- social/root/Flying No-Bot - Hover Frame 5 - Transparent.png
+- social/root/Flying No-Bot - Hover Frame 6 - Transparent 2.png
+- social/root/Flying No-Bot - Hover Frame 6 - Transparent.png
+- social/root/Flying No-Bot - Hover Frame 7 - Transparent.png
+- social/root/Flying No-Bot - Hover Frame 8 - Transparent 2.png
+- social/root/Flying No-Bot - Hover Frame 8 - Transparent.png
+- social/root/Flying No-Bot - Hover Ready - Transparent.png
+- social/root/Flying No-Bot - Jet Boost Surprised - Transparent.png
+- social/root/No-Bot - Arm Cannon Blast - Transparent.png
+- social/root/No-Bot - Defeated Smoking - Transparent 2.png
+- social/root/No-Bot - Defeated Smoking - Transparent.png
+- social/root/No-Bot - Energy Slash - Transparent.png
+- social/root/No-Bot - Fighting Stance - Transparent 2.png
+- social/root/No-Bot - Fighting Stance - Transparent.png
+- social/root/No-Bot - Guard Stance - Transparent.png
+- social/root/No-Bot - Hit Dizzy - Transparent.png
+- social/root/No-Bot - Jump Fists Up - Transparent 2.png
+- social/root/No-Bot - Jump Fists Up - Transparent.png
+- social/root/No-Bot - Punch Extended - Transparent.png
+- social/root/No-Bot - Ready Stance - Transparent.png
+- social/root/No-Bot - Spin Attack Whirl - Transparent.png
+- social/root/No-Bot - Straight Punch - Transparent.png
+- social/root/No-Bot - Uppercut - Transparent.png
+- social/root/No-Bot - Walk Cycle Frame 1 - Transparent 2.png
+- social/root/No-Bot - Walk Cycle Frame 1 - Transparent.png
+- social/root/No-Bot - Walk Cycle Frame 2 - Transparent.png
+- social/root/No-Bot - Walk Cycle Frame 3 - Transparent.png
+- social/root/No-Bot - Walk Cycle Frame 4 - Transparent.png
+- social/root/No-Bot - Walk Cycle Frame 5 - Transparent.png
+- social/root/No-Bot - Walk Cycle Frame 6 - Transparent.png
+- social/root/No-Bot Brute - Battle Crouch - Transparent.png
+- social/root/No-Bot Brute - Charge Dash Speed Lines - Transparent.png
+- social/root/No-Bot Brute - Defeated Smoking - Transparent.png
+- social/root/No-Bot Brute - Dust Cloud Landing - Transparent.png
+- social/root/No-Bot Brute - Energy Ring Stance - Transparent.png
+- social/root/No-Bot Brute - Ground Pound Sparks - Transparent 2.png
+- social/root/No-Bot Brute - Ground Pound Sparks - Transparent.png
+- social/root/No-Bot Brute - Hit Dizzy - Transparent 2.png
+- social/root/No-Bot Brute - Hit Dizzy - Transparent.png
+- social/root/No-Bot Brute - Idle Stance - Transparent.png
+- social/root/No-Bot Brute - Lunging Charge Speed Lines - Transparent 2.png
+- social/root/No-Bot Brute - Lunging Charge Speed Lines - Transparent.png
+- social/root/No-Bot Brute - Power Punch Burst - Transparent.png
+- social/root/No-Bot Brute - Punch Windup - Transparent 2.png
+- social/root/No-Bot Brute - Punch Windup - Transparent.png
+- social/root/No-Bot Brute - Ready Stance - Transparent.png
+- social/root/No-Bot Brute - Shockwave Slam - Transparent.png
+- social/root/No-Bot Brute - Shoulder Charge Dust - Transparent.png
+- social/root/No-Bot Brute - Spinning Charge - Transparent.png
+- social/root/No-Bot Brute - Stomp Walk Dust - Transparent.png
+- social/root/No-Bot Brute - Stomp Walk Dust Cloud - Transparent 2.png
+- social/root/No-Bot Brute - Stomp Walk Dust Cloud - Transparent.png
+- social/root/No-Bot Brute - Straight Punch - Transparent.png
+- social/root/No-Bot Brute - Victory Fists Up - Transparent 2.png
+- social/root/No-Bot Brute - Victory Fists Up - Transparent.png
+- social/root/Robo-Blast Captain - Arms Crossed - Transparent 2.png
+- social/root/Robo-Blast Captain - Arms Crossed - Transparent.png
+- social/root/Robo-Blast Captain - Battle Ready Crouch - Transparent.png
+- social/root/Robo-Blast Captain - Battle Ready Crouch Blue Tone - Transparent.png
+- social/root/Robo-Blast Captain - Bubble Cracking Lightning - Transparent.png
+- social/root/Robo-Blast Captain - Bubble Gone Sparks - Transparent.png
+- social/root/Robo-Blast Captain - Bubble Power Flash - Transparent.png
+- social/root/Robo-Blast Captain - Chest Glow Recover - Transparent 2.png
+- social/root/Robo-Blast Captain - Chest Glow Recover - Transparent.png
+- social/root/Robo-Blast Captain - Dash Punch Lightning - Transparent 2.png
+- social/root/Robo-Blast Captain - Dash Punch Lightning - Transparent.png
+- social/root/Robo-Blast Captain - Dash Punch Speed Lines Blue Tone - Transparent.png
+- social/root/Robo-Blast Captain - Defeated - Transparent.png
+- social/root/Robo-Blast Captain - Energy Arc Kick - Transparent.png
+- social/root/Robo-Blast Captain - Energy Blast Punch - Transparent.png
+- social/root/Robo-Blast Captain - Energy Bubble Forming - Transparent.png
+- social/root/Robo-Blast Captain - Energy Bubble Shield - Transparent.png
+- social/root/Robo-Blast Captain - Energy Orb Charge - Transparent 2.png
+- social/root/Robo-Blast Captain - Energy Orb Charge - Transparent.png
+- social/root/Robo-Blast Captain - Energy Punch Lightning - Transparent.png
+- social/root/Robo-Blast Captain - Fighting Stance - Transparent 2.png
+- social/root/Robo-Blast Captain - Fighting Stance - Transparent.png
+- social/root/Robo-Blast Captain - Fist Energy Sparks - Transparent.png
+- social/root/Robo-Blast Captain - Ground Energy Shockwave - Transparent 2.png
+- social/root/Robo-Blast Captain - Ground Energy Shockwave - Transparent.png
+- social/root/Robo-Blast Captain - Hex Shield Block - Transparent.png
+- social/root/Robo-Blast Captain - Hex Shield Raise - Transparent 2.png
+- social/root/Robo-Blast Captain - Hex Shield Raise - Transparent.png
+- social/root/Robo-Blast Captain - Hit - Transparent.png
+- social/root/Robo-Blast Captain - Hit Sparks Stagger - Transparent.png
+- social/root/Robo-Blast Captain - Jetpack Hover Blue Tone - Transparent.png
+- social/root/Robo-Blast Captain - Jetpack Hover Lightning - Transparent.png
+- social/root/Robo-Blast Captain - Jetpack Launch - Transparent.png
+- social/root/Robo-Blast Captain - Kneeling Energy Ring - Transparent.png
+- social/root/Robo-Blast Captain - Kneeling Energy Ring Blue Tone - Transparent.png
+- social/root/Robo-Blast Captain - Knocked Back - Transparent 2.png
+- social/root/Robo-Blast Captain - Knocked Back - Transparent.png
+- social/root/Robo-Blast Captain - Landing Slam - Transparent 2.png
+- social/root/Robo-Blast Captain - Landing Slam - Transparent.png
+- social/root/Robo-Blast Captain - Leaping Up - Transparent 2.png
+- social/root/Robo-Blast Captain - Leaping Up - Transparent.png
+- social/root/Robo-Blast Captain - Lightning Fist Raise - Transparent 2.png
+- social/root/Robo-Blast Captain - Lightning Fist Raise - Transparent.png
+- social/root/Robo-Blast Captain - Lightning Hands Charge - Transparent.png
+- social/root/Robo-Blast Captain - Lightning Power Surge - Transparent.png
+- social/root/Robo-Blast Captain - Power Punch Stance - Transparent 2.png
+- social/root/Robo-Blast Captain - Power Punch Stance - Transparent.png
+- social/root/Robo-Blast Captain - Run Frame 1 - Transparent 2.png
+- social/root/Robo-Blast Captain - Run Frame 1 - Transparent.png
+- social/root/Robo-Blast Captain - Run Frame 1 Blue Tone - Transparent.png
+- social/root/Robo-Blast Captain - Run Frame 2 - Transparent.png
+- social/root/Robo-Blast Captain - Run Frame 2 Blue Tone - Transparent 2.png
+- social/root/Robo-Blast Captain - Run Frame 2 Blue Tone - Transparent.png
+- social/root/Robo-Blast Captain - Shield Blast Impact - Transparent.png
+- social/root/Robo-Blast Captain - Shield Brace Stance - Transparent 2.png
+- social/root/Robo-Blast Captain - Shield Brace Stance - Transparent.png
+- social/root/Robo-Blast Captain - Shield Push Blast - Transparent 2.png
+- social/root/Robo-Blast Captain - Shield Push Blast - Transparent.png
+- social/root/Robo-Blast Captain - Shield Shards Scatter - Transparent.png
+- social/root/Robo-Blast Captain - Shield Shatter Burst - Transparent 2.png
+- social/root/Robo-Blast Captain - Shield Shatter Burst - Transparent.png
+- social/root/Robo-Blast Captain - Standing Relaxed - Transparent.png
+- social/root/Vylex - Arms Crossed Blades - Transparent.png
+- social/root/Vylex - Blade Lunge Dash - Transparent.png
+- social/root/Vylex - Blade Point Stance - Transparent 2.png
+- social/root/Vylex - Blade Point Stance - Transparent.png
+- social/root/Vylex - Blade Ready Stance - Transparent.png
+- social/root/Vylex - Blade Thrust Cape Flow - Transparent 2.png
+- social/root/Vylex - Blade Thrust Cape Flow - Transparent.png
+- social/root/Vylex - Cape Dash Leap - Transparent.png
+- social/root/Vylex - Cape Leap Charge - Transparent 2.png
+- social/root/Vylex - Cape Leap Charge - Transparent.png
+- social/root/Vylex - Crouch Landing Blade - Transparent.png
+- social/root/Vylex - Damaged Smoking Sparks - Transparent 2.png
+- social/root/Vylex - Damaged Smoking Sparks - Transparent.png
+- social/root/Vylex - Energy Blade Slash - Transparent 2.png
+- social/root/Vylex - Energy Blade Slash - Transparent.png
+- social/root/Vylex - Energy Blast Starburst - Transparent.png
+- social/root/Vylex - Energy Fist Strike - Transparent.png
+- social/root/Vylex - Energy Orb Charge - Transparent.png
+- social/root/Vylex - Energy Punch Burst - Transparent 2.png
+- social/root/Vylex - Energy Punch Burst - Transparent.png
+- social/root/Vylex - Energy Shield Summon - Transparent.png
+- social/root/Vylex - Evil Laugh Blades Out - Transparent.png
+- social/root/Vylex - Giant Energy Shield - Transparent.png
+- social/root/Vylex - Ground Energy Spike Slam - Transparent 2.png
+- social/root/Vylex - Ground Energy Spike Slam - Transparent.png
+- social/root/Vylex - Leaping Blade Attack - Transparent 2.png
+- social/root/Vylex - Leaping Blade Attack - Transparent.png
+- social/root/Vylex - Lunge Blade Ready - Transparent.png
+- social/root/Vylex - Phantom Hand Crouch - Transparent 2.png
+- social/root/Vylex - Phantom Hand Crouch - Transparent.png
+- social/root/Vylex - Shield Block Impact - Transparent.png
+- social/root/Vylex - Shield Cracked - Transparent.png
+- social/root/Vylex - Shield Shatter - Transparent.png
+- social/scout hi-res/air-scout-0.png
+- social/scout hi-res/air-scout-1.png
+- social/scout hi-res/air-scout-2.png
+- social/scout hi-res/air-scout-3.png
+- social/scout hi-res/air-scout-4.png
+- social/scout hi-res/air-scout-5.png
+- social/scout hi-res/atk-scout-0.png
+- social/scout hi-res/atk-scout-1.png
+- social/scout hi-res/atk-scout-2.png
+- social/scout hi-res/atk-scout-3.png
+- social/scout hi-res/atk-scout-4.png
+- social/scout hi-res/atk-scout-5.png
+- social/scout hi-res/base-scout-0.png
+- social/scout hi-res/base-scout-1.png
+- social/scout hi-res/base-scout-2.png
+- social/scout hi-res/base-scout-3.png
+- social/scout hi-res/base-scout-4.png
+- social/scout hi-res/base-scout-5.png
+- social/scout hi-res/block-scout-0.png
+- social/scout hi-res/block-scout-1.png
+- social/scout hi-res/block-scout-2.png
+- social/scout hi-res/block-scout-3.png
+- social/scout hi-res/block-scout-4.png
+- social/scout hi-res/block-scout-5.png
+- social/scout hi-res/run-scout-0.png
+- social/scout hi-res/run-scout-1.png
+- social/scout hi-res/run-scout-2.png
+- social/scout hi-res/run-scout-3.png
+- social/scout hi-res/run-scout-4.png
+- social/scout hi-res/run-scout-5.png
+- social/scout hi-res/sp-scout-0.png
+- social/scout hi-res/sp-scout-2.png
+- social/scout hi-res/sp-scout-3.png
+- social/scout hi-res/sp-scout-4.png
+- social/scout hi-res/sp-scout-5.png
