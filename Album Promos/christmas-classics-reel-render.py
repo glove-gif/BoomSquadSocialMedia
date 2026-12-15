@@ -32,10 +32,9 @@ songs = [
 HSCALE = {"scout": 1.0, "gavel": 1.0, "buster": 1.0, "baboom": 1.0, "ratchet": 0.87, "bebot": 0.95, "blastcaptain": 1.3}
 
 def frames_for(h):
-    if h == "bebot":
-        names = ["dance-bebot-bsb-0", "dance-bebot-bsb-1_FIXED-2026-11-22", "dance-bebot-bsb-2", "dance-bebot-bsb-3"]
-    else:
-        names = [f"dance-{h}-bsb-{i}" for i in range(4)]
+    import os as _o
+    names = [f"dance-{h}-bsb-{i}_SYNC-2026-11-23" for i in range(4)]
+    names = [n for n in names if _o.path.exists(SP + n + ".png")]
     out = []
     for n in names:
         im = Image.open(SP + n + ".png").convert("RGBA")
