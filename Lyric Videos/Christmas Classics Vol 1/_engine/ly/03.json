@@ -1,0 +1,1110 @@
+{
+ "lines": [
+  {
+   "text": "Deck the halls with boughs of holly,",
+   "start": 17.56,
+   "end": 20.26,
+   "words": [
+    {
+     "w": "Deck",
+     "start": 17.56,
+     "end": 17.84
+    },
+    {
+     "w": "the",
+     "start": 17.92,
+     "end": 18.14
+    },
+    {
+     "w": "halls",
+     "start": 18.24,
+     "end": 18.6
+    },
+    {
+     "w": "with",
+     "start": 18.64,
+     "end": 18.88
+    },
+    {
+     "w": "boughs",
+     "start": 18.96,
+     "end": 19.32
+    },
+    {
+     "w": "of",
+     "start": 19.38,
+     "end": 19.54
+    },
+    {
+     "w": "holly,",
+     "start": 19.64,
+     "end": 20.26
+    }
+   ]
+  },
+  {
+   "text": "Fa-la-la-la-la, la-la-la-la!",
+   "start": 20.36,
+   "end": 22.68,
+   "words": [
+    {
+     "w": "Fa-la-la-la-la,",
+     "start": 20.36,
+     "end": 21.3
+    },
+    {
+     "w": "la-la-la-la!",
+     "start": 21.56,
+     "end": 22.68
+    }
+   ]
+  },
+  {
+   "text": "'Tis the season to be jolly,",
+   "start": 23.08,
+   "end": 25.78,
+   "words": [
+    {
+     "w": "'Tis",
+     "start": 23.08,
+     "end": 23.38
+    },
+    {
+     "w": "the",
+     "start": 23.5,
+     "end": 23.64
+    },
+    {
+     "w": "season",
+     "start": 23.8,
+     "end": 24.4
+    },
+    {
+     "w": "to",
+     "start": 24.5,
+     "end": 24.72
+    },
+    {
+     "w": "be",
+     "start": 24.88,
+     "end": 25.06
+    },
+    {
+     "w": "jolly,",
+     "start": 25.2,
+     "end": 25.78
+    }
+   ]
+  },
+  {
+   "text": "Fa-la-la-la-la, la-la-la-la!",
+   "start": 25.9,
+   "end": 28.14,
+   "words": [
+    {
+     "w": "Fa-la-la-la-la,",
+     "start": 25.9,
+     "end": 26.76
+    },
+    {
+     "w": "la-la-la-la!",
+     "start": 27.12,
+     "end": 28.14
+    }
+   ]
+  },
+  {
+   "text": "Up the ladder to the treehouse,",
+   "start": 28.74,
+   "end": 30.62,
+   "words": [
+    {
+     "w": "Up",
+     "start": 28.74,
+     "end": 28.96
+    },
+    {
+     "w": "the",
+     "start": 29.06,
+     "end": 29.18
+    },
+    {
+     "w": "ladder",
+     "start": 29.36,
+     "end": 29.66
+    },
+    {
+     "w": "to",
+     "start": 29.74,
+     "end": 29.86
+    },
+    {
+     "w": "the",
+     "start": 29.9,
+     "end": 30.02
+    },
+    {
+     "w": "treehouse,",
+     "start": 30.04,
+     "end": 30.62
+    }
+   ]
+  },
+  {
+   "text": "string the lights up high!",
+   "start": 30.72,
+   "end": 33.12,
+   "words": [
+    {
+     "w": "string",
+     "start": 30.72,
+     "end": 31.04
+    },
+    {
+     "w": "the",
+     "start": 31.12,
+     "end": 31.36
+    },
+    {
+     "w": "lights",
+     "start": 31.44,
+     "end": 31.94
+    },
+    {
+     "w": "up",
+     "start": 32.1,
+     "end": 32.28
+    },
+    {
+     "w": "high!",
+     "start": 32.46,
+     "end": 33.12
+    }
+   ]
+  },
+  {
+   "text": "Every light reminds us",
+   "start": 33.6,
+   "end": 35.36,
+   "words": [
+    {
+     "w": "Every",
+     "start": 33.6,
+     "end": 34.04
+    },
+    {
+     "w": "light",
+     "start": 34.22,
+     "end": 34.52
+    },
+    {
+     "w": "reminds",
+     "start": 34.58,
+     "end": 35.12
+    },
+    {
+     "w": "us",
+     "start": 35.2,
+     "end": 35.36
+    }
+   ]
+  },
+  {
+   "text": "of the light that came to shine!",
+   "start": 35.74,
+   "end": 39.5,
+   "words": [
+    {
+     "w": "of",
+     "start": 35.74,
+     "end": 35.9
+    },
+    {
+     "w": "the",
+     "start": 35.98,
+     "end": 36.12
+    },
+    {
+     "w": "light",
+     "start": 36.32,
+     "end": 36.62
+    },
+    {
+     "w": "that",
+     "start": 36.68,
+     "end": 36.88
+    },
+    {
+     "w": "came",
+     "start": 37.02,
+     "end": 37.64
+    },
+    {
+     "w": "to",
+     "start": 37.74,
+     "end": 38.2
+    },
+    {
+     "w": "shine!",
+     "start": 38.36,
+     "end": 39.5
+    }
+   ]
+  },
+  {
+   "text": "Fa-la-la! Jesus is the reason!",
+   "start": 39.76,
+   "end": 42.48,
+   "words": [
+    {
+     "w": "Fa-la-la!",
+     "start": 39.76,
+     "end": 40.86
+    },
+    {
+     "w": "Jesus",
+     "start": 41.02,
+     "end": 41.34
+    },
+    {
+     "w": "is",
+     "start": 41.38,
+     "end": 41.5
+    },
+    {
+     "w": "the",
+     "start": 41.7,
+     "end": 41.82
+    },
+    {
+     "w": "reason!",
+     "start": 41.88,
+     "end": 42.48
+    }
+   ]
+  },
+  {
+   "text": "Fa-la-la! Joy in every season!",
+   "start": 42.54,
+   "end": 45.22,
+   "words": [
+    {
+     "w": "Fa-la-la!",
+     "start": 42.54,
+     "end": 43.56
+    },
+    {
+     "w": "Joy",
+     "start": 43.78,
+     "end": 44.1
+    },
+    {
+     "w": "in",
+     "start": 44.18,
+     "end": 44.3
+    },
+    {
+     "w": "every",
+     "start": 44.36,
+     "end": 44.56
+    },
+    {
+     "w": "season!",
+     "start": 44.64,
+     "end": 45.22
+    }
+   ]
+  },
+  {
+   "text": "Deck the treehouse, shout it loud!",
+   "start": 45.34,
+   "end": 47.64,
+   "words": [
+    {
+     "w": "Deck",
+     "start": 45.34,
+     "end": 45.62
+    },
+    {
+     "w": "the",
+     "start": 45.7,
+     "end": 45.9
+    },
+    {
+     "w": "treehouse,",
+     "start": 46.0,
+     "end": 46.56
+    },
+    {
+     "w": "shout",
+     "start": 46.68,
+     "end": 46.94
+    },
+    {
+     "w": "it",
+     "start": 47.0,
+     "end": 47.16
+    },
+    {
+     "w": "loud!",
+     "start": 47.26,
+     "end": 47.64
+    }
+   ]
+  },
+  {
+   "text": "The light of the world is here right now!",
+   "start": 47.92,
+   "end": 50.72,
+   "words": [
+    {
+     "w": "The",
+     "start": 47.92,
+     "end": 48.04
+    },
+    {
+     "w": "light",
+     "start": 48.1,
+     "end": 48.32
+    },
+    {
+     "w": "of",
+     "start": 48.4,
+     "end": 48.56
+    },
+    {
+     "w": "the",
+     "start": 48.62,
+     "end": 48.739999999999995
+    },
+    {
+     "w": "world",
+     "start": 48.8,
+     "end": 49.16
+    },
+    {
+     "w": "is",
+     "start": 49.24,
+     "end": 49.4
+    },
+    {
+     "w": "here",
+     "start": 49.5,
+     "end": 49.76
+    },
+    {
+     "w": "right",
+     "start": 49.86,
+     "end": 50.1
+    },
+    {
+     "w": "now!",
+     "start": 50.2,
+     "end": 50.72
+    }
+   ]
+  },
+  {
+   "text": "See the blazing Yule before us,",
+   "start": 50.88,
+   "end": 53.54,
+   "words": [
+    {
+     "w": "See",
+     "start": 50.88,
+     "end": 51.08
+    },
+    {
+     "w": "the",
+     "start": 51.22,
+     "end": 51.42
+    },
+    {
+     "w": "blazing",
+     "start": 51.52,
+     "end": 52.18
+    },
+    {
+     "w": "Yule",
+     "start": 52.26,
+     "end": 52.48
+    },
+    {
+     "w": "before",
+     "start": 52.62,
+     "end": 53.26
+    },
+    {
+     "w": "us,",
+     "start": 53.36,
+     "end": 53.54
+    }
+   ]
+  },
+  {
+   "text": "Fa-la-la-la-la, la-la-la-la!",
+   "start": 53.62,
+   "end": 55.86,
+   "words": [
+    {
+     "w": "Fa-la-la-la-la,",
+     "start": 53.62,
+     "end": 54.52
+    },
+    {
+     "w": "la-la-la-la!",
+     "start": 54.86,
+     "end": 55.86
+    }
+   ]
+  },
+  {
+   "text": "Strike the harp and join the chorus,",
+   "start": 56.32,
+   "end": 59.08,
+   "words": [
+    {
+     "w": "Strike",
+     "start": 56.32,
+     "end": 56.68
+    },
+    {
+     "w": "the",
+     "start": 56.76,
+     "end": 57.0
+    },
+    {
+     "w": "harp",
+     "start": 57.08,
+     "end": 57.44
+    },
+    {
+     "w": "and",
+     "start": 57.48,
+     "end": 57.66
+    },
+    {
+     "w": "join",
+     "start": 57.78,
+     "end": 58.08
+    },
+    {
+     "w": "the",
+     "start": 58.14,
+     "end": 58.36
+    },
+    {
+     "w": "chorus,",
+     "start": 58.46,
+     "end": 59.08
+    }
+   ]
+  },
+  {
+   "text": "Fa-la-la-la-la, la-la-la-la!",
+   "start": 59.16,
+   "end": 61.4,
+   "words": [
+    {
+     "w": "Fa-la-la-la-la,",
+     "start": 59.16,
+     "end": 60.06
+    },
+    {
+     "w": "la-la-la-la!",
+     "start": 60.38,
+     "end": 61.4
+    }
+   ]
+  },
+  {
+   "text": "Up the ladder to the treehouse,",
+   "start": 62.02,
+   "end": 63.94,
+   "words": [
+    {
+     "w": "Up",
+     "start": 62.02,
+     "end": 62.24
+    },
+    {
+     "w": "the",
+     "start": 62.3,
+     "end": 62.44
+    },
+    {
+     "w": "ladder",
+     "start": 62.62,
+     "end": 62.94
+    },
+    {
+     "w": "to",
+     "start": 63.0,
+     "end": 63.12
+    },
+    {
+     "w": "the",
+     "start": 63.16,
+     "end": 63.279999999999994
+    },
+    {
+     "w": "treehouse,",
+     "start": 63.32,
+     "end": 63.94
+    }
+   ]
+  },
+  {
+   "text": "string the lights up high!",
+   "start": 63.98,
+   "end": 66.34,
+   "words": [
+    {
+     "w": "string",
+     "start": 63.98,
+     "end": 64.3
+    },
+    {
+     "w": "the",
+     "start": 64.379,
+     "end": 64.62
+    },
+    {
+     "w": "lights",
+     "start": 64.7,
+     "end": 65.2
+    },
+    {
+     "w": "up",
+     "start": 65.34,
+     "end": 65.519
+    },
+    {
+     "w": "high!",
+     "start": 65.72,
+     "end": 66.34
+    }
+   ]
+  },
+  {
+   "text": "Every light reminds us",
+   "start": 66.88,
+   "end": 68.56,
+   "words": [
+    {
+     "w": "Every",
+     "start": 66.88,
+     "end": 67.3
+    },
+    {
+     "w": "light",
+     "start": 67.46,
+     "end": 67.74
+    },
+    {
+     "w": "reminds",
+     "start": 67.82,
+     "end": 68.34
+    },
+    {
+     "w": "us",
+     "start": 68.42,
+     "end": 68.56
+    }
+   ]
+  },
+  {
+   "text": "of the light that came to shine!",
+   "start": 68.98,
+   "end": 72.64,
+   "words": [
+    {
+     "w": "of",
+     "start": 68.98,
+     "end": 69.16
+    },
+    {
+     "w": "the",
+     "start": 69.24,
+     "end": 69.36
+    },
+    {
+     "w": "light",
+     "start": 69.56,
+     "end": 69.86
+    },
+    {
+     "w": "that",
+     "start": 69.94,
+     "end": 70.14
+    },
+    {
+     "w": "came",
+     "start": 70.26,
+     "end": 71.04
+    },
+    {
+     "w": "to",
+     "start": 71.14,
+     "end": 71.5
+    },
+    {
+     "w": "shine!",
+     "start": 71.6,
+     "end": 72.64
+    }
+   ]
+  },
+  {
+   "text": "Tinsel and the presents are fun, it's true,",
+   "start": 73.0,
+   "end": 77.7,
+   "words": [
+    {
+     "w": "Tinsel",
+     "start": 73.0,
+     "end": 73.68
+    },
+    {
+     "w": "and",
+     "start": 73.78,
+     "end": 74.0
+    },
+    {
+     "w": "the",
+     "start": 74.1,
+     "end": 74.22
+    },
+    {
+     "w": "presents",
+     "start": 74.38,
+     "end": 75.06
+    },
+    {
+     "w": "are",
+     "start": 75.48,
+     "end": 75.68
+    },
+    {
+     "w": "fun,",
+     "start": 75.82,
+     "end": 76.08
+    },
+    {
+     "w": "it's",
+     "start": 76.58,
+     "end": 77.04
+    },
+    {
+     "w": "true,",
+     "start": 77.14,
+     "end": 77.7
+    }
+   ]
+  },
+  {
+   "text": "but the greatest gift is Jesus, and He came for you!",
+   "start": 78.06,
+   "end": 83.2,
+   "words": [
+    {
+     "w": "but",
+     "start": 78.06,
+     "end": 78.32
+    },
+    {
+     "w": "the",
+     "start": 78.38,
+     "end": 78.5
+    },
+    {
+     "w": "greatest",
+     "start": 78.56,
+     "end": 79.18
+    },
+    {
+     "w": "gift",
+     "start": 79.26,
+     "end": 79.58
+    },
+    {
+     "w": "is",
+     "start": 79.68,
+     "end": 79.86
+    },
+    {
+     "w": "Jesus,",
+     "start": 79.96,
+     "end": 80.62
+    },
+    {
+     "w": "and",
+     "start": 80.68,
+     "end": 80.92
+    },
+    {
+     "w": "He",
+     "start": 81.0,
+     "end": 81.18
+    },
+    {
+     "w": "came",
+     "start": 81.28,
+     "end": 81.96
+    },
+    {
+     "w": "for",
+     "start": 82.04,
+     "end": 82.5
+    },
+    {
+     "w": "you!",
+     "start": 82.76,
+     "end": 83.2
+    }
+   ]
+  },
+  {
+   "text": "Fa-la-la! Jesus is the reason!",
+   "start": 84.12,
+   "end": 86.74,
+   "words": [
+    {
+     "w": "Fa-la-la!",
+     "start": 84.12,
+     "end": 85.08
+    },
+    {
+     "w": "Jesus",
+     "start": 85.32,
+     "end": 85.8
+    },
+    {
+     "w": "is",
+     "start": 85.86,
+     "end": 85.98
+    },
+    {
+     "w": "the",
+     "start": 86.0,
+     "end": 86.12
+    },
+    {
+     "w": "reason!",
+     "start": 86.18,
+     "end": 86.74
+    }
+   ]
+  },
+  {
+   "text": "Fa-la-la! Joy in every season!",
+   "start": 86.86,
+   "end": 89.52,
+   "words": [
+    {
+     "w": "Fa-la-la!",
+     "start": 86.86,
+     "end": 87.8
+    },
+    {
+     "w": "Joy",
+     "start": 88.06,
+     "end": 88.4
+    },
+    {
+     "w": "in",
+     "start": 88.46,
+     "end": 88.58
+    },
+    {
+     "w": "every",
+     "start": 88.66,
+     "end": 88.84
+    },
+    {
+     "w": "season!",
+     "start": 88.94,
+     "end": 89.52
+    }
+   ]
+  },
+  {
+   "text": "Deck the treehouse, shout it loud!",
+   "start": 89.62,
+   "end": 91.88,
+   "words": [
+    {
+     "w": "Deck",
+     "start": 89.62,
+     "end": 89.9
+    },
+    {
+     "w": "the",
+     "start": 89.98,
+     "end": 90.16
+    },
+    {
+     "w": "treehouse,",
+     "start": 90.26,
+     "end": 90.82
+    },
+    {
+     "w": "shout",
+     "start": 90.94,
+     "end": 91.2
+    },
+    {
+     "w": "it",
+     "start": 91.26,
+     "end": 91.42
+    },
+    {
+     "w": "loud!",
+     "start": 91.52,
+     "end": 91.88
+    }
+   ]
+  },
+  {
+   "text": "The light of the world is here right now!",
+   "start": 92.16,
+   "end": 94.98,
+   "words": [
+    {
+     "w": "The",
+     "start": 92.16,
+     "end": 92.28
+    },
+    {
+     "w": "light",
+     "start": 92.36,
+     "end": 92.58
+    },
+    {
+     "w": "of",
+     "start": 92.64,
+     "end": 92.8
+    },
+    {
+     "w": "the",
+     "start": 92.88,
+     "end": 93.0
+    },
+    {
+     "w": "world",
+     "start": 93.06,
+     "end": 93.4
+    },
+    {
+     "w": "is",
+     "start": 93.5,
+     "end": 93.66
+    },
+    {
+     "w": "here",
+     "start": 93.72,
+     "end": 94.0
+    },
+    {
+     "w": "right",
+     "start": 94.1,
+     "end": 94.36
+    },
+    {
+     "w": "now!",
+     "start": 94.44,
+     "end": 94.98
+    }
+   ]
+  },
+  {
+   "text": "Fa-la-la! Jesus is the reason!",
+   "start": 95.1,
+   "end": 97.74,
+   "words": [
+    {
+     "w": "Fa-la-la!",
+     "start": 95.1,
+     "end": 96.1
+    },
+    {
+     "w": "Jesus",
+     "start": 96.32,
+     "end": 96.8
+    },
+    {
+     "w": "is",
+     "start": 96.86,
+     "end": 96.98
+    },
+    {
+     "w": "the",
+     "start": 97.02,
+     "end": 97.14
+    },
+    {
+     "w": "reason!",
+     "start": 97.2,
+     "end": 97.74
+    }
+   ]
+  },
+  {
+   "text": "Fa-la-la! Joy in every season!",
+   "start": 97.86,
+   "end": 100.5,
+   "words": [
+    {
+     "w": "Fa-la-la!",
+     "start": 97.86,
+     "end": 98.84
+    },
+    {
+     "w": "Joy",
+     "start": 99.06,
+     "end": 99.38
+    },
+    {
+     "w": "in",
+     "start": 99.46,
+     "end": 99.58
+    },
+    {
+     "w": "every",
+     "start": 99.64,
+     "end": 99.84
+    },
+    {
+     "w": "season!",
+     "start": 99.94,
+     "end": 100.5
+    }
+   ]
+  },
+  {
+   "text": "Deck the treehouse, shout it loud!",
+   "start": 100.6,
+   "end": 102.86,
+   "words": [
+    {
+     "w": "Deck",
+     "start": 100.6,
+     "end": 100.88
+    },
+    {
+     "w": "the",
+     "start": 100.96,
+     "end": 101.16
+    },
+    {
+     "w": "treehouse,",
+     "start": 101.26,
+     "end": 101.8
+    },
+    {
+     "w": "shout",
+     "start": 101.94,
+     "end": 102.2
+    },
+    {
+     "w": "it",
+     "start": 102.24,
+     "end": 102.4
+    },
+    {
+     "w": "loud!",
+     "start": 102.52,
+     "end": 102.86
+    }
+   ]
+  },
+  {
+   "text": "The light of the world is here right now!",
+   "start": 103.18,
+   "end": 106.42,
+   "words": [
+    {
+     "w": "The",
+     "start": 103.18,
+     "end": 103.30000000000001
+    },
+    {
+     "w": "light",
+     "start": 103.36,
+     "end": 103.58
+    },
+    {
+     "w": "of",
+     "start": 103.66,
+     "end": 103.8
+    },
+    {
+     "w": "the",
+     "start": 103.88,
+     "end": 104.0
+    },
+    {
+     "w": "world",
+     "start": 104.06,
+     "end": 104.4
+    },
+    {
+     "w": "is",
+     "start": 104.5,
+     "end": 104.68
+    },
+    {
+     "w": "here",
+     "start": 104.74,
+     "end": 105.22
+    },
+    {
+     "w": "right",
+     "start": 105.44,
+     "end": 106.02
+    },
+    {
+     "w": "now!",
+     "start": 106.12,
+     "end": 106.42
+    }
+   ]
+  },
+  {
+   "text": "Fa-la-la-la-la!",
+   "start": 108.12,
+   "end": 109.14,
+   "words": [
+    {
+     "w": "Fa-la-la-la-la!",
+     "start": 108.12,
+     "end": 109.14
+    }
+   ]
+  },
+  {
+   "text": "Fa-la-la-la-la!",
+   "start": 110.88,
+   "end": 111.9,
+   "words": [
+    {
+     "w": "Fa-la-la-la-la!",
+     "start": 110.88,
+     "end": 111.9
+    }
+   ]
+  },
+  {
+   "text": "Jesus!",
+   "start": 114.3,
+   "end": 116.02,
+   "words": [
+    {
+     "w": "Jesus!",
+     "start": 114.3,
+     "end": 116.02
+    }
+   ]
+  }
+ ]
+}

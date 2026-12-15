@@ -1,0 +1,1221 @@
+{
+ "song": "Jingle Bells",
+ "artist": "The Boom Squad",
+ "album": "Christmas Classics, Vol. 1",
+ "audio": "../05-Jingle-Bells.mp3",
+ "timing_source": "ElevenLabs Scribe v1 word timestamps (whisper model downloads are blocked in this environment), curated by hand against the traditional text; times are seconds from the start of the mp3",
+ "lines": [
+  {
+   "text": "Hoverboard sleigh! Hold on tight!",
+   "start": 8.32,
+   "end": 11.8,
+   "words": [
+    {
+     "w": "Hoverboard",
+     "start": 8.32,
+     "end": 8.96
+    },
+    {
+     "w": "sleigh!",
+     "start": 9.08,
+     "end": 9.6
+    },
+    {
+     "w": "Hold",
+     "start": 9.78,
+     "end": 10.54
+    },
+    {
+     "w": "on",
+     "start": 10.64,
+     "end": 11.08
+    },
+    {
+     "w": "tight!",
+     "start": 11.24,
+     "end": 11.8
+    }
+   ]
+  },
+  {
+   "text": "Dashing through the snow",
+   "start": 12.74,
+   "end": 14.48,
+   "words": [
+    {
+     "w": "Dashing",
+     "start": 12.74,
+     "end": 13.38
+    },
+    {
+     "w": "through",
+     "start": 13.46,
+     "end": 13.78
+    },
+    {
+     "w": "the",
+     "start": 13.84,
+     "end": 13.96
+    },
+    {
+     "w": "snow",
+     "start": 14.0,
+     "end": 14.48
+    }
+   ]
+  },
+  {
+   "text": "on a hoverboard today,",
+   "start": 15.2,
+   "end": 17.32,
+   "words": [
+    {
+     "w": "on",
+     "start": 15.2,
+     "end": 15.34
+    },
+    {
+     "w": "a",
+     "start": 15.38,
+     "end": 15.5
+    },
+    {
+     "w": "hoverboard",
+     "start": 15.54,
+     "end": 16.72
+    },
+    {
+     "w": "today,",
+     "start": 16.8,
+     "end": 17.32
+    }
+   ]
+  },
+  {
+   "text": "o'er the fields we go,",
+   "start": 18.48,
+   "end": 20.38,
+   "words": [
+    {
+     "w": "o'er",
+     "start": 18.48,
+     "end": 18.94
+    },
+    {
+     "w": "the",
+     "start": 19.0,
+     "end": 19.12
+    },
+    {
+     "w": "fields",
+     "start": 19.18,
+     "end": 19.52
+    },
+    {
+     "w": "we",
+     "start": 19.6,
+     "end": 19.78
+    },
+    {
+     "w": "go,",
+     "start": 19.92,
+     "end": 20.38
+    }
+   ]
+  },
+  {
+   "text": "laughing all the way!",
+   "start": 21.4,
+   "end": 23.34,
+   "words": [
+    {
+     "w": "laughing",
+     "start": 21.4,
+     "end": 22.3
+    },
+    {
+     "w": "all",
+     "start": 22.4,
+     "end": 22.64
+    },
+    {
+     "w": "the",
+     "start": 22.68,
+     "end": 22.8
+    },
+    {
+     "w": "way!",
+     "start": 22.86,
+     "end": 23.34
+    }
+   ]
+  },
+  {
+   "text": "Jingle bells, jingle bells, jingle all the way!",
+   "start": 24.5,
+   "end": 26.98,
+   "words": [
+    {
+     "w": "Jingle",
+     "start": 24.5,
+     "end": 24.78
+    },
+    {
+     "w": "bells,",
+     "start": 24.86,
+     "end": 25.16
+    },
+    {
+     "w": "jingle",
+     "start": 25.24,
+     "end": 25.52
+    },
+    {
+     "w": "bells,",
+     "start": 25.6,
+     "end": 25.9
+    },
+    {
+     "w": "jingle",
+     "start": 25.98,
+     "end": 26.32
+    },
+    {
+     "w": "all",
+     "start": 26.36,
+     "end": 26.48
+    },
+    {
+     "w": "the",
+     "start": 26.56,
+     "end": 26.68
+    },
+    {
+     "w": "way!",
+     "start": 26.72,
+     "end": 26.98
+    }
+   ]
+  },
+  {
+   "text": "Oh, what fun it is to ride",
+   "start": 27.1,
+   "end": 28.52,
+   "words": [
+    {
+     "w": "Oh,",
+     "start": 27.1,
+     "end": 27.22
+    },
+    {
+     "w": "what",
+     "start": 27.24,
+     "end": 27.38
+    },
+    {
+     "w": "fun",
+     "start": 27.44,
+     "end": 27.64
+    },
+    {
+     "w": "it",
+     "start": 27.7,
+     "end": 27.82
+    },
+    {
+     "w": "is",
+     "start": 27.84,
+     "end": 27.96
+    },
+    {
+     "w": "to",
+     "start": 27.98,
+     "end": 28.1
+    },
+    {
+     "w": "ride",
+     "start": 28.18,
+     "end": 28.52
+    }
+   ]
+  },
+  {
+   "text": "with the Boom Squad Christmas Day!",
+   "start": 28.56,
+   "end": 30.5,
+   "words": [
+    {
+     "w": "with",
+     "start": 28.56,
+     "end": 28.68
+    },
+    {
+     "w": "the",
+     "start": 28.72,
+     "end": 28.84
+    },
+    {
+     "w": "Boom",
+     "start": 28.9,
+     "end": 29.1
+    },
+    {
+     "w": "Squad",
+     "start": 29.2,
+     "end": 29.54
+    },
+    {
+     "w": "Christmas",
+     "start": 29.6,
+     "end": 30.1
+    },
+    {
+     "w": "Day!",
+     "start": 30.18,
+     "end": 30.5
+    }
+   ]
+  },
+  {
+   "text": "Jingle bells, jingle bells, jingle bells!",
+   "start": 30.72,
+   "end": 32.94,
+   "words": [
+    {
+     "w": "Jingle",
+     "start": 30.72,
+     "end": 31.04
+    },
+    {
+     "w": "bells,",
+     "start": 31.12,
+     "end": 31.44
+    },
+    {
+     "w": "jingle",
+     "start": 31.48,
+     "end": 31.74
+    },
+    {
+     "w": "bells,",
+     "start": 31.84,
+     "end": 32.18
+    },
+    {
+     "w": "jingle",
+     "start": 32.22,
+     "end": 32.5
+    },
+    {
+     "w": "bells!",
+     "start": 32.58,
+     "end": 32.94
+    }
+   ]
+  },
+  {
+   "text": "Oh, what fun it is to ride",
+   "start": 33.0,
+   "end": 34.4,
+   "words": [
+    {
+     "w": "Oh,",
+     "start": 33.0,
+     "end": 33.12
+    },
+    {
+     "w": "what",
+     "start": 33.12,
+     "end": 33.24
+    },
+    {
+     "w": "fun",
+     "start": 33.32,
+     "end": 33.52
+    },
+    {
+     "w": "it",
+     "start": 33.56,
+     "end": 33.68
+    },
+    {
+     "w": "is",
+     "start": 33.72,
+     "end": 33.84
+    },
+    {
+     "w": "to",
+     "start": 33.86,
+     "end": 33.98
+    },
+    {
+     "w": "ride",
+     "start": 34.06,
+     "end": 34.4
+    }
+   ]
+  },
+  {
+   "text": "with the Boom Squad Christmas Day!",
+   "start": 34.44,
+   "end": 36.22,
+   "words": [
+    {
+     "w": "with",
+     "start": 34.44,
+     "end": 34.56
+    },
+    {
+     "w": "the",
+     "start": 34.6,
+     "end": 34.72
+    },
+    {
+     "w": "Boom",
+     "start": 34.76,
+     "end": 35.02
+    },
+    {
+     "w": "Squad",
+     "start": 35.1,
+     "end": 35.4
+    },
+    {
+     "w": "Christmas",
+     "start": 35.48,
+     "end": 35.98
+    },
+    {
+     "w": "Day!",
+     "start": 36.06,
+     "end": 36.22
+    }
+   ]
+  },
+  {
+   "text": "Bells on Ratchet's board,",
+   "start": 36.28,
+   "end": 38.04,
+   "words": [
+    {
+     "w": "Bells",
+     "start": 36.28,
+     "end": 36.62
+    },
+    {
+     "w": "on",
+     "start": 36.7,
+     "end": 36.92
+    },
+    {
+     "w": "Ratchet's",
+     "start": 37.0,
+     "end": 37.46
+    },
+    {
+     "w": "board,",
+     "start": 37.56,
+     "end": 38.04
+    }
+   ]
+  },
+  {
+   "text": "making spirits bright!",
+   "start": 39.02,
+   "end": 41.0,
+   "words": [
+    {
+     "w": "making",
+     "start": 39.02,
+     "end": 39.76
+    },
+    {
+     "w": "spirits",
+     "start": 39.82,
+     "end": 40.34
+    },
+    {
+     "w": "bright!",
+     "start": 40.46,
+     "end": 41.0
+    }
+   ]
+  },
+  {
+   "text": "But the best part of the ride",
+   "start": 41.56,
+   "end": 44.22,
+   "words": [
+    {
+     "w": "But",
+     "start": 41.56,
+     "end": 41.68
+    },
+    {
+     "w": "the",
+     "start": 41.78,
+     "end": 41.9
+    },
+    {
+     "w": "best",
+     "start": 41.96,
+     "end": 42.34
+    },
+    {
+     "w": "part",
+     "start": 42.5,
+     "end": 42.88
+    },
+    {
+     "w": "of",
+     "start": 42.94,
+     "end": 43.16
+    },
+    {
+     "w": "the",
+     "start": 43.24,
+     "end": 43.36
+    },
+    {
+     "w": "ride",
+     "start": 43.44,
+     "end": 44.22
+    }
+   ]
+  },
+  {
+   "text": "is where we're going tonight!",
+   "start": 44.62,
+   "end": 47.6,
+   "words": [
+    {
+     "w": "is",
+     "start": 44.62,
+     "end": 44.8
+    },
+    {
+     "w": "where",
+     "start": 44.88,
+     "end": 45.36
+    },
+    {
+     "w": "we're",
+     "start": 45.44,
+     "end": 45.72
+    },
+    {
+     "w": "going",
+     "start": 45.8,
+     "end": 46.12
+    },
+    {
+     "w": "tonight!",
+     "start": 46.16,
+     "end": 47.6
+    }
+   ]
+  },
+  {
+   "text": "We're racing to the manger, racing to the King!",
+   "start": 47.82,
+   "end": 50.52,
+   "words": [
+    {
+     "w": "We're",
+     "start": 47.82,
+     "end": 47.96
+    },
+    {
+     "w": "racing",
+     "start": 48.0,
+     "end": 48.3
+    },
+    {
+     "w": "to",
+     "start": 48.36,
+     "end": 48.5
+    },
+    {
+     "w": "the",
+     "start": 48.56,
+     "end": 48.68
+    },
+    {
+     "w": "manger,",
+     "start": 48.74,
+     "end": 49.24
+    },
+    {
+     "w": "racing",
+     "start": 49.3,
+     "end": 49.78
+    },
+    {
+     "w": "to",
+     "start": 49.84,
+     "end": 49.96
+    },
+    {
+     "w": "the",
+     "start": 50.02,
+     "end": 50.14
+    },
+    {
+     "w": "King!",
+     "start": 50.2,
+     "end": 50.52
+    }
+   ]
+  },
+  {
+   "text": "That's the real reason all the bells ring!",
+   "start": 50.76,
+   "end": 53.78,
+   "words": [
+    {
+     "w": "That's",
+     "start": 50.76,
+     "end": 51.06
+    },
+    {
+     "w": "the",
+     "start": 51.12,
+     "end": 51.24
+    },
+    {
+     "w": "real",
+     "start": 51.32,
+     "end": 51.62
+    },
+    {
+     "w": "reason",
+     "start": 51.68,
+     "end": 52.04
+    },
+    {
+     "w": "all",
+     "start": 52.1,
+     "end": 52.22
+    },
+    {
+     "w": "the",
+     "start": 52.24,
+     "end": 52.36
+    },
+    {
+     "w": "bells",
+     "start": 52.6,
+     "end": 53.08
+    },
+    {
+     "w": "ring!",
+     "start": 53.16,
+     "end": 53.78
+    }
+   ]
+  },
+  {
+   "text": "Jingle bells, jingle bells, jingle all the way!",
+   "start": 53.88,
+   "end": 56.36,
+   "words": [
+    {
+     "w": "Jingle",
+     "start": 53.88,
+     "end": 54.16
+    },
+    {
+     "w": "bells,",
+     "start": 54.24,
+     "end": 54.54
+    },
+    {
+     "w": "jingle",
+     "start": 54.62,
+     "end": 54.88
+    },
+    {
+     "w": "bells,",
+     "start": 54.96,
+     "end": 55.3
+    },
+    {
+     "w": "jingle",
+     "start": 55.36,
+     "end": 55.64
+    },
+    {
+     "w": "all",
+     "start": 55.72,
+     "end": 55.84
+    },
+    {
+     "w": "the",
+     "start": 55.9,
+     "end": 56.02
+    },
+    {
+     "w": "way!",
+     "start": 56.08,
+     "end": 56.36
+    }
+   ]
+  },
+  {
+   "text": "Oh, what fun it is to ride",
+   "start": 56.46,
+   "end": 57.86,
+   "words": [
+    {
+     "w": "Oh,",
+     "start": 56.46,
+     "end": 56.58
+    },
+    {
+     "w": "what",
+     "start": 56.6,
+     "end": 56.72
+    },
+    {
+     "w": "fun",
+     "start": 56.82,
+     "end": 57.0
+    },
+    {
+     "w": "it",
+     "start": 57.06,
+     "end": 57.18
+    },
+    {
+     "w": "is",
+     "start": 57.22,
+     "end": 57.34
+    },
+    {
+     "w": "to",
+     "start": 57.36,
+     "end": 57.48
+    },
+    {
+     "w": "ride",
+     "start": 57.54,
+     "end": 57.86
+    }
+   ]
+  },
+  {
+   "text": "with the Boom Squad Christmas Day!",
+   "start": 57.9,
+   "end": 59.7,
+   "words": [
+    {
+     "w": "with",
+     "start": 57.9,
+     "end": 58.04
+    },
+    {
+     "w": "the",
+     "start": 58.08,
+     "end": 58.2
+    },
+    {
+     "w": "Boom",
+     "start": 58.28,
+     "end": 58.5
+    },
+    {
+     "w": "Squad",
+     "start": 58.6,
+     "end": 58.9
+    },
+    {
+     "w": "Christmas",
+     "start": 58.94,
+     "end": 59.44
+    },
+    {
+     "w": "Day!",
+     "start": 59.56,
+     "end": 59.7
+    }
+   ]
+  },
+  {
+   "text": "Jingle bells, the bells are ringing loud!",
+   "start": 59.74,
+   "end": 62.28,
+   "words": [
+    {
+     "w": "Jingle",
+     "start": 59.74,
+     "end": 60.32
+    },
+    {
+     "w": "bells,",
+     "start": 60.48,
+     "end": 60.96
+    },
+    {
+     "w": "the",
+     "start": 61.02,
+     "end": 61.14
+    },
+    {
+     "w": "bells",
+     "start": 61.18,
+     "end": 61.38
+    },
+    {
+     "w": "are",
+     "start": 61.42,
+     "end": 61.54
+    },
+    {
+     "w": "ringing",
+     "start": 61.58,
+     "end": 61.88
+    },
+    {
+     "w": "loud!",
+     "start": 61.96,
+     "end": 62.28
+    }
+   ]
+  },
+  {
+   "text": "Jesus came for everyone, sing it to the crowd!",
+   "start": 62.66,
+   "end": 65.2,
+   "words": [
+    {
+     "w": "Jesus",
+     "start": 62.66,
+     "end": 62.96
+    },
+    {
+     "w": "came",
+     "start": 63.02,
+     "end": 63.16
+    },
+    {
+     "w": "for",
+     "start": 63.22,
+     "end": 63.38
+    },
+    {
+     "w": "everyone,",
+     "start": 63.46,
+     "end": 64.0
+    },
+    {
+     "w": "sing",
+     "start": 64.12,
+     "end": 64.28
+    },
+    {
+     "w": "it",
+     "start": 64.34,
+     "end": 64.46
+    },
+    {
+     "w": "to",
+     "start": 64.5,
+     "end": 64.62
+    },
+    {
+     "w": "the",
+     "start": 64.68,
+     "end": 64.8
+    },
+    {
+     "w": "crowd!",
+     "start": 64.84,
+     "end": 65.2
+    }
+   ]
+  },
+  {
+   "text": "Jingle bells, jingle bells, jingle all the way!",
+   "start": 65.6,
+   "end": 68.08,
+   "words": [
+    {
+     "w": "Jingle",
+     "start": 65.6,
+     "end": 65.9
+    },
+    {
+     "w": "bells,",
+     "start": 65.96,
+     "end": 66.26
+    },
+    {
+     "w": "jingle",
+     "start": 66.34,
+     "end": 66.62
+    },
+    {
+     "w": "bells,",
+     "start": 66.7,
+     "end": 67.0
+    },
+    {
+     "w": "jingle",
+     "start": 67.08,
+     "end": 67.36
+    },
+    {
+     "w": "all",
+     "start": 67.46,
+     "end": 67.58
+    },
+    {
+     "w": "the",
+     "start": 67.62,
+     "end": 67.74
+    },
+    {
+     "w": "way!",
+     "start": 67.8,
+     "end": 68.08
+    }
+   ]
+  },
+  {
+   "text": "Oh, what fun it is to ride",
+   "start": 68.18,
+   "end": 69.58,
+   "words": [
+    {
+     "w": "Oh,",
+     "start": 68.18,
+     "end": 68.3
+    },
+    {
+     "w": "what",
+     "start": 68.32,
+     "end": 68.44
+    },
+    {
+     "w": "fun",
+     "start": 68.54,
+     "end": 68.7
+    },
+    {
+     "w": "it",
+     "start": 68.78,
+     "end": 68.9
+    },
+    {
+     "w": "is",
+     "start": 68.94,
+     "end": 69.06
+    },
+    {
+     "w": "to",
+     "start": 69.08,
+     "end": 69.2
+    },
+    {
+     "w": "ride",
+     "start": 69.28,
+     "end": 69.58
+    }
+   ]
+  },
+  {
+   "text": "with the Boom Squad Christmas Day!",
+   "start": 69.64,
+   "end": 71.42,
+   "words": [
+    {
+     "w": "with",
+     "start": 69.64,
+     "end": 69.76
+    },
+    {
+     "w": "the",
+     "start": 69.82,
+     "end": 69.94
+    },
+    {
+     "w": "Boom",
+     "start": 70.0,
+     "end": 70.22
+    },
+    {
+     "w": "Squad",
+     "start": 70.3,
+     "end": 70.6
+    },
+    {
+     "w": "Christmas",
+     "start": 70.68,
+     "end": 71.18
+    },
+    {
+     "w": "Day!",
+     "start": 71.26,
+     "end": 71.42
+    }
+   ]
+  },
+  {
+   "text": "Jingle bells, jingle bells, jingle all the way!",
+   "start": 71.48,
+   "end": 73.82,
+   "words": [
+    {
+     "w": "Jingle",
+     "start": 71.48,
+     "end": 71.76
+    },
+    {
+     "w": "bells,",
+     "start": 71.82,
+     "end": 72.1
+    },
+    {
+     "w": "jingle",
+     "start": 72.2,
+     "end": 72.48
+    },
+    {
+     "w": "bells,",
+     "start": 72.56,
+     "end": 72.74
+    },
+    {
+     "w": "jingle",
+     "start": 72.8,
+     "end": 73.2
+    },
+    {
+     "w": "all",
+     "start": 73.32,
+     "end": 73.44
+    },
+    {
+     "w": "the",
+     "start": 73.48,
+     "end": 73.6
+    },
+    {
+     "w": "way!",
+     "start": 73.64,
+     "end": 73.82
+    }
+   ]
+  },
+  {
+   "text": "Jingle bells, jingle bells, jingle all the way!",
+   "start": 74.4,
+   "end": 76.74,
+   "words": [
+    {
+     "w": "Jingle",
+     "start": 74.4,
+     "end": 74.7
+    },
+    {
+     "w": "bells,",
+     "start": 74.76,
+     "end": 75.08
+    },
+    {
+     "w": "jingle",
+     "start": 75.12,
+     "end": 75.38
+    },
+    {
+     "w": "bells,",
+     "start": 75.48,
+     "end": 75.64
+    },
+    {
+     "w": "jingle",
+     "start": 75.72,
+     "end": 76.12
+    },
+    {
+     "w": "all",
+     "start": 76.24,
+     "end": 76.38
+    },
+    {
+     "w": "the",
+     "start": 76.42,
+     "end": 76.54
+    },
+    {
+     "w": "way!",
+     "start": 76.56,
+     "end": 76.74
+    }
+   ]
+  },
+  {
+   "text": "Jingle bells, jingle bells, jingle all the way!",
+   "start": 77.32,
+   "end": 79.66,
+   "words": [
+    {
+     "w": "Jingle",
+     "start": 77.32,
+     "end": 77.6
+    },
+    {
+     "w": "bells,",
+     "start": 77.68,
+     "end": 78.0
+    },
+    {
+     "w": "jingle",
+     "start": 78.06,
+     "end": 78.32
+    },
+    {
+     "w": "bells,",
+     "start": 78.4,
+     "end": 78.7
+    },
+    {
+     "w": "jingle",
+     "start": 78.78,
+     "end": 79.06
+    },
+    {
+     "w": "all",
+     "start": 79.16,
+     "end": 79.28
+    },
+    {
+     "w": "the",
+     "start": 79.34,
+     "end": 79.46
+    },
+    {
+     "w": "way!",
+     "start": 79.5,
+     "end": 79.66
+    }
+   ]
+  },
+  {
+   "text": "Oh, what fun it is to ride",
+   "start": 79.76,
+   "end": 81.28,
+   "words": [
+    {
+     "w": "Oh,",
+     "start": 79.76,
+     "end": 79.96
+    },
+    {
+     "w": "what",
+     "start": 80.04,
+     "end": 80.16
+    },
+    {
+     "w": "fun",
+     "start": 80.24,
+     "end": 80.42
+    },
+    {
+     "w": "it",
+     "start": 80.48,
+     "end": 80.6
+    },
+    {
+     "w": "is",
+     "start": 80.66,
+     "end": 80.78
+    },
+    {
+     "w": "to",
+     "start": 80.8,
+     "end": 80.92
+    },
+    {
+     "w": "ride",
+     "start": 80.98,
+     "end": 81.28
+    }
+   ]
+  },
+  {
+   "text": "with the Boom Squad Christmas Day!",
+   "start": 81.34,
+   "end": 83.32,
+   "words": [
+    {
+     "w": "with",
+     "start": 81.34,
+     "end": 81.48
+    },
+    {
+     "w": "the",
+     "start": 81.52,
+     "end": 81.64
+    },
+    {
+     "w": "Boom",
+     "start": 81.7,
+     "end": 81.92
+    },
+    {
+     "w": "Squad",
+     "start": 82.0,
+     "end": 82.3
+    },
+    {
+     "w": "Christmas",
+     "start": 82.38,
+     "end": 82.86
+    },
+    {
+     "w": "Day!",
+     "start": 82.96,
+     "end": 83.32
+    }
+   ]
+  },
+  {
+   "text": "Jingle all the way to Jesus!",
+   "start": 86.08,
+   "end": 89.74,
+   "words": [
+    {
+     "w": "Jingle",
+     "start": 86.08,
+     "end": 86.68
+    },
+    {
+     "w": "all",
+     "start": 86.9,
+     "end": 87.12
+    },
+    {
+     "w": "the",
+     "start": 87.18,
+     "end": 87.3
+    },
+    {
+     "w": "way",
+     "start": 87.36,
+     "end": 87.66
+    },
+    {
+     "w": "to",
+     "start": 88.62,
+     "end": 88.88
+    },
+    {
+     "w": "Jesus!",
+     "start": 89.02,
+     "end": 89.74
+    }
+   ]
+  }
+ ]
+}

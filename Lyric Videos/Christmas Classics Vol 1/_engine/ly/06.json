@@ -1,0 +1,749 @@
+{
+ "lines": [
+  {
+   "text": "Countdown to Gloria!",
+   "start": 3.6,
+   "end": 6.5,
+   "words": [
+    {
+     "w": "Countdown",
+     "start": 3.6,
+     "end": 4.58
+    },
+    {
+     "w": "to",
+     "start": 4.94,
+     "end": 5.16
+    },
+    {
+     "w": "Gloria!",
+     "start": 5.3,
+     "end": 6.5
+    }
+   ]
+  },
+  {
+   "text": "Three, two, one!",
+   "start": 7.08,
+   "end": 9.16,
+   "words": [
+    {
+     "w": "Three,",
+     "start": 7.08,
+     "end": 7.34
+    },
+    {
+     "w": "two,",
+     "start": 7.98,
+     "end": 8.24
+    },
+    {
+     "w": "one!",
+     "start": 8.88,
+     "end": 9.16
+    }
+   ]
+  },
+  {
+   "text": "Angels we have heard on high,",
+   "start": 12.36,
+   "end": 15.3,
+   "words": [
+    {
+     "w": "Angels",
+     "start": 12.36,
+     "end": 13.14
+    },
+    {
+     "w": "we",
+     "start": 13.24,
+     "end": 13.5
+    },
+    {
+     "w": "have",
+     "start": 13.62,
+     "end": 13.96
+    },
+    {
+     "w": "heard",
+     "start": 14.04,
+     "end": 14.48
+    },
+    {
+     "w": "on",
+     "start": 14.56,
+     "end": 14.78
+    },
+    {
+     "w": "high,",
+     "start": 14.86,
+     "end": 15.3
+    }
+   ]
+  },
+  {
+   "text": "sweetly singing o'er the plains,",
+   "start": 15.7,
+   "end": 18.84,
+   "words": [
+    {
+     "w": "sweetly",
+     "start": 15.7,
+     "end": 16.48
+    },
+    {
+     "w": "singing",
+     "start": 16.58,
+     "end": 17.36
+    },
+    {
+     "w": "o'er",
+     "start": 17.54,
+     "end": 18.04
+    },
+    {
+     "w": "the",
+     "start": 18.1,
+     "end": 18.220000000000002
+    },
+    {
+     "w": "plains,",
+     "start": 18.28,
+     "end": 18.84
+    }
+   ]
+  },
+  {
+   "text": "and the mountains in reply",
+   "start": 19.24,
+   "end": 22.16,
+   "words": [
+    {
+     "w": "and",
+     "start": 19.24,
+     "end": 19.74
+    },
+    {
+     "w": "the",
+     "start": 19.84,
+     "end": 19.96
+    },
+    {
+     "w": "mountains",
+     "start": 20.06,
+     "end": 20.9
+    },
+    {
+     "w": "in",
+     "start": 20.98,
+     "end": 21.24
+    },
+    {
+     "w": "reply",
+     "start": 21.36,
+     "end": 22.16
+    }
+   ]
+  },
+  {
+   "text": "echoing their joyous strains.",
+   "start": 22.64,
+   "end": 25.7,
+   "words": [
+    {
+     "w": "echoing",
+     "start": 22.64,
+     "end": 23.82
+    },
+    {
+     "w": "their",
+     "start": 23.9,
+     "end": 24.22
+    },
+    {
+     "w": "joyous",
+     "start": 24.34,
+     "end": 24.96
+    },
+    {
+     "w": "strains.",
+     "start": 25.12,
+     "end": 25.7
+    }
+   ]
+  },
+  {
+   "text": "Lights flashing, hearts racing, get ready!",
+   "start": 26.46,
+   "end": 32.72,
+   "words": [
+    {
+     "w": "Lights",
+     "start": 26.46,
+     "end": 26.78
+    },
+    {
+     "w": "flashing,",
+     "start": 26.88,
+     "end": 27.62
+    },
+    {
+     "w": "hearts",
+     "start": 29.88,
+     "end": 30.22
+    },
+    {
+     "w": "racing,",
+     "start": 30.32,
+     "end": 31.02
+    },
+    {
+     "w": "get",
+     "start": 31.62,
+     "end": 31.96
+    },
+    {
+     "w": "ready!",
+     "start": 32.06,
+     "end": 32.72
+    }
+   ]
+  },
+  {
+   "text": "Glo-o-o-o-ria,",
+   "start": 32.86,
+   "end": 36.2,
+   "words": [
+    {
+     "w": "Glo-o-o-o-ria,",
+     "start": 32.86,
+     "end": 36.2
+    }
+   ]
+  },
+  {
+   "text": "in excelsis Deo!",
+   "start": 36.4,
+   "end": 39.26,
+   "words": [
+    {
+     "w": "in",
+     "start": 36.4,
+     "end": 36.66
+    },
+    {
+     "w": "excelsis",
+     "start": 36.76,
+     "end": 37.88
+    },
+    {
+     "w": "Deo!",
+     "start": 38.0,
+     "end": 39.26
+    }
+   ]
+  },
+  {
+   "text": "Glo-o-o-o-ria,",
+   "start": 39.68,
+   "end": 42.98,
+   "words": [
+    {
+     "w": "Glo-o-o-o-ria,",
+     "start": 39.68,
+     "end": 42.98
+    }
+   ]
+  },
+  {
+   "text": "in excelsis Deo!",
+   "start": 43.22,
+   "end": 45.22,
+   "words": [
+    {
+     "w": "in",
+     "start": 43.22,
+     "end": 43.48
+    },
+    {
+     "w": "excelsis",
+     "start": 43.58,
+     "end": 44.68
+    },
+    {
+     "w": "Deo!",
+     "start": 44.82,
+     "end": 45.22
+    }
+   ]
+  },
+  {
+   "text": "In excelsis Deo!",
+   "start": 61.88,
+   "end": 64.58,
+   "words": [
+    {
+     "w": "In",
+     "start": 61.88,
+     "end": 62.12
+    },
+    {
+     "w": "excelsis",
+     "start": 62.32,
+     "end": 63.3
+    },
+    {
+     "w": "Deo!",
+     "start": 63.42,
+     "end": 64.58
+    }
+   ]
+  },
+  {
+   "text": "Come to Bethlehem and see",
+   "start": 65.14,
+   "end": 67.98,
+   "words": [
+    {
+     "w": "Come",
+     "start": 65.14,
+     "end": 65.519
+    },
+    {
+     "w": "to",
+     "start": 65.76,
+     "end": 65.88000000000001
+    },
+    {
+     "w": "Bethlehem",
+     "start": 65.96,
+     "end": 67.2
+    },
+    {
+     "w": "and",
+     "start": 67.28,
+     "end": 67.5
+    },
+    {
+     "w": "see",
+     "start": 67.62,
+     "end": 67.98
+    }
+   ]
+  },
+  {
+   "text": "Him whose birth the angels sing;",
+   "start": 68.48,
+   "end": 71.4,
+   "words": [
+    {
+     "w": "Him",
+     "start": 68.48,
+     "end": 68.88
+    },
+    {
+     "w": "whose",
+     "start": 69.1,
+     "end": 69.26
+    },
+    {
+     "w": "birth",
+     "start": 69.34,
+     "end": 69.66
+    },
+    {
+     "w": "the",
+     "start": 69.78,
+     "end": 70.12
+    },
+    {
+     "w": "angels",
+     "start": 70.28,
+     "end": 71.0
+    },
+    {
+     "w": "sing;",
+     "start": 71.06,
+     "end": 71.4
+    }
+   ]
+  },
+  {
+   "text": "come, adore on bended knee",
+   "start": 71.88,
+   "end": 74.7,
+   "words": [
+    {
+     "w": "come,",
+     "start": 71.88,
+     "end": 72.34
+    },
+    {
+     "w": "adore",
+     "start": 72.5,
+     "end": 73.1
+    },
+    {
+     "w": "on",
+     "start": 73.22,
+     "end": 73.44
+    },
+    {
+     "w": "bended",
+     "start": 73.54,
+     "end": 74.26
+    },
+    {
+     "w": "knee",
+     "start": 74.32,
+     "end": 74.7
+    }
+   ]
+  },
+  {
+   "text": "Christ the Lord, the newborn King!",
+   "start": 75.14,
+   "end": 78.04,
+   "words": [
+    {
+     "w": "Christ",
+     "start": 75.14,
+     "end": 75.78
+    },
+    {
+     "w": "the",
+     "start": 75.86,
+     "end": 75.98
+    },
+    {
+     "w": "Lord,",
+     "start": 76.04,
+     "end": 76.36
+    },
+    {
+     "w": "the",
+     "start": 76.52,
+     "end": 76.72
+    },
+    {
+     "w": "newborn",
+     "start": 76.92,
+     "end": 77.62
+    },
+    {
+     "w": "King!",
+     "start": 77.72,
+     "end": 78.04
+    }
+   ]
+  },
+  {
+   "text": "Lights flashing,",
+   "start": 78.98,
+   "end": 80.1,
+   "words": [
+    {
+     "w": "Lights",
+     "start": 78.98,
+     "end": 79.3
+    },
+    {
+     "w": "flashing,",
+     "start": 79.38,
+     "end": 80.1
+    }
+   ]
+  },
+  {
+   "text": "hearts racing, get ready!",
+   "start": 82.32,
+   "end": 85.08,
+   "words": [
+    {
+     "w": "hearts",
+     "start": 82.32,
+     "end": 82.66
+    },
+    {
+     "w": "racing,",
+     "start": 82.76,
+     "end": 83.44
+    },
+    {
+     "w": "get",
+     "start": 84.02,
+     "end": 84.34
+    },
+    {
+     "w": "ready!",
+     "start": 84.44,
+     "end": 85.08
+    }
+   ]
+  },
+  {
+   "text": "Glory to God in the highest, that's what it means!",
+   "start": 85.24,
+   "end": 88.38,
+   "words": [
+    {
+     "w": "Glory",
+     "start": 85.24,
+     "end": 85.78
+    },
+    {
+     "w": "to",
+     "start": 85.88,
+     "end": 86.02
+    },
+    {
+     "w": "God",
+     "start": 86.12,
+     "end": 86.44
+    },
+    {
+     "w": "in",
+     "start": 86.52,
+     "end": 86.66
+    },
+    {
+     "w": "the",
+     "start": 86.74,
+     "end": 86.86
+    },
+    {
+     "w": "highest,",
+     "start": 86.92,
+     "end": 87.28
+    },
+    {
+     "w": "that's",
+     "start": 87.4,
+     "end": 87.68
+    },
+    {
+     "w": "what",
+     "start": 87.76,
+     "end": 87.98
+    },
+    {
+     "w": "it",
+     "start": 88.02,
+     "end": 88.14
+    },
+    {
+     "w": "means!",
+     "start": 88.18,
+     "end": 88.38
+    }
+   ]
+  },
+  {
+   "text": "The whole squad singing with the angels' team!",
+   "start": 88.42,
+   "end": 91.58,
+   "words": [
+    {
+     "w": "The",
+     "start": 88.42,
+     "end": 88.54
+    },
+    {
+     "w": "whole",
+     "start": 88.58,
+     "end": 88.82
+    },
+    {
+     "w": "squad",
+     "start": 88.92,
+     "end": 89.32
+    },
+    {
+     "w": "singing",
+     "start": 89.42,
+     "end": 89.8
+    },
+    {
+     "w": "with",
+     "start": 89.86,
+     "end": 90.02
+    },
+    {
+     "w": "the",
+     "start": 90.08,
+     "end": 90.24
+    },
+    {
+     "w": "angels'",
+     "start": 90.34,
+     "end": 91.06
+    },
+    {
+     "w": "team!",
+     "start": 91.14,
+     "end": 91.58
+    }
+   ]
+  },
+  {
+   "text": "Glo-o-o-o-ria,",
+   "start": 91.88,
+   "end": 95.08,
+   "words": [
+    {
+     "w": "Glo-o-o-o-ria,",
+     "start": 91.88,
+     "end": 95.08
+    }
+   ]
+  },
+  {
+   "text": "in excelsis Deo!",
+   "start": 95.3,
+   "end": 98.06,
+   "words": [
+    {
+     "w": "in",
+     "start": 95.3,
+     "end": 95.52
+    },
+    {
+     "w": "excelsis",
+     "start": 95.74,
+     "end": 96.72
+    },
+    {
+     "w": "Deo!",
+     "start": 96.82,
+     "end": 98.06
+    }
+   ]
+  },
+  {
+   "text": "Glo-o-o-o-ria,",
+   "start": 98.46,
+   "end": 101.64,
+   "words": [
+    {
+     "w": "Glo-o-o-o-ria,",
+     "start": 98.46,
+     "end": 101.64
+    }
+   ]
+  },
+  {
+   "text": "in excelsis Deo!",
+   "start": 101.84,
+   "end": 104.58,
+   "words": [
+    {
+     "w": "in",
+     "start": 101.84,
+     "end": 102.06
+    },
+    {
+     "w": "excelsis",
+     "start": 102.2,
+     "end": 103.26
+    },
+    {
+     "w": "Deo!",
+     "start": 103.38,
+     "end": 104.58
+    }
+   ]
+  },
+  {
+   "text": "Glo-o-o-o-ria,",
+   "start": 111.12,
+   "end": 114.62,
+   "words": [
+    {
+     "w": "Glo-o-o-o-ria,",
+     "start": 111.12,
+     "end": 114.62
+    }
+   ]
+  },
+  {
+   "text": "in excelsis Deo!",
+   "start": 114.84,
+   "end": 117.46,
+   "words": [
+    {
+     "w": "in",
+     "start": 114.84,
+     "end": 115.02
+    },
+    {
+     "w": "excelsis",
+     "start": 115.2,
+     "end": 116.2
+    },
+    {
+     "w": "Deo!",
+     "start": 116.34,
+     "end": 117.46
+    }
+   ]
+  },
+  {
+   "text": "Glo-o-o-o-ria,",
+   "start": 117.92,
+   "end": 121.12,
+   "words": [
+    {
+     "w": "Glo-o-o-o-ria,",
+     "start": 117.92,
+     "end": 121.12
+    }
+   ]
+  },
+  {
+   "text": "in excelsis Deo!",
+   "start": 121.28,
+   "end": 123.18,
+   "words": [
+    {
+     "w": "in",
+     "start": 121.28,
+     "end": 121.46
+    },
+    {
+     "w": "excelsis",
+     "start": 121.66,
+     "end": 122.68
+    },
+    {
+     "w": "Deo!",
+     "start": 122.78,
+     "end": 123.18
+    }
+   ]
+  },
+  {
+   "text": "Gloria!",
+   "start": 126.78,
+   "end": 127.6,
+   "words": [
+    {
+     "w": "Gloria!",
+     "start": 126.78,
+     "end": 127.6
+    }
+   ]
+  },
+  {
+   "text": "Gloria!",
+   "start": 137.34,
+   "end": 139.36,
+   "words": [
+    {
+     "w": "Gloria!",
+     "start": 137.34,
+     "end": 139.36
+    }
+   ]
+  }
+ ]
+}

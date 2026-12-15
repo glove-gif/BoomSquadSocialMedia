@@ -1,0 +1,1415 @@
+{
+ "song": "Joy to the World",
+ "artist": "The Boom Squad",
+ "album": "Christmas Classics, Vol. 1",
+ "audio": "../01-Joy-to-the-World.mp3",
+ "timing_source": "ElevenLabs Scribe v1 word timestamps (whisper model downloads are blocked in this environment), curated by hand against the traditional text; times are seconds from the start of the mp3",
+ "lines": [
+  {
+   "text": "Hey, hey, Boom Squad! Christmas mode!",
+   "start": 1.12,
+   "end": 4.08,
+   "words": [
+    {
+     "w": "Hey,",
+     "start": 1.12,
+     "end": 1.32
+    },
+    {
+     "w": "hey,",
+     "start": 1.48,
+     "end": 1.7
+    },
+    {
+     "w": "Boom",
+     "start": 1.84,
+     "end": 2.06
+    },
+    {
+     "w": "Squad!",
+     "start": 2.14,
+     "end": 2.58
+    },
+    {
+     "w": "Christmas",
+     "start": 2.86,
+     "end": 3.52
+    },
+    {
+     "w": "mode!",
+     "start": 3.6,
+     "end": 4.08
+    }
+   ]
+  },
+  {
+   "text": "Power, power up!",
+   "start": 7.1,
+   "end": 9.46,
+   "words": [
+    {
+     "w": "Power,",
+     "start": 7.1,
+     "end": 7.66
+    },
+    {
+     "w": "power",
+     "start": 7.82,
+     "end": 8.36
+    },
+    {
+     "w": "up!",
+     "start": 8.58,
+     "end": 9.46
+    }
+   ]
+  },
+  {
+   "text": "Joy to the world, the Lord is come!",
+   "start": 15.48,
+   "end": 17.78,
+   "words": [
+    {
+     "w": "Joy",
+     "start": 15.48,
+     "end": 15.76
+    },
+    {
+     "w": "to",
+     "start": 15.82,
+     "end": 15.96
+    },
+    {
+     "w": "the",
+     "start": 16.02,
+     "end": 16.14
+    },
+    {
+     "w": "world,",
+     "start": 16.18,
+     "end": 16.46
+    },
+    {
+     "w": "the",
+     "start": 16.54,
+     "end": 16.66
+    },
+    {
+     "w": "Lord",
+     "start": 16.7,
+     "end": 17.06
+    },
+    {
+     "w": "is",
+     "start": 17.14,
+     "end": 17.32
+    },
+    {
+     "w": "come!",
+     "start": 17.42,
+     "end": 17.78
+    }
+   ]
+  },
+  {
+   "text": "Let earth receive her King!",
+   "start": 17.92,
+   "end": 19.98,
+   "words": [
+    {
+     "w": "Let",
+     "start": 17.92,
+     "end": 18.18
+    },
+    {
+     "w": "earth",
+     "start": 18.3,
+     "end": 18.54
+    },
+    {
+     "w": "receive",
+     "start": 18.6,
+     "end": 19.08
+    },
+    {
+     "w": "her",
+     "start": 19.14,
+     "end": 19.36
+    },
+    {
+     "w": "King!",
+     "start": 19.46,
+     "end": 19.98
+    }
+   ]
+  },
+  {
+   "text": "Let every heart prepare Him room",
+   "start": 20.88,
+   "end": 23.5,
+   "words": [
+    {
+     "w": "Let",
+     "start": 20.88,
+     "end": 21.02
+    },
+    {
+     "w": "every",
+     "start": 21.12,
+     "end": 21.46
+    },
+    {
+     "w": "heart",
+     "start": 21.6,
+     "end": 22.0
+    },
+    {
+     "w": "prepare",
+     "start": 22.06,
+     "end": 22.58
+    },
+    {
+     "w": "Him",
+     "start": 22.66,
+     "end": 22.92
+    },
+    {
+     "w": "room",
+     "start": 23.02,
+     "end": 23.5
+    }
+   ]
+  },
+  {
+   "text": "and heaven and nature sing!",
+   "start": 23.58,
+   "end": 25.84,
+   "words": [
+    {
+     "w": "and",
+     "start": 23.58,
+     "end": 23.76
+    },
+    {
+     "w": "heaven",
+     "start": 23.84,
+     "end": 24.18
+    },
+    {
+     "w": "and",
+     "start": 24.24,
+     "end": 24.46
+    },
+    {
+     "w": "nature",
+     "start": 24.54,
+     "end": 25.04
+    },
+    {
+     "w": "sing!",
+     "start": 25.22,
+     "end": 25.84
+    }
+   ]
+  },
+  {
+   "text": "Buster, grab the boom stick! Scout, lift the shield!",
+   "start": 26.46,
+   "end": 29.08,
+   "words": [
+    {
+     "w": "Buster,",
+     "start": 26.46,
+     "end": 26.88
+    },
+    {
+     "w": "grab",
+     "start": 26.94,
+     "end": 27.14
+    },
+    {
+     "w": "the",
+     "start": 27.18,
+     "end": 27.3
+    },
+    {
+     "w": "boom",
+     "start": 27.34,
+     "end": 27.54
+    },
+    {
+     "w": "stick!",
+     "start": 27.62,
+     "end": 27.86
+    },
+    {
+     "w": "Scout,",
+     "start": 27.94,
+     "end": 28.2
+    },
+    {
+     "w": "lift",
+     "start": 28.26,
+     "end": 28.46
+    },
+    {
+     "w": "the",
+     "start": 28.52,
+     "end": 28.64
+    },
+    {
+     "w": "shield!",
+     "start": 28.68,
+     "end": 29.08
+    }
+   ]
+  },
+  {
+   "text": "This is the greatest news the world has ever heard!",
+   "start": 29.4,
+   "end": 32.16,
+   "words": [
+    {
+     "w": "This",
+     "start": 29.4,
+     "end": 29.58
+    },
+    {
+     "w": "is",
+     "start": 29.7,
+     "end": 29.86
+    },
+    {
+     "w": "the",
+     "start": 29.92,
+     "end": 30.04
+    },
+    {
+     "w": "greatest",
+     "start": 30.08,
+     "end": 30.4
+    },
+    {
+     "w": "news",
+     "start": 30.44,
+     "end": 30.6
+    },
+    {
+     "w": "the",
+     "start": 30.64,
+     "end": 30.76
+    },
+    {
+     "w": "world",
+     "start": 30.8,
+     "end": 30.98
+    },
+    {
+     "w": "has",
+     "start": 31.02,
+     "end": 31.14
+    },
+    {
+     "w": "ever",
+     "start": 31.22,
+     "end": 31.42
+    },
+    {
+     "w": "heard!",
+     "start": 31.5,
+     "end": 32.16
+    }
+   ]
+  },
+  {
+   "text": "Joy to the world! Joy! Jesus is here!",
+   "start": 34.26,
+   "end": 36.68,
+   "words": [
+    {
+     "w": "Joy",
+     "start": 34.26,
+     "end": 34.54
+    },
+    {
+     "w": "to",
+     "start": 34.62,
+     "end": 34.74
+    },
+    {
+     "w": "the",
+     "start": 34.8,
+     "end": 34.92
+    },
+    {
+     "w": "world!",
+     "start": 34.96,
+     "end": 35.26
+    },
+    {
+     "w": "Joy!",
+     "start": 35.36,
+     "end": 35.6
+    },
+    {
+     "w": "Jesus",
+     "start": 35.66,
+     "end": 36.02
+    },
+    {
+     "w": "is",
+     "start": 36.16,
+     "end": 36.34
+    },
+    {
+     "w": "here!",
+     "start": 36.4,
+     "end": 36.68
+    }
+   ]
+  },
+  {
+   "text": "Power, power up! The King is here!",
+   "start": 37.04,
+   "end": 39.54,
+   "words": [
+    {
+     "w": "Power,",
+     "start": 37.04,
+     "end": 37.3
+    },
+    {
+     "w": "power",
+     "start": 37.4,
+     "end": 37.72
+    },
+    {
+     "w": "up!",
+     "start": 37.84,
+     "end": 38.0
+    },
+    {
+     "w": "The",
+     "start": 38.12,
+     "end": 38.3
+    },
+    {
+     "w": "King",
+     "start": 38.42,
+     "end": 38.78
+    },
+    {
+     "w": "is",
+     "start": 38.88,
+     "end": 39.08
+    },
+    {
+     "w": "here!",
+     "start": 39.18,
+     "end": 39.54
+    }
+   ]
+  },
+  {
+   "text": "Joy to the world! Joy! Shout it out loud!",
+   "start": 39.82,
+   "end": 42.38,
+   "words": [
+    {
+     "w": "Joy",
+     "start": 39.82,
+     "end": 40.1
+    },
+    {
+     "w": "to",
+     "start": 40.18,
+     "end": 40.3
+    },
+    {
+     "w": "the",
+     "start": 40.36,
+     "end": 40.48
+    },
+    {
+     "w": "world!",
+     "start": 40.52,
+     "end": 40.8
+    },
+    {
+     "w": "Joy!",
+     "start": 40.86,
+     "end": 41.12
+    },
+    {
+     "w": "Shout",
+     "start": 41.18,
+     "end": 41.4
+    },
+    {
+     "w": "it",
+     "start": 41.44,
+     "end": 41.56
+    },
+    {
+     "w": "out",
+     "start": 41.64,
+     "end": 41.82
+    },
+    {
+     "w": "loud!",
+     "start": 41.88,
+     "end": 42.38
+    }
+   ]
+  },
+  {
+   "text": "Heaven and nature sing! Come on, sing it now!",
+   "start": 42.56,
+   "end": 46.54,
+   "words": [
+    {
+     "w": "Heaven",
+     "start": 42.56,
+     "end": 42.94
+    },
+    {
+     "w": "and",
+     "start": 42.98,
+     "end": 43.2
+    },
+    {
+     "w": "nature",
+     "start": 43.28,
+     "end": 43.88
+    },
+    {
+     "w": "sing!",
+     "start": 44.0,
+     "end": 44.46
+    },
+    {
+     "w": "Come",
+     "start": 44.64,
+     "end": 44.84
+    },
+    {
+     "w": "on,",
+     "start": 44.92,
+     "end": 45.14
+    },
+    {
+     "w": "sing",
+     "start": 45.32,
+     "end": 45.68
+    },
+    {
+     "w": "it",
+     "start": 45.78,
+     "end": 45.94
+    },
+    {
+     "w": "now!",
+     "start": 46.06,
+     "end": 46.54
+    }
+   ]
+  },
+  {
+   "text": "Come on, sing it now!",
+   "start": 50.18,
+   "end": 51.52,
+   "words": [
+    {
+     "w": "Come",
+     "start": 50.18,
+     "end": 50.34
+    },
+    {
+     "w": "on,",
+     "start": 50.42,
+     "end": 50.64
+    },
+    {
+     "w": "sing",
+     "start": 50.84,
+     "end": 51.02
+    },
+    {
+     "w": "it",
+     "start": 51.06,
+     "end": 51.18
+    },
+    {
+     "w": "now!",
+     "start": 51.24,
+     "end": 51.52
+    }
+   ]
+  },
+  {
+   "text": "He rules the world with truth and grace",
+   "start": 51.72,
+   "end": 54.26,
+   "words": [
+    {
+     "w": "He",
+     "start": 51.72,
+     "end": 51.84
+    },
+    {
+     "w": "rules",
+     "start": 51.9,
+     "end": 52.06
+    },
+    {
+     "w": "the",
+     "start": 52.1,
+     "end": 52.22
+    },
+    {
+     "w": "world",
+     "start": 52.24,
+     "end": 52.54
+    },
+    {
+     "w": "with",
+     "start": 52.6,
+     "end": 52.82
+    },
+    {
+     "w": "truth",
+     "start": 52.9,
+     "end": 53.28
+    },
+    {
+     "w": "and",
+     "start": 53.32,
+     "end": 53.54
+    },
+    {
+     "w": "grace",
+     "start": 53.62,
+     "end": 54.26
+    }
+   ]
+  },
+  {
+   "text": "and makes the nations prove",
+   "start": 54.5,
+   "end": 56.86,
+   "words": [
+    {
+     "w": "and",
+     "start": 54.5,
+     "end": 54.62
+    },
+    {
+     "w": "makes",
+     "start": 54.64,
+     "end": 54.8
+    },
+    {
+     "w": "the",
+     "start": 54.84,
+     "end": 54.96
+    },
+    {
+     "w": "nations",
+     "start": 55.0,
+     "end": 55.54
+    },
+    {
+     "w": "prove",
+     "start": 55.7,
+     "end": 56.86
+    }
+   ]
+  },
+  {
+   "text": "the glories of His righteousness",
+   "start": 57.22,
+   "end": 59.44,
+   "words": [
+    {
+     "w": "the",
+     "start": 57.22,
+     "end": 57.34
+    },
+    {
+     "w": "glories",
+     "start": 57.36,
+     "end": 57.76
+    },
+    {
+     "w": "of",
+     "start": 57.88,
+     "end": 58.1
+    },
+    {
+     "w": "His",
+     "start": 58.14,
+     "end": 58.3
+    },
+    {
+     "w": "righteousness",
+     "start": 58.46,
+     "end": 59.44
+    }
+   ]
+  },
+  {
+   "text": "and wonders of His love.",
+   "start": 59.52,
+   "end": 61.5,
+   "words": [
+    {
+     "w": "and",
+     "start": 59.52,
+     "end": 59.74
+    },
+    {
+     "w": "wonders",
+     "start": 59.84,
+     "end": 60.52
+    },
+    {
+     "w": "of",
+     "start": 60.64,
+     "end": 60.86
+    },
+    {
+     "w": "His",
+     "start": 60.9,
+     "end": 61.12
+    },
+    {
+     "w": "love.",
+     "start": 61.2,
+     "end": 61.5
+    }
+   ]
+  },
+  {
+   "text": "Buster, grab the boom stick! Scout, lift the shield!",
+   "start": 62.4,
+   "end": 65.0,
+   "words": [
+    {
+     "w": "Buster,",
+     "start": 62.4,
+     "end": 62.82
+    },
+    {
+     "w": "grab",
+     "start": 62.86,
+     "end": 63.04
+    },
+    {
+     "w": "the",
+     "start": 63.08,
+     "end": 63.2
+    },
+    {
+     "w": "boom",
+     "start": 63.24,
+     "end": 63.46
+    },
+    {
+     "w": "stick!",
+     "start": 63.54,
+     "end": 63.78
+    },
+    {
+     "w": "Scout,",
+     "start": 63.88,
+     "end": 64.1
+    },
+    {
+     "w": "lift",
+     "start": 64.16,
+     "end": 64.38
+    },
+    {
+     "w": "the",
+     "start": 64.44,
+     "end": 64.56
+    },
+    {
+     "w": "shield!",
+     "start": 64.6,
+     "end": 65.0
+    }
+   ]
+  },
+  {
+   "text": "This is the greatest news the world has ever heard!",
+   "start": 65.3,
+   "end": 67.86,
+   "words": [
+    {
+     "w": "This",
+     "start": 65.3,
+     "end": 65.48
+    },
+    {
+     "w": "is",
+     "start": 65.58,
+     "end": 65.76
+    },
+    {
+     "w": "the",
+     "start": 65.82,
+     "end": 65.94
+    },
+    {
+     "w": "greatest",
+     "start": 65.98,
+     "end": 66.3
+    },
+    {
+     "w": "news",
+     "start": 66.34,
+     "end": 66.48
+    },
+    {
+     "w": "the",
+     "start": 66.52,
+     "end": 66.64
+    },
+    {
+     "w": "world",
+     "start": 66.66,
+     "end": 66.88
+    },
+    {
+     "w": "has",
+     "start": 66.92,
+     "end": 67.04
+    },
+    {
+     "w": "ever",
+     "start": 67.12,
+     "end": 67.32
+    },
+    {
+     "w": "heard!",
+     "start": 67.38,
+     "end": 67.86
+    }
+   ]
+  },
+  {
+   "text": "Not a hero in a cape!",
+   "start": 68.42,
+   "end": 69.78,
+   "words": [
+    {
+     "w": "Not",
+     "start": 68.42,
+     "end": 68.58
+    },
+    {
+     "w": "a",
+     "start": 68.64,
+     "end": 68.76
+    },
+    {
+     "w": "hero",
+     "start": 68.76,
+     "end": 69.06
+    },
+    {
+     "w": "in",
+     "start": 69.18,
+     "end": 69.3
+    },
+    {
+     "w": "a",
+     "start": 69.32,
+     "end": 69.44
+    },
+    {
+     "w": "cape!",
+     "start": 69.46,
+     "end": 69.78
+    }
+   ]
+  },
+  {
+   "text": "Not a robot made of steel!",
+   "start": 71.18,
+   "end": 72.62,
+   "words": [
+    {
+     "w": "Not",
+     "start": 71.18,
+     "end": 71.32
+    },
+    {
+     "w": "a",
+     "start": 71.38,
+     "end": 71.5
+    },
+    {
+     "w": "robot",
+     "start": 71.5,
+     "end": 71.8
+    },
+    {
+     "w": "made",
+     "start": 71.86,
+     "end": 72.0
+    },
+    {
+     "w": "of",
+     "start": 72.04,
+     "end": 72.16
+    },
+    {
+     "w": "steel!",
+     "start": 72.16,
+     "end": 72.62
+    }
+   ]
+  },
+  {
+   "text": "The greatest hero ever came",
+   "start": 73.74,
+   "end": 75.94,
+   "words": [
+    {
+     "w": "The",
+     "start": 73.74,
+     "end": 73.86
+    },
+    {
+     "w": "greatest",
+     "start": 73.88,
+     "end": 74.2
+    },
+    {
+     "w": "hero",
+     "start": 74.26,
+     "end": 74.56
+    },
+    {
+     "w": "ever",
+     "start": 74.66,
+     "end": 74.86
+    },
+    {
+     "w": "came",
+     "start": 74.96,
+     "end": 75.94
+    }
+   ]
+  },
+  {
+   "text": "in a manger for real!",
+   "start": 76.02,
+   "end": 78.96,
+   "words": [
+    {
+     "w": "in",
+     "start": 76.02,
+     "end": 76.14
+    },
+    {
+     "w": "a",
+     "start": 76.16,
+     "end": 76.28
+    },
+    {
+     "w": "manger",
+     "start": 76.34,
+     "end": 77.16
+    },
+    {
+     "w": "for",
+     "start": 77.36,
+     "end": 77.62
+    },
+    {
+     "w": "real!",
+     "start": 77.72,
+     "end": 78.96
+    }
+   ]
+  },
+  {
+   "text": "Joy to the world! Joy! Jesus is here!",
+   "start": 79.76,
+   "end": 82.12,
+   "words": [
+    {
+     "w": "Joy",
+     "start": 79.76,
+     "end": 80.04
+    },
+    {
+     "w": "to",
+     "start": 80.12,
+     "end": 80.24
+    },
+    {
+     "w": "the",
+     "start": 80.28,
+     "end": 80.4
+    },
+    {
+     "w": "world!",
+     "start": 80.44,
+     "end": 80.7
+    },
+    {
+     "w": "Joy!",
+     "start": 80.8,
+     "end": 81.06
+    },
+    {
+     "w": "Jesus",
+     "start": 81.14,
+     "end": 81.46
+    },
+    {
+     "w": "is",
+     "start": 81.6,
+     "end": 81.78
+    },
+    {
+     "w": "here!",
+     "start": 81.84,
+     "end": 82.12
+    }
+   ]
+  },
+  {
+   "text": "Power, power up! The King is here!",
+   "start": 82.5,
+   "end": 84.86,
+   "words": [
+    {
+     "w": "Power,",
+     "start": 82.5,
+     "end": 82.74
+    },
+    {
+     "w": "power",
+     "start": 82.86,
+     "end": 83.18
+    },
+    {
+     "w": "up!",
+     "start": 83.28,
+     "end": 83.42
+    },
+    {
+     "w": "The",
+     "start": 83.56,
+     "end": 83.68
+    },
+    {
+     "w": "King",
+     "start": 83.86,
+     "end": 84.2
+    },
+    {
+     "w": "is",
+     "start": 84.32,
+     "end": 84.5
+    },
+    {
+     "w": "here!",
+     "start": 84.58,
+     "end": 84.86
+    }
+   ]
+  },
+  {
+   "text": "Joy to the world! Joy! Shout it out loud!",
+   "start": 85.24,
+   "end": 87.62,
+   "words": [
+    {
+     "w": "Joy",
+     "start": 85.24,
+     "end": 85.52
+    },
+    {
+     "w": "to",
+     "start": 85.58,
+     "end": 85.7
+    },
+    {
+     "w": "the",
+     "start": 85.76,
+     "end": 85.88
+    },
+    {
+     "w": "world!",
+     "start": 85.94,
+     "end": 86.2
+    },
+    {
+     "w": "Joy!",
+     "start": 86.28,
+     "end": 86.48
+    },
+    {
+     "w": "Shout",
+     "start": 86.56,
+     "end": 86.78
+    },
+    {
+     "w": "it",
+     "start": 86.84,
+     "end": 86.96
+    },
+    {
+     "w": "out",
+     "start": 87.04,
+     "end": 87.22
+    },
+    {
+     "w": "loud!",
+     "start": 87.3,
+     "end": 87.62
+    }
+   ]
+  },
+  {
+   "text": "Heaven and nature sing! Come on, sing it now!",
+   "start": 87.96,
+   "end": 91.34,
+   "words": [
+    {
+     "w": "Heaven",
+     "start": 87.96,
+     "end": 88.32
+    },
+    {
+     "w": "and",
+     "start": 88.38,
+     "end": 88.58
+    },
+    {
+     "w": "nature",
+     "start": 88.68,
+     "end": 89.26
+    },
+    {
+     "w": "sing!",
+     "start": 89.38,
+     "end": 89.86
+    },
+    {
+     "w": "Come",
+     "start": 90.02,
+     "end": 90.22
+    },
+    {
+     "w": "on,",
+     "start": 90.28,
+     "end": 90.44
+    },
+    {
+     "w": "sing",
+     "start": 90.68,
+     "end": 90.86
+    },
+    {
+     "w": "it",
+     "start": 90.92,
+     "end": 91.04
+    },
+    {
+     "w": "now!",
+     "start": 91.08,
+     "end": 91.34
+    }
+   ]
+  },
+  {
+   "text": "Joy to the world! Jesus is here! Jesus is here!",
+   "start": 91.44,
+   "end": 95.96,
+   "words": [
+    {
+     "w": "Joy",
+     "start": 91.44,
+     "end": 92.0
+    },
+    {
+     "w": "to",
+     "start": 92.1,
+     "end": 92.38
+    },
+    {
+     "w": "the",
+     "start": 92.46,
+     "end": 92.62
+    },
+    {
+     "w": "world!",
+     "start": 92.78,
+     "end": 93.22
+    },
+    {
+     "w": "Jesus",
+     "start": 93.32,
+     "end": 93.8
+    },
+    {
+     "w": "is",
+     "start": 93.94,
+     "end": 94.14
+    },
+    {
+     "w": "here!",
+     "start": 94.18,
+     "end": 94.74
+    },
+    {
+     "w": "Jesus",
+     "start": 94.84,
+     "end": 95.0
+    },
+    {
+     "w": "is",
+     "start": 95.04,
+     "end": 95.48
+    },
+    {
+     "w": "here!",
+     "start": 95.54,
+     "end": 95.96
+    }
+   ]
+  },
+  {
+   "text": "Power, power up! The King is here!",
+   "start": 96.2,
+   "end": 98.68,
+   "words": [
+    {
+     "w": "Power,",
+     "start": 96.2,
+     "end": 96.44
+    },
+    {
+     "w": "power",
+     "start": 96.54,
+     "end": 96.86
+    },
+    {
+     "w": "up!",
+     "start": 96.98,
+     "end": 97.16
+    },
+    {
+     "w": "The",
+     "start": 97.26,
+     "end": 97.38
+    },
+    {
+     "w": "King",
+     "start": 97.56,
+     "end": 97.9
+    },
+    {
+     "w": "is",
+     "start": 98.0,
+     "end": 98.22
+    },
+    {
+     "w": "here!",
+     "start": 98.28,
+     "end": 98.68
+    }
+   ]
+  },
+  {
+   "text": "Joy to the world!",
+   "start": 98.78,
+   "end": 101.58,
+   "words": [
+    {
+     "w": "Joy",
+     "start": 98.78,
+     "end": 99.04
+    },
+    {
+     "w": "to",
+     "start": 99.12,
+     "end": 99.24
+    },
+    {
+     "w": "the",
+     "start": 99.32,
+     "end": 99.48
+    },
+    {
+     "w": "world!",
+     "start": 99.62,
+     "end": 101.58
+    }
+   ]
+  },
+  {
+   "text": "Joy to the world! Joy! Shout it out loud!",
+   "start": 101.68,
+   "end": 104.06,
+   "words": [
+    {
+     "w": "Joy",
+     "start": 101.68,
+     "end": 101.94
+    },
+    {
+     "w": "to",
+     "start": 102.02,
+     "end": 102.14
+    },
+    {
+     "w": "the",
+     "start": 102.18,
+     "end": 102.3
+    },
+    {
+     "w": "world!",
+     "start": 102.34,
+     "end": 102.58
+    },
+    {
+     "w": "Joy!",
+     "start": 102.68,
+     "end": 102.92
+    },
+    {
+     "w": "Shout",
+     "start": 103.0,
+     "end": 103.2
+    },
+    {
+     "w": "it",
+     "start": 103.26,
+     "end": 103.38
+    },
+    {
+     "w": "out",
+     "start": 103.46,
+     "end": 103.62
+    },
+    {
+     "w": "loud!",
+     "start": 103.72,
+     "end": 104.06
+    }
+   ]
+  },
+  {
+   "text": "Heaven and nature sing! Come on, sing it now!",
+   "start": 104.36,
+   "end": 109.14,
+   "words": [
+    {
+     "w": "Heaven",
+     "start": 104.36,
+     "end": 104.74
+    },
+    {
+     "w": "and",
+     "start": 104.8,
+     "end": 105.0
+    },
+    {
+     "w": "nature",
+     "start": 105.1,
+     "end": 106.22
+    },
+    {
+     "w": "sing!",
+     "start": 106.4,
+     "end": 107.54
+    },
+    {
+     "w": "Come",
+     "start": 107.78,
+     "end": 107.96
+    },
+    {
+     "w": "on,",
+     "start": 108.04,
+     "end": 108.28
+    },
+    {
+     "w": "sing",
+     "start": 108.46,
+     "end": 108.64
+    },
+    {
+     "w": "it",
+     "start": 108.68,
+     "end": 108.8
+    },
+    {
+     "w": "now!",
+     "start": 108.86,
+     "end": 109.14
+    }
+   ]
+  },
+  {
+   "text": "Joy to the world! Joy, joy! Jesus is here!",
+   "start": 113.24,
+   "end": 117.82,
+   "words": [
+    {
+     "w": "Joy",
+     "start": 113.24,
+     "end": 113.84
+    },
+    {
+     "w": "to",
+     "start": 113.96,
+     "end": 114.2
+    },
+    {
+     "w": "the",
+     "start": 114.32,
+     "end": 114.48
+    },
+    {
+     "w": "world!",
+     "start": 114.62,
+     "end": 114.88
+    },
+    {
+     "w": "Joy,",
+     "start": 114.94,
+     "end": 115.24
+    },
+    {
+     "w": "joy!",
+     "start": 115.66,
+     "end": 116.12
+    },
+    {
+     "w": "Jesus",
+     "start": 116.52,
+     "end": 117.02
+    },
+    {
+     "w": "is",
+     "start": 117.12,
+     "end": 117.32
+    },
+    {
+     "w": "here!",
+     "start": 117.4,
+     "end": 117.82
+    }
+   ]
+  }
+ ]
+}

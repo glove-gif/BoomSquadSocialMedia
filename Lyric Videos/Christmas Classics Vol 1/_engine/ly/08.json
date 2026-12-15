@@ -1,0 +1,733 @@
+{
+ "lines": [
+  {
+   "text": "Let's sing this one quiet, Squad.",
+   "start": 8.88,
+   "end": 10.8,
+   "words": [
+    {
+     "w": "Let's",
+     "start": 8.88,
+     "end": 9.06
+    },
+    {
+     "w": "sing",
+     "start": 9.1,
+     "end": 9.26
+    },
+    {
+     "w": "this",
+     "start": 9.3,
+     "end": 9.48
+    },
+    {
+     "w": "one",
+     "start": 9.54,
+     "end": 9.7
+    },
+    {
+     "w": "quiet,",
+     "start": 9.78,
+     "end": 10.18
+    },
+    {
+     "w": "Squad.",
+     "start": 10.28,
+     "end": 10.8
+    }
+   ]
+  },
+  {
+   "text": "Silent night, holy night,",
+   "start": 13.76,
+   "end": 19.4,
+   "words": [
+    {
+     "w": "Silent",
+     "start": 13.76,
+     "end": 15.2
+    },
+    {
+     "w": "night,",
+     "start": 15.36,
+     "end": 16.46
+    },
+    {
+     "w": "holy",
+     "start": 16.96,
+     "end": 18.38
+    },
+    {
+     "w": "night,",
+     "start": 18.54,
+     "end": 19.4
+    }
+   ]
+  },
+  {
+   "text": "all is calm, all is bright",
+   "start": 20.22,
+   "end": 25.74,
+   "words": [
+    {
+     "w": "all",
+     "start": 20.22,
+     "end": 20.92
+    },
+    {
+     "w": "is",
+     "start": 20.96,
+     "end": 21.52
+    },
+    {
+     "w": "calm,",
+     "start": 21.64,
+     "end": 23.18
+    },
+    {
+     "w": "all",
+     "start": 23.3,
+     "end": 24.06
+    },
+    {
+     "w": "is",
+     "start": 24.16,
+     "end": 24.66
+    },
+    {
+     "w": "bright",
+     "start": 24.78,
+     "end": 25.74
+    }
+   ]
+  },
+  {
+   "text": "round yon Virgin, Mother and Child.",
+   "start": 26.44,
+   "end": 31.8,
+   "words": [
+    {
+     "w": "round",
+     "start": 26.44,
+     "end": 27.08
+    },
+    {
+     "w": "yon",
+     "start": 27.18,
+     "end": 27.86
+    },
+    {
+     "w": "Virgin,",
+     "start": 27.96,
+     "end": 29.26
+    },
+    {
+     "w": "Mother",
+     "start": 29.54,
+     "end": 30.28
+    },
+    {
+     "w": "and",
+     "start": 30.36,
+     "end": 30.88
+    },
+    {
+     "w": "Child.",
+     "start": 31.0,
+     "end": 31.8
+    }
+   ]
+  },
+  {
+   "text": "Holy Infant so tender and mild,",
+   "start": 32.659,
+   "end": 38.04,
+   "words": [
+    {
+     "w": "Holy",
+     "start": 32.659,
+     "end": 34.14
+    },
+    {
+     "w": "Infant",
+     "start": 34.26,
+     "end": 34.76
+    },
+    {
+     "w": "so",
+     "start": 34.98,
+     "end": 35.5
+    },
+    {
+     "w": "tender",
+     "start": 35.7,
+     "end": 36.54
+    },
+    {
+     "w": "and",
+     "start": 36.64,
+     "end": 37.2
+    },
+    {
+     "w": "mild,",
+     "start": 37.32,
+     "end": 38.04
+    }
+   ]
+  },
+  {
+   "text": "sleep in heavenly peace,",
+   "start": 38.9,
+   "end": 44.5,
+   "words": [
+    {
+     "w": "sleep",
+     "start": 38.9,
+     "end": 39.72
+    },
+    {
+     "w": "in",
+     "start": 39.8,
+     "end": 40.38
+    },
+    {
+     "w": "heavenly",
+     "start": 40.48,
+     "end": 41.8
+    },
+    {
+     "w": "peace,",
+     "start": 42.0,
+     "end": 44.5
+    }
+   ]
+  },
+  {
+   "text": "sleep in heavenly peace.",
+   "start": 45.18,
+   "end": 49.3,
+   "words": [
+    {
+     "w": "sleep",
+     "start": 45.18,
+     "end": 45.98
+    },
+    {
+     "w": "in",
+     "start": 46.1,
+     "end": 46.54
+    },
+    {
+     "w": "heavenly",
+     "start": 46.74,
+     "end": 48.18
+    },
+    {
+     "w": "peace.",
+     "start": 48.32,
+     "end": 49.3
+    }
+   ]
+  },
+  {
+   "text": "Silent night, holy night,",
+   "start": 51.58,
+   "end": 57.2,
+   "words": [
+    {
+     "w": "Silent",
+     "start": 51.58,
+     "end": 53.06
+    },
+    {
+     "w": "night,",
+     "start": 53.2,
+     "end": 54.48
+    },
+    {
+     "w": "holy",
+     "start": 54.76,
+     "end": 56.24
+    },
+    {
+     "w": "night,",
+     "start": 56.36,
+     "end": 57.2
+    }
+   ]
+  },
+  {
+   "text": "shepherds quake at the sight;",
+   "start": 57.86,
+   "end": 63.34,
+   "words": [
+    {
+     "w": "shepherds",
+     "start": 57.86,
+     "end": 59.26
+    },
+    {
+     "w": "quake",
+     "start": 59.38,
+     "end": 61.0
+    },
+    {
+     "w": "at",
+     "start": 61.14,
+     "end": 61.72
+    },
+    {
+     "w": "the",
+     "start": 61.84,
+     "end": 62.26
+    },
+    {
+     "w": "sight;",
+     "start": 62.56,
+     "end": 63.34
+    }
+   ]
+  },
+  {
+   "text": "glories stream from heaven afar,",
+   "start": 64.04,
+   "end": 69.34,
+   "words": [
+    {
+     "w": "glories",
+     "start": 64.04,
+     "end": 65.54
+    },
+    {
+     "w": "stream",
+     "start": 65.6,
+     "end": 66.26
+    },
+    {
+     "w": "from",
+     "start": 66.44,
+     "end": 67.12
+    },
+    {
+     "w": "heaven",
+     "start": 67.24,
+     "end": 68.02
+    },
+    {
+     "w": "afar,",
+     "start": 68.14,
+     "end": 69.34
+    }
+   ]
+  },
+  {
+   "text": "heavenly hosts sing Alleluia!",
+   "start": 70.38,
+   "end": 75.4,
+   "words": [
+    {
+     "w": "heavenly",
+     "start": 70.38,
+     "end": 71.68
+    },
+    {
+     "w": "hosts",
+     "start": 71.84,
+     "end": 72.68
+    },
+    {
+     "w": "sing",
+     "start": 72.7,
+     "end": 73.02
+    },
+    {
+     "w": "Alleluia!",
+     "start": 73.56,
+     "end": 75.4
+    }
+   ]
+  },
+  {
+   "text": "Christ the Savior is born!",
+   "start": 76.46,
+   "end": 82.64,
+   "words": [
+    {
+     "w": "Christ",
+     "start": 76.46,
+     "end": 77.24
+    },
+    {
+     "w": "the",
+     "start": 77.34,
+     "end": 77.8
+    },
+    {
+     "w": "Savior",
+     "start": 78.08,
+     "end": 78.88
+    },
+    {
+     "w": "is",
+     "start": 79.08,
+     "end": 79.54
+    },
+    {
+     "w": "born!",
+     "start": 79.62,
+     "end": 82.64
+    }
+   ]
+  },
+  {
+   "text": "Christ the Savior is born!",
+   "start": 82.68,
+   "end": 86.62,
+   "words": [
+    {
+     "w": "Christ",
+     "start": 82.68,
+     "end": 83.4
+    },
+    {
+     "w": "the",
+     "start": 83.58,
+     "end": 83.94
+    },
+    {
+     "w": "Savior",
+     "start": 84.24,
+     "end": 85.1
+    },
+    {
+     "w": "is",
+     "start": 85.24,
+     "end": 85.74
+    },
+    {
+     "w": "born!",
+     "start": 85.82,
+     "end": 86.62
+    }
+   ]
+  },
+  {
+   "text": "By the campfire under the stars,",
+   "start": 88.22,
+   "end": 94.42,
+   "words": [
+    {
+     "w": "By",
+     "start": 88.22,
+     "end": 88.56
+    },
+    {
+     "w": "the",
+     "start": 88.64,
+     "end": 88.88
+    },
+    {
+     "w": "campfire",
+     "start": 89.0,
+     "end": 91.24
+    },
+    {
+     "w": "under",
+     "start": 92.2,
+     "end": 92.82
+    },
+    {
+     "w": "the",
+     "start": 92.94,
+     "end": 93.2
+    },
+    {
+     "w": "stars,",
+     "start": 93.64,
+     "end": 94.42
+    }
+   ]
+  },
+  {
+   "text": "the squad can rest, we know whose we are.",
+   "start": 94.88,
+   "end": 100.5,
+   "words": [
+    {
+     "w": "the",
+     "start": 94.88,
+     "end": 95.0
+    },
+    {
+     "w": "squad",
+     "start": 95.1,
+     "end": 95.86
+    },
+    {
+     "w": "can",
+     "start": 95.98,
+     "end": 96.7
+    },
+    {
+     "w": "rest,",
+     "start": 96.8,
+     "end": 97.4
+    },
+    {
+     "w": "we",
+     "start": 98.0,
+     "end": 98.22
+    },
+    {
+     "w": "know",
+     "start": 98.36,
+     "end": 98.74
+    },
+    {
+     "w": "whose",
+     "start": 98.92,
+     "end": 99.46
+    },
+    {
+     "w": "we",
+     "start": 99.58,
+     "end": 99.98
+    },
+    {
+     "w": "are.",
+     "start": 100.08,
+     "end": 100.5
+    }
+   ]
+  },
+  {
+   "text": "Silent night, holy night,",
+   "start": 103.9,
+   "end": 109.28,
+   "words": [
+    {
+     "w": "Silent",
+     "start": 103.9,
+     "end": 105.34
+    },
+    {
+     "w": "night,",
+     "start": 105.46,
+     "end": 106.22
+    },
+    {
+     "w": "holy",
+     "start": 107.02,
+     "end": 108.18
+    },
+    {
+     "w": "night,",
+     "start": 108.58,
+     "end": 109.28
+    }
+   ]
+  },
+  {
+   "text": "Son of God, love's pure light;",
+   "start": 110.12,
+   "end": 115.34,
+   "words": [
+    {
+     "w": "Son",
+     "start": 110.12,
+     "end": 110.86
+    },
+    {
+     "w": "of",
+     "start": 110.94,
+     "end": 111.48
+    },
+    {
+     "w": "God,",
+     "start": 111.58,
+     "end": 112.92
+    },
+    {
+     "w": "love's",
+     "start": 113.1,
+     "end": 113.7
+    },
+    {
+     "w": "pure",
+     "start": 113.84,
+     "end": 114.48
+    },
+    {
+     "w": "light;",
+     "start": 114.6,
+     "end": 115.34
+    }
+   ]
+  },
+  {
+   "text": "radiant beams from Thy holy face",
+   "start": 116.14,
+   "end": 121.48,
+   "words": [
+    {
+     "w": "radiant",
+     "start": 116.14,
+     "end": 117.3
+    },
+    {
+     "w": "beams",
+     "start": 117.72,
+     "end": 118.4
+    },
+    {
+     "w": "from",
+     "start": 118.48,
+     "end": 119.18
+    },
+    {
+     "w": "Thy",
+     "start": 119.26,
+     "end": 119.74
+    },
+    {
+     "w": "holy",
+     "start": 119.86,
+     "end": 120.62
+    },
+    {
+     "w": "face",
+     "start": 120.78,
+     "end": 121.48
+    }
+   ]
+  },
+  {
+   "text": "with the dawn of redeeming grace,",
+   "start": 122.36,
+   "end": 127.68,
+   "words": [
+    {
+     "w": "with",
+     "start": 122.36,
+     "end": 123.04
+    },
+    {
+     "w": "the",
+     "start": 123.16,
+     "end": 123.7
+    },
+    {
+     "w": "dawn",
+     "start": 123.9,
+     "end": 124.7
+    },
+    {
+     "w": "of",
+     "start": 124.82,
+     "end": 125.26
+    },
+    {
+     "w": "redeeming",
+     "start": 125.48,
+     "end": 126.84
+    },
+    {
+     "w": "grace,",
+     "start": 126.96,
+     "end": 127.68
+    }
+   ]
+  },
+  {
+   "text": "Jesus, Lord, at Thy birth,",
+   "start": 128.639,
+   "end": 136.82,
+   "words": [
+    {
+     "w": "Jesus,",
+     "start": 128.639,
+     "end": 129.96
+    },
+    {
+     "w": "Lord,",
+     "start": 130.139,
+     "end": 130.539
+    },
+    {
+     "w": "at",
+     "start": 130.62,
+     "end": 130.82
+    },
+    {
+     "w": "Thy",
+     "start": 130.919,
+     "end": 131.58
+    },
+    {
+     "w": "birth,",
+     "start": 131.72,
+     "end": 136.82
+    }
+   ]
+  },
+  {
+   "text": "Jesus, Lord, at Thy birth.",
+   "start": 136.88,
+   "end": 140.92,
+   "words": [
+    {
+     "w": "Jesus,",
+     "start": 136.88,
+     "end": 138.12
+    },
+    {
+     "w": "Lord,",
+     "start": 138.5,
+     "end": 138.96
+    },
+    {
+     "w": "at",
+     "start": 139.04,
+     "end": 139.28
+    },
+    {
+     "w": "Thy",
+     "start": 139.38,
+     "end": 140.02
+    },
+    {
+     "w": "birth.",
+     "start": 140.18,
+     "end": 140.92
+    }
+   ]
+  },
+  {
+   "text": "Sleep in heavenly peace.",
+   "start": 143.36,
+   "end": 149.22,
+   "words": [
+    {
+     "w": "Sleep",
+     "start": 143.36,
+     "end": 144.44
+    },
+    {
+     "w": "in",
+     "start": 144.56,
+     "end": 144.98
+    },
+    {
+     "w": "heavenly",
+     "start": 145.2,
+     "end": 146.6
+    },
+    {
+     "w": "peace.",
+     "start": 147.62,
+     "end": 149.22
+    }
+   ]
+  }
+ ]
+}

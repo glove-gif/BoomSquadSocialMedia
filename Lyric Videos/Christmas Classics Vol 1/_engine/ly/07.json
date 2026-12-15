@@ -1,0 +1,928 @@
+{
+ "lines": [
+  {
+   "text": "Come on, everybody! Come and sing!",
+   "start": 3.52,
+   "end": 6.62,
+   "words": [
+    {
+     "w": "Come",
+     "start": 3.52,
+     "end": 3.7
+    },
+    {
+     "w": "on,",
+     "start": 3.74,
+     "end": 3.88
+    },
+    {
+     "w": "everybody!",
+     "start": 3.96,
+     "end": 4.62
+    },
+    {
+     "w": "Come",
+     "start": 5.62,
+     "end": 5.8
+    },
+    {
+     "w": "and",
+     "start": 5.84,
+     "end": 5.98
+    },
+    {
+     "w": "sing!",
+     "start": 6.14,
+     "end": 6.62
+    }
+   ]
+  },
+  {
+   "text": "O come, all ye faithful,",
+   "start": 7.34,
+   "end": 9.76,
+   "words": [
+    {
+     "w": "O",
+     "start": 7.34,
+     "end": 7.52
+    },
+    {
+     "w": "come,",
+     "start": 7.7,
+     "end": 8.28
+    },
+    {
+     "w": "all",
+     "start": 8.5,
+     "end": 8.76
+    },
+    {
+     "w": "ye",
+     "start": 8.82,
+     "end": 8.94
+    },
+    {
+     "w": "faithful,",
+     "start": 9.04,
+     "end": 9.76
+    }
+   ]
+  },
+  {
+   "text": "joyful and triumphant,",
+   "start": 10.6,
+   "end": 12.86,
+   "words": [
+    {
+     "w": "joyful",
+     "start": 10.6,
+     "end": 11.36
+    },
+    {
+     "w": "and",
+     "start": 11.42,
+     "end": 11.74
+    },
+    {
+     "w": "triumphant,",
+     "start": 11.84,
+     "end": 12.86
+    }
+   ]
+  },
+  {
+   "text": "O come ye, O come ye to Bethlehem.",
+   "start": 13.46,
+   "end": 18.76,
+   "words": [
+    {
+     "w": "O",
+     "start": 13.46,
+     "end": 13.62
+    },
+    {
+     "w": "come",
+     "start": 13.82,
+     "end": 14.3
+    },
+    {
+     "w": "ye,",
+     "start": 14.44,
+     "end": 14.9
+    },
+    {
+     "w": "O",
+     "start": 15.02,
+     "end": 15.18
+    },
+    {
+     "w": "come",
+     "start": 15.36,
+     "end": 15.88
+    },
+    {
+     "w": "ye",
+     "start": 16.0,
+     "end": 16.3
+    },
+    {
+     "w": "to",
+     "start": 16.46,
+     "end": 16.76
+    },
+    {
+     "w": "Bethlehem.",
+     "start": 16.9,
+     "end": 18.76
+    }
+   ]
+  },
+  {
+   "text": "Come and behold Him,",
+   "start": 19.92,
+   "end": 22.08,
+   "words": [
+    {
+     "w": "Come",
+     "start": 19.92,
+     "end": 20.54
+    },
+    {
+     "w": "and",
+     "start": 20.6,
+     "end": 20.86
+    },
+    {
+     "w": "behold",
+     "start": 20.94,
+     "end": 21.68
+    },
+    {
+     "w": "Him,",
+     "start": 21.74,
+     "end": 22.08
+    }
+   ]
+  },
+  {
+   "text": "born the King of Angels.",
+   "start": 22.84,
+   "end": 25.28,
+   "words": [
+    {
+     "w": "born",
+     "start": 22.84,
+     "end": 23.36
+    },
+    {
+     "w": "the",
+     "start": 23.4,
+     "end": 23.52
+    },
+    {
+     "w": "King",
+     "start": 23.58,
+     "end": 23.98
+    },
+    {
+     "w": "of",
+     "start": 24.08,
+     "end": 24.36
+    },
+    {
+     "w": "Angels.",
+     "start": 24.44,
+     "end": 25.28
+    }
+   ]
+  },
+  {
+   "text": "O come, let us adore Him,",
+   "start": 25.38,
+   "end": 28.1,
+   "words": [
+    {
+     "w": "O",
+     "start": 25.38,
+     "end": 25.5
+    },
+    {
+     "w": "come,",
+     "start": 26.08,
+     "end": 26.34
+    },
+    {
+     "w": "let",
+     "start": 26.44,
+     "end": 26.7
+    },
+    {
+     "w": "us",
+     "start": 26.78,
+     "end": 27.04
+    },
+    {
+     "w": "adore",
+     "start": 27.1,
+     "end": 27.76
+    },
+    {
+     "w": "Him,",
+     "start": 27.84,
+     "end": 28.1
+    }
+   ]
+  },
+  {
+   "text": "O come, let us adore Him,",
+   "start": 28.44,
+   "end": 31.22,
+   "words": [
+    {
+     "w": "O",
+     "start": 28.44,
+     "end": 28.7
+    },
+    {
+     "w": "come,",
+     "start": 28.98,
+     "end": 29.46
+    },
+    {
+     "w": "let",
+     "start": 29.56,
+     "end": 29.76
+    },
+    {
+     "w": "us",
+     "start": 29.86,
+     "end": 30.12
+    },
+    {
+     "w": "adore",
+     "start": 30.18,
+     "end": 30.82
+    },
+    {
+     "w": "Him,",
+     "start": 30.9,
+     "end": 31.22
+    }
+   ]
+  },
+  {
+   "text": "O come, let us adore Him,",
+   "start": 31.36,
+   "end": 34.76,
+   "words": [
+    {
+     "w": "O",
+     "start": 31.36,
+     "end": 31.94
+    },
+    {
+     "w": "come,",
+     "start": 32.06,
+     "end": 32.56
+    },
+    {
+     "w": "let",
+     "start": 32.64,
+     "end": 32.84
+    },
+    {
+     "w": "us",
+     "start": 32.94,
+     "end": 33.2
+    },
+    {
+     "w": "adore",
+     "start": 33.34,
+     "end": 34.02
+    },
+    {
+     "w": "Him,",
+     "start": 34.16,
+     "end": 34.76
+    }
+   ]
+  },
+  {
+   "text": "Christ the Lord!",
+   "start": 35.2,
+   "end": 37.4,
+   "words": [
+    {
+     "w": "Christ",
+     "start": 35.2,
+     "end": 36.36
+    },
+    {
+     "w": "the",
+     "start": 36.46,
+     "end": 36.58
+    },
+    {
+     "w": "Lord!",
+     "start": 36.68,
+     "end": 37.4
+    }
+   ]
+  },
+  {
+   "text": "Sing, choirs of angels,",
+   "start": 38.38,
+   "end": 40.9,
+   "words": [
+    {
+     "w": "Sing,",
+     "start": 38.38,
+     "end": 38.66
+    },
+    {
+     "w": "choirs",
+     "start": 38.92,
+     "end": 39.52
+    },
+    {
+     "w": "of",
+     "start": 39.6,
+     "end": 39.74
+    },
+    {
+     "w": "angels,",
+     "start": 39.86,
+     "end": 40.9
+    }
+   ]
+  },
+  {
+   "text": "sing in exultation,",
+   "start": 41.28,
+   "end": 43.56,
+   "words": [
+    {
+     "w": "sing",
+     "start": 41.28,
+     "end": 41.64
+    },
+    {
+     "w": "in",
+     "start": 41.74,
+     "end": 42.0
+    },
+    {
+     "w": "exultation,",
+     "start": 42.12,
+     "end": 43.56
+    }
+   ]
+  },
+  {
+   "text": "sing, all ye citizens of heaven above!",
+   "start": 44.52,
+   "end": 49.46,
+   "words": [
+    {
+     "w": "sing,",
+     "start": 44.52,
+     "end": 44.74
+    },
+    {
+     "w": "all",
+     "start": 45.18,
+     "end": 45.56
+    },
+    {
+     "w": "ye",
+     "start": 45.68,
+     "end": 45.84
+    },
+    {
+     "w": "citizens",
+     "start": 46.02,
+     "end": 47.02
+    },
+    {
+     "w": "of",
+     "start": 47.12,
+     "end": 47.46
+    },
+    {
+     "w": "heaven",
+     "start": 47.58,
+     "end": 48.56
+    },
+    {
+     "w": "above!",
+     "start": 48.62,
+     "end": 49.46
+    }
+   ]
+  },
+  {
+   "text": "Glory to God, all glory in the highest!",
+   "start": 50.6,
+   "end": 55.84,
+   "words": [
+    {
+     "w": "Glory",
+     "start": 50.6,
+     "end": 51.52
+    },
+    {
+     "w": "to",
+     "start": 51.64,
+     "end": 51.94
+    },
+    {
+     "w": "God,",
+     "start": 52.02,
+     "end": 52.54
+    },
+    {
+     "w": "all",
+     "start": 53.22,
+     "end": 53.46
+    },
+    {
+     "w": "glory",
+     "start": 53.54,
+     "end": 54.44
+    },
+    {
+     "w": "in",
+     "start": 54.58,
+     "end": 54.8
+    },
+    {
+     "w": "the",
+     "start": 54.88,
+     "end": 55.0
+    },
+    {
+     "w": "highest!",
+     "start": 55.1,
+     "end": 55.84
+    }
+   ]
+  },
+  {
+   "text": "O come, let us adore Him,",
+   "start": 55.98,
+   "end": 58.78,
+   "words": [
+    {
+     "w": "O",
+     "start": 55.98,
+     "end": 56.54
+    },
+    {
+     "w": "come,",
+     "start": 56.76,
+     "end": 57.08
+    },
+    {
+     "w": "let",
+     "start": 57.18,
+     "end": 57.42
+    },
+    {
+     "w": "us",
+     "start": 57.5,
+     "end": 57.76
+    },
+    {
+     "w": "adore",
+     "start": 57.88,
+     "end": 58.46
+    },
+    {
+     "w": "Him,",
+     "start": 58.54,
+     "end": 58.78
+    }
+   ]
+  },
+  {
+   "text": "O come, let us adore Him,",
+   "start": 59.18,
+   "end": 61.88,
+   "words": [
+    {
+     "w": "O",
+     "start": 59.18,
+     "end": 59.76
+    },
+    {
+     "w": "come,",
+     "start": 59.9,
+     "end": 60.2
+    },
+    {
+     "w": "let",
+     "start": 60.28,
+     "end": 60.5
+    },
+    {
+     "w": "us",
+     "start": 60.58,
+     "end": 60.84
+    },
+    {
+     "w": "adore",
+     "start": 60.98,
+     "end": 61.52
+    },
+    {
+     "w": "Him,",
+     "start": 61.6,
+     "end": 61.88
+    }
+   ]
+  },
+  {
+   "text": "O come, let us adore Him,",
+   "start": 62.08,
+   "end": 65.2,
+   "words": [
+    {
+     "w": "O",
+     "start": 62.08,
+     "end": 62.68
+    },
+    {
+     "w": "come,",
+     "start": 62.8,
+     "end": 63.28
+    },
+    {
+     "w": "let",
+     "start": 63.36,
+     "end": 63.56
+    },
+    {
+     "w": "us",
+     "start": 63.64,
+     "end": 63.92
+    },
+    {
+     "w": "adore",
+     "start": 64.04,
+     "end": 64.76
+    },
+    {
+     "w": "Him,",
+     "start": 64.84,
+     "end": 65.2
+    }
+   ]
+  },
+  {
+   "text": "Christ the Lord!",
+   "start": 65.96,
+   "end": 67.9,
+   "words": [
+    {
+     "w": "Christ",
+     "start": 65.96,
+     "end": 67.1
+    },
+    {
+     "w": "the",
+     "start": 67.18,
+     "end": 67.30000000000001
+    },
+    {
+     "w": "Lord!",
+     "start": 67.38,
+     "end": 67.9
+    }
+   ]
+  },
+  {
+   "text": "Buster and Baboom, Gavel and Scout,",
+   "start": 68.94,
+   "end": 71.64,
+   "words": [
+    {
+     "w": "Buster",
+     "start": 68.94,
+     "end": 69.46
+    },
+    {
+     "w": "and",
+     "start": 69.5,
+     "end": 69.62
+    },
+    {
+     "w": "Baboom,",
+     "start": 69.68,
+     "end": 70.14
+    },
+    {
+     "w": "Gavel",
+     "start": 70.48,
+     "end": 70.98
+    },
+    {
+     "w": "and",
+     "start": 71.02,
+     "end": 71.18
+    },
+    {
+     "w": "Scout,",
+     "start": 71.3,
+     "end": 71.64
+    }
+   ]
+  },
+  {
+   "text": "Ratchet and BeBot, Blast Captain, shout it out!",
+   "start": 72.0,
+   "end": 74.52,
+   "words": [
+    {
+     "w": "Ratchet",
+     "start": 72.0,
+     "end": 72.52
+    },
+    {
+     "w": "and",
+     "start": 72.56,
+     "end": 72.68
+    },
+    {
+     "w": "BeBot,",
+     "start": 72.74,
+     "end": 73.04
+    },
+    {
+     "w": "Blast",
+     "start": 73.1,
+     "end": 73.26
+    },
+    {
+     "w": "Captain,",
+     "start": 73.3,
+     "end": 73.6
+    },
+    {
+     "w": "shout",
+     "start": 73.68,
+     "end": 74.1
+    },
+    {
+     "w": "it",
+     "start": 74.16,
+     "end": 74.3
+    },
+    {
+     "w": "out!",
+     "start": 74.38,
+     "end": 74.52
+    }
+   ]
+  },
+  {
+   "text": "Every hero comes to bow before the King,",
+   "start": 74.9,
+   "end": 77.6,
+   "words": [
+    {
+     "w": "Every",
+     "start": 74.9,
+     "end": 75.16
+    },
+    {
+     "w": "hero",
+     "start": 75.26,
+     "end": 75.74
+    },
+    {
+     "w": "comes",
+     "start": 75.84,
+     "end": 76.16
+    },
+    {
+     "w": "to",
+     "start": 76.2,
+     "end": 76.32000000000001
+    },
+    {
+     "w": "bow",
+     "start": 76.36,
+     "end": 76.52
+    },
+    {
+     "w": "before",
+     "start": 76.58,
+     "end": 77.08
+    },
+    {
+     "w": "the",
+     "start": 77.14,
+     "end": 77.26
+    },
+    {
+     "w": "King,",
+     "start": 77.32,
+     "end": 77.6
+    }
+   ]
+  },
+  {
+   "text": "He's the reason that we sing!",
+   "start": 77.9,
+   "end": 80.18,
+   "words": [
+    {
+     "w": "He's",
+     "start": 77.9,
+     "end": 78.08
+    },
+    {
+     "w": "the",
+     "start": 78.14,
+     "end": 78.26
+    },
+    {
+     "w": "reason",
+     "start": 78.32,
+     "end": 78.98
+    },
+    {
+     "w": "that",
+     "start": 79.08,
+     "end": 79.36
+    },
+    {
+     "w": "we",
+     "start": 79.46,
+     "end": 79.68
+    },
+    {
+     "w": "sing!",
+     "start": 79.8,
+     "end": 80.18
+    }
+   ]
+  },
+  {
+   "text": "O come, let us adore Him,",
+   "start": 80.5,
+   "end": 83.4,
+   "words": [
+    {
+     "w": "O",
+     "start": 80.5,
+     "end": 80.62
+    },
+    {
+     "w": "come,",
+     "start": 81.22,
+     "end": 81.68
+    },
+    {
+     "w": "let",
+     "start": 81.76,
+     "end": 81.96
+    },
+    {
+     "w": "us",
+     "start": 82.08,
+     "end": 82.36
+    },
+    {
+     "w": "adore",
+     "start": 82.48,
+     "end": 83.02
+    },
+    {
+     "w": "Him,",
+     "start": 83.12,
+     "end": 83.4
+    }
+   ]
+  },
+  {
+   "text": "O come, let us adore Him,",
+   "start": 83.58,
+   "end": 86.44,
+   "words": [
+    {
+     "w": "O",
+     "start": 83.58,
+     "end": 84.14
+    },
+    {
+     "w": "come,",
+     "start": 84.26,
+     "end": 84.74
+    },
+    {
+     "w": "let",
+     "start": 84.84,
+     "end": 85.06
+    },
+    {
+     "w": "us",
+     "start": 85.16,
+     "end": 85.42
+    },
+    {
+     "w": "adore",
+     "start": 85.54,
+     "end": 86.1
+    },
+    {
+     "w": "Him,",
+     "start": 86.18,
+     "end": 86.44
+    }
+   ]
+  },
+  {
+   "text": "O come, let us adore Him,",
+   "start": 86.66,
+   "end": 89.78,
+   "words": [
+    {
+     "w": "O",
+     "start": 86.66,
+     "end": 86.78
+    },
+    {
+     "w": "come,",
+     "start": 87.48,
+     "end": 87.82
+    },
+    {
+     "w": "let",
+     "start": 87.92,
+     "end": 88.14
+    },
+    {
+     "w": "us",
+     "start": 88.22,
+     "end": 88.48
+    },
+    {
+     "w": "adore",
+     "start": 88.56,
+     "end": 89.32
+    },
+    {
+     "w": "Him,",
+     "start": 89.4,
+     "end": 89.78
+    }
+   ]
+  },
+  {
+   "text": "Christ the Lord!",
+   "start": 92.04,
+   "end": 95.78,
+   "words": [
+    {
+     "w": "Christ",
+     "start": 92.04,
+     "end": 94.32
+    },
+    {
+     "w": "the",
+     "start": 94.46,
+     "end": 94.62
+    },
+    {
+     "w": "Lord!",
+     "start": 95.16,
+     "end": 95.78
+    }
+   ]
+  },
+  {
+   "text": "Christ the Lord!",
+   "start": 98.2,
+   "end": 102.06,
+   "words": [
+    {
+     "w": "Christ",
+     "start": 98.2,
+     "end": 100.52
+    },
+    {
+     "w": "the",
+     "start": 100.64,
+     "end": 101.12
+    },
+    {
+     "w": "Lord!",
+     "start": 101.36,
+     "end": 102.06
+    }
+   ]
+  }
+ ]
+}

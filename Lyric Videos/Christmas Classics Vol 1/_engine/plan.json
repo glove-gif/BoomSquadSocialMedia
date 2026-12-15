@@ -1,0 +1,507 @@
+{
+ "01": {
+  "file": "01-Joy-to-the-World.mp3",
+  "title": "Joy to the World",
+  "title_card": "Joy to the World",
+  "scenes": [
+   [
+    0,
+    "lights"
+   ],
+   [
+    15.0,
+    "star"
+   ],
+   [
+    33.6,
+    "lights"
+   ],
+   [
+    50.0,
+    "snow"
+   ],
+   [
+    68.0,
+    "tree"
+   ],
+   [
+    79.2,
+    "lights"
+   ],
+   [
+    109.3,
+    "star"
+   ]
+  ],
+  "chars": [
+   [
+    34.0,
+    46.4,
+    [
+     "scout",
+     "buster"
+    ]
+   ],
+   [
+    79.6,
+    91.2,
+    [
+     "blastcaptain",
+     "ratchet"
+    ]
+   ],
+   [
+    91.4,
+    109.0,
+    [
+     "gavel",
+     "scout"
+    ]
+   ]
+  ]
+ },
+ "02": {
+  "file": "02-Go-Tell-It-on-the-Mountain.mp3",
+  "title": "Go Tell It on the Mountain",
+  "title_card": "Go Tell It\non the Mountain",
+  "scenes": [
+   [
+    0,
+    "snow"
+   ],
+   [
+    11.2,
+    "lights"
+   ],
+   [
+    22.2,
+    "snow"
+   ],
+   [
+    36.6,
+    "lights"
+   ],
+   [
+    46.9,
+    "tree"
+   ],
+   [
+    57.0,
+    "star"
+   ],
+   [
+    68.0,
+    "lights"
+   ],
+   [
+    90.2,
+    "star"
+   ]
+  ],
+  "chars": [
+   [
+    11.5,
+    21.8,
+    [
+     "gavel",
+     "scout"
+    ]
+   ],
+   [
+    36.9,
+    46.8,
+    [
+     "buster",
+     "ratchet"
+    ]
+   ],
+   [
+    68.3,
+    78.5,
+    [
+     "blastcaptain",
+     "gavel"
+    ]
+   ],
+   [
+    78.6,
+    90.0,
+    [
+     "scout",
+     "ratchet"
+    ]
+   ]
+  ]
+ },
+ "03": {
+  "file": "03-Deck-the-Halls.mp3",
+  "title": "Deck the Halls",
+  "title_card": "Deck the Halls",
+  "scenes": [
+   [
+    0,
+    "lights"
+   ],
+   [
+    17.0,
+    "tree"
+   ],
+   [
+    39.6,
+    "lights"
+   ],
+   [
+    50.8,
+    "tree"
+   ],
+   [
+    61.6,
+    "snow"
+   ],
+   [
+    72.8,
+    "star"
+   ],
+   [
+    83.8,
+    "lights"
+   ],
+   [
+    107.0,
+    "tree"
+   ]
+  ],
+  "chars": [
+   [
+    39.8,
+    50.6,
+    [
+     "ratchet",
+     "buster"
+    ]
+   ],
+   [
+    84.0,
+    94.9,
+    [
+     "scout",
+     "gavel"
+    ]
+   ],
+   [
+    95.1,
+    106.5,
+    [
+     "blastcaptain",
+     "ratchet"
+    ]
+   ]
+  ]
+ },
+ "04": {
+  "file": "04-Hark-The-Herald-Angels-Sing.mp3",
+  "title": "Hark! The Herald Angels Sing",
+  "title_card": "Hark! The Herald\nAngels Sing",
+  "scenes": [
+   [
+    0,
+    "snow"
+   ],
+   [
+    11.0,
+    "star"
+   ],
+   [
+    41.0,
+    "lights"
+   ],
+   [
+    44.6,
+    "star"
+   ],
+   [
+    64.3,
+    "tree"
+   ],
+   [
+    71.5,
+    "lights"
+   ],
+   [
+    92.0,
+    "star"
+   ]
+  ],
+  "chars": [
+   [
+    71.8,
+    81.2,
+    [
+     "blastcaptain",
+     "scout"
+    ]
+   ],
+   [
+    81.4,
+    91.6,
+    [
+     "gavel",
+     "buster"
+    ]
+   ]
+  ]
+ },
+ "05": {
+  "file": "05-Jingle-Bells.mp3",
+  "title": "Jingle Bells",
+  "title_card": "Jingle Bells",
+  "scenes": [
+   [
+    0,
+    "snow"
+   ],
+   [
+    24.2,
+    "lights"
+   ],
+   [
+    36.1,
+    "tree"
+   ],
+   [
+    53.6,
+    "lights"
+   ],
+   [
+    65.4,
+    "snow"
+   ],
+   [
+    74.2,
+    "lights"
+   ],
+   [
+    85.5,
+    "star"
+   ]
+  ],
+  "chars": [
+   [
+    24.4,
+    36.0,
+    [
+     "ratchet",
+     "buster"
+    ]
+   ],
+   [
+    53.8,
+    65.2,
+    [
+     "scout",
+     "gavel"
+    ]
+   ],
+   [
+    65.5,
+    74.0,
+    [
+     "blastcaptain",
+     "ratchet"
+    ]
+   ],
+   [
+    74.3,
+    83.4,
+    [
+     "buster",
+     "scout"
+    ]
+   ]
+  ]
+ },
+ "06": {
+  "file": "06-Angels-We-Have-Heard-on-High.mp3",
+  "title": "Angels We Have Heard on High",
+  "title_card": "Angels We Have\nHeard on High",
+  "scenes": [
+   [
+    0,
+    "lights"
+   ],
+   [
+    11.8,
+    "star"
+   ],
+   [
+    26.2,
+    "snow"
+   ],
+   [
+    32.6,
+    "star"
+   ],
+   [
+    45.5,
+    "lights"
+   ],
+   [
+    61.4,
+    "star"
+   ],
+   [
+    78.6,
+    "snow"
+   ],
+   [
+    85.0,
+    "tree"
+   ],
+   [
+    91.6,
+    "star"
+   ],
+   [
+    104.8,
+    "lights"
+   ],
+   [
+    110.8,
+    "star"
+   ]
+  ],
+  "chars": [
+   [
+    32.8,
+    45.2,
+    [
+     "gavel",
+     "scout"
+    ]
+   ],
+   [
+    91.8,
+    104.5,
+    [
+     "blastcaptain",
+     "ratchet"
+    ]
+   ],
+   [
+    111.0,
+    123.2,
+    [
+     "buster",
+     "gavel"
+    ]
+   ]
+  ]
+ },
+ "07": {
+  "file": "07-O-Come-All-Ye-Faithful.mp3",
+  "title": "O Come, All Ye Faithful",
+  "title_card": "O Come,\nAll Ye Faithful",
+  "scenes": [
+   [
+    0,
+    "lights"
+   ],
+   [
+    7.0,
+    "star"
+   ],
+   [
+    25.1,
+    "lights"
+   ],
+   [
+    38.0,
+    "star"
+   ],
+   [
+    55.7,
+    "lights"
+   ],
+   [
+    68.4,
+    "tree"
+   ],
+   [
+    80.3,
+    "lights"
+   ],
+   [
+    96.5,
+    "star"
+   ]
+  ],
+  "chars": [
+   [
+    25.3,
+    37.6,
+    [
+     "scout",
+     "gavel"
+    ]
+   ],
+   [
+    55.9,
+    68.0,
+    [
+     "buster",
+     "blastcaptain"
+    ]
+   ],
+   [
+    68.6,
+    80.2,
+    [
+     "ratchet",
+     "scout"
+    ]
+   ],
+   [
+    80.4,
+    96.0,
+    [
+     "gavel",
+     "buster"
+    ]
+   ]
+  ]
+ },
+ "08": {
+  "file": "08-Silent-Night.mp3",
+  "title": "Silent Night",
+  "title_card": "Silent Night",
+  "calm": true,
+  "scenes": [
+   [
+    0,
+    "star"
+   ],
+   [
+    50.6,
+    "snow"
+   ],
+   [
+    87.5,
+    "tree"
+   ],
+   [
+    102.6,
+    "star"
+   ]
+  ],
+  "chars": [
+   [
+    88.0,
+    100.8,
+    [
+     "scout",
+     "ratchet"
+    ]
+   ]
+  ]
+ }
+}
