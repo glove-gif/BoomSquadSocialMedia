@@ -3,7 +3,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 W, H, FPS = 1080, 1920, 30
-SP = "/home/claude/boomsquadsocialmedia/bsb-sprite-refs/clean/"
+SP = "/tmp/claude-0/cc/fixed/"
 D = "/mnt/user-data/uploads/Downloads/Christmas Classics Vol 1 - Masters (WAV)/"
 OUT = "/tmp/claude-0/cc/out"
 FT = "/tmp/claude-0/cc/LuckiestGuy.ttf"
@@ -16,7 +16,7 @@ def font(p, s, wght=None):
         except Exception: pass
     return f
 
-HOOK = 2.6; SEG = 4.2; END = 3.8
+HOOK = 2.6; SEG = 7.0; END = 3.8
 TOTAL = HOOK + 8 * SEG + END
 songs = [
     ("Joy to the World", "scout", (150, 16, 26), (40, 4, 10)),
@@ -44,7 +44,7 @@ def frames_for(h):
 
 SPR = {h: frames_for(h) for h in HSCALE}
 def sprite(h, height, t):
-    fr = SPR[h][int(t * 6) % len(SPR[h])]
+    fr = SPR[h][int(t * 2) % len(SPR[h])]
     hh = int(height * HSCALE[h])
     return fr.resize((int(fr.width * hh / fr.height), hh), Image.LANCZOS)
 
