@@ -10,6 +10,13 @@ Totals: 1145 cleaned and passing, 55 FAIL (not stored, do not use), 87 skipped (
 
 Not cleaned yet (this run): the rest of "Images for social media" (about 2,900 more files: BSB Sprites 8-frame Hero/Civilian folders, retired/backup folders, older root files), and the civilian variants in Drive "BSB Sprites" (scoutciv, gavelciv, ratchetciv, baboomciv, busterciv). Run them through clean_sprite.py before use.
 
+## DO NOT USE: character errors (added 2026-12-14)
+
+| Sprite | Why |
+|---|---|
+| air-baboom-bsb-0.png, air-baboom-bsb-1.png, air-baboom-bsb-2.png, air-baboom-bsb-2_SYNC-2026-11-23.png, air-baboom-bsb-3.png | Baboom shown with a cape. Baboom NEVER has a cape (Aaron, 2026-12-14). |
+| block-baboom-hero-bsb-1_FIXED-2026-11-22.png | File is named Baboom but shows Scout. |
+
 ## FAIL: do not use
 
 | Sprite | Why |

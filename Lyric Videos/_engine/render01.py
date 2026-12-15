@@ -39,7 +39,7 @@ EV = [
     (44.7, 54.9, 'blastcaptain', DANCE['blastcaptain'], 'L', 'dance'),
     (44.8, 54.9, 'bebot', DANCE['bebot'], 'R', 'dance'),
     (54.95, 57.3, 'blastcaptain', AIR('blastcaptain'), 'L', 'fly'),
-    (55.05, 57.3, 'baboom', AIR('baboom'), 'R', 'fly'),
+    (55.05, 57.3, 'buster', AIR('buster'), 'R', 'fly'),
     (57.35, 69.6, 'blastcaptain', DANCE['blastcaptain'], 'L', 'dance'),
     (57.45, 69.6, 'bebot', DANCE['bebot'], 'R', 'dance'),
     (71.35, 77.6, 'vylex', ["taunt-vylex-bsb-1.png"], 'R', 'still'),

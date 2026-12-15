@@ -10,3 +10,7 @@ PIL + ffmpeg renderer used for the weekly "Power Power Up" lyric videos (first u
 - Beats: librosa beat_track saved to npy. Lyrics: music/album-power-power-up/lyrics/<song>.json.
 - Transcription in the cloud: openai-whisper/demucs model downloads are blocked by the sandbox network; ElevenLabs Scribe (creative_transcribe_audio) was used instead, with vocal-band re-checks of unclear sections.
 - Sprites only from bsb-sprite-refs/clean/. Avoid dance-bebot-bsb-3 (small stray emoji icon in the art).
+
+## Character rules learned
+- BABOOM NEVER HAS A CAPE (Aaron, 2026-12-14). The non-hero flying frames `air-baboom-bsb-0/1/2/3*.png` in bsb-sprite-refs/clean all show a green cape: never use them. For a flying hero use Buster, Gavel, Scout, Ratchet, Blast Captain or BeBot air frames (check each at 3x first).
+- `block-baboom-hero-bsb-1_FIXED-2026-11-22.png` actually shows Scout, not Baboom (mislabeled file).
