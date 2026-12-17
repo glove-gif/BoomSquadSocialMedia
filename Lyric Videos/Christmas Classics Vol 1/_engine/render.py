@@ -69,8 +69,9 @@ def cover(sz, radius=22, border=6):
 
 SPRITES = {"scout": "dance-scout-bsb-0.png", "blastcaptain": "dance-blastcaptain-bsb-0.png", "gavel": "dance-gavel-bsb-1.png",
            "buster": "dance-buster-bsb-2.png", "ratchet": "dance-ratchet-bsb-3.png"}
-# Blast Captain tallest, Ratchet shortest
-HSCALE = {"blastcaptain": 1.0, "buster": 0.89, "gavel": 0.88, "scout": 0.87, "ratchet": 0.78}
+# Heights by NOSE line (STYLE-NOTES Dec 17 2026): Blast Captain 1.3x the kids, Gavel a bit taller than the kids,
+# Buster/Baboom 1.0, Scout shorter, Ratchet shortest. Values are bbox-height multipliers derived from measured nose lines.
+HSCALE = {"blastcaptain": 1.0, "buster": 0.880, "gavel": 0.867, "scout": 0.773, "ratchet": 0.679}
 
 @functools.lru_cache(None)
 def sprite(name, h):
@@ -347,7 +348,8 @@ class Lyrics:
             ns = int(size * 0.5)
             s = " ".join(nxt["disp"])
             img = text_img(s, ns, (230, 236, 255, 255), stroke=max(3, ns // 10))
-            if img.width > 1060: img = scaled(img, 1060 / img.width)
+            pm = getattr(self, "prev_max", 1060)
+            if img.width > pm: img = scaled(img, pm / img.width)
             paste_c(frame, img, W / 2, top + lh * (len(rows) - 1) + size * 1.05, alpha=0.7 * fade)
 
 # ---------------- characters ----------------
@@ -388,7 +390,7 @@ def title_card(t, title, scene):
 def end_card(t):
     im = scene_frame("lights", t + 300)
     c = cover(400); paste_c(im, scaled(c, max(0.02, ease_back(t / 0.5))), 560, 470)
-    rows = [("CHRISTMAS CLASSICS,", 92, WHITE), ("VOL. 1", 92, WHITE), ("STREAM IT EVERYWHERE", 64, GOLD), ("THE BOOM SQUAD", 64, WHITE)]
+    rows = [("CHRISTMAS CLASSICS,", 92, WHITE), ("VOL. 1", 92, WHITE), ("STREAM IT EVERYWHERE", 64, GOLD), ("JOIN THE SQUAD!", 64, WHITE)]
     ys = [330, 440, 580, 670]
     for i, (txt, s, col) in enumerate(rows):
         a = ease_back((t - 0.2 - i * 0.18) / 0.45)

@@ -1,0 +1,133 @@
+"""Vertical 1080x1920 song reel for Christmas Classics (character duet angle).
+python3 vreel.py KEY song_t0 song_t1 out.mp4  (uses REELS[KEY] config below)"""
+import sys, os, math, json, random, subprocess, functools
+import render as R
+from PIL import Image, ImageDraw
+
+R.W, R.H = 1080, 1920
+W, H, FPS = R.W, R.H, R.FPS
+_r = random.Random(7)
+R.SNOW = [(_r.random() * W, _r.random() * H, _r.uniform(2, 6.5), _r.uniform(30, 90), _r.random() * 6.28) for _ in range(170)]
+_s = random.Random(11)
+R.STARS_BG = [(_s.random() * W, _s.random() * H * 0.7, _s.uniform(1.2, 3.2), _s.random() * 6.28) for i in range(140)]
+R.scene_base.cache_clear(); R.wire_layer.cache_clear()
+
+REELS = {
+ "01": dict(t0=61.6, t1=95.0, song_end=91.5,
+   hook=["HEROES TAKE TURNS!", "SING THE NEXT LINE"],
+   scenes=[(0, "lights"), (73.4, "star"), (79.4, "lights")],
+   singers=[(62.2, 65.1, ["buster", "scout"]), (65.1, 68.2, ["gavel"]), (68.2, 71.0, ["scout"]),
+            (71.0, 73.5, ["ratchet"]), (73.5, 79.4, ["blastcaptain"]),
+            (79.4, 91.6, ["ratchet", "scout", "blastcaptain", "gavel", "buster"])]),
+}
+NAMES = {"buster": "BUSTER", "scout": "SCOUT", "gavel": "GAVEL", "ratchet": "RATCHET", "blastcaptain": "BLAST CAPTAIN"}
+FEET = 1470
+
+def tag(name):
+    t = R.text_img(NAMES[name], 40, R.WHITE, stroke=5)
+    p = Image.new("RGBA", (t.width + 34, t.height + 6), (0, 0, 0, 0))
+    ImageDraw.Draw(p).rounded_rectangle((3, 10, p.width - 3, p.height - 10), radius=24, fill=(200, 20, 40, 235), outline=(255, 255, 255, 255), width=4)
+    p.alpha_composite(t, (17, 3)); return p
+
+class Reel:
+    def __init__(self, key):
+        self.c = REELS[key]; self.key = key
+        L = json.load(open(os.path.join(R.BASE, "ly", key + ".json")))["lines"]
+        L = [l for l in L if l["start"] >= self.c["t0"] + 0.3 and l["end"] <= self.c["song_end"] + 0.3]
+        self.ly = R.Lyrics(L, size=100, maxw=900, cy=720); self.ly.prev_max = 880
+        self.total = self.c["t1"] - self.c["t0"]
+
+    def scene_at(self, st):
+        cur, ts = self.c["scenes"][0][1], 0; prev = None
+        for i, (a, s) in enumerate(self.c["scenes"]):
+            if st >= a: prev = cur if i else None; cur, ts = s, a
+        return cur, ts, prev
+
+    def frame(self, t):
+        st = self.c["t0"] + t
+        if st > self.c["song_end"]:
+            e = st - self.c["song_end"]
+            im = self.end_card(e)
+            if e < 0.4: im = Image.blend(self.song_frame(self.c["song_end"]), im, e / 0.4)
+            return im
+        return self.song_frame(st)
+
+    def song_frame(self, st):
+        cur, ts, prev = self.scene_at(st)
+        im = R.scene_frame(cur, st)
+        if prev and st - ts < 0.6:
+            im = Image.blend(R.scene_frame(prev, st), im, R.ease((st - ts) / 0.6))
+        R.paste_c(im, R.cover(120, radius=14, border=4), W - 120, 250)
+        t = st - self.c["t0"]
+        if t < 3.0:  # hook banner
+            a = min(1, max(0, (3.0 - t) / 0.35))
+            for i, (txt, sz, col) in enumerate([(self.c["hook"][0], 92, R.GOLD), (self.c["hook"][1], 64, R.WHITE)]):
+                img = R.text_img(txt, sz, col)
+                if img.width > 940: img = R.scaled(img, 940 / img.width)
+                R.paste_c(im, R.scaled(img, max(0.02, R.ease_back((t - i * 0.12) / 0.4))), W / 2, 330 + i * 100, alpha=a)
+        self.singers(im, st)
+        self.ly.draw(im, st)
+        return im
+
+    def singers(self, im, st):
+        for (a, b, names) in self.c["singers"]:
+            if st < a - 0.05 or st > b + 0.4: continue
+            n = len(names)
+            h = 540 if n == 1 else (470 if n == 2 else 300)
+            xs = [W / 2 - 40] if n == 1 else ([290, 730] if n == 2 else [160 + i * 175 for i in range(n)])
+            for i, (nm, x) in enumerate(zip(names, xs)):
+                pin = R.ease_back((st - a - i * 0.1) / 0.45); pout = R.ease(min(1, max(0, (st - b) / 0.35)))
+                if pin <= 0: continue
+                sp = R.sprite(nm, h)
+                bob = abs(math.sin((st - a) * 2 * math.pi * 0.9 + i)) * 12
+                y = FEET - sp.height / 2 + 24 - bob + (1 - pin) * 500 + pout * 600
+                R.paste_c(im, sp, x, y)
+                if n <= 2:
+                    tg = tag(nm)
+                    R.paste_c(im, tg, x, FEET + 50 + (1 - pin) * 500 + pout * 600, alpha=max(0, 1 - pout))
+
+    def end_card(self, e):
+        im = R.scene_frame("lights", e + 300)
+        R.paste_c(im, R.scaled(R.cover(520), max(0.02, R.ease_back(e / 0.5))), W / 2, 600)
+        rows = [("STREAM IT EVERYWHERE", 84, R.GOLD), ("CHRISTMAS CLASSICS, VOL. 1", 60, R.WHITE), ("JOIN THE SQUAD!", 96, R.WHITE)]
+        for i, (txt, s, col) in enumerate(rows):
+            img = R.text_img(txt, s, col)
+            if img.width > 960: img = R.scaled(img, 960 / img.width)
+            R.paste_c(im, R.scaled(img, max(0.02, R.ease_back((e - 0.2 - i * 0.15) / 0.45))), W / 2, [990, 1090, 1200][i])
+        if e > self.total - (self.c["song_end"] - self.c["t0"]) - 0.4:
+            k = (e - (self.total - (self.c["song_end"] - self.c["t0"]) - 0.4)) / 0.4
+            im.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, int(255 * min(1, k)))))
+        return im
+
+_RL = None
+def _init(key):
+    global _RL; _RL = Reel(key)
+def _fb(k): return _RL.frame(k / FPS).convert("RGB").tobytes()
+
+def render(key, out):
+    rl = Reel(key); n = int(round(rl.total * FPS)); tmp = out + ".v.mp4"
+    p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                          "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
+    from multiprocessing import Pool
+    with Pool(2, initializer=_init, initargs=(key,)) as pool:
+        for k, buf in enumerate(pool.imap(_fb, range(n), chunksize=8)):
+            p.stdin.write(buf)
+            if k % 300 == 0: print(k, n, flush=True)
+    p.stdin.close(); p.wait()
+    src = R.MUSIC + R.SONGS[key]["file"]; d = rl.total
+    pre = f"atrim={rl.c['t0']}:{rl.c['t1']},asetpts=PTS-STARTPTS,afade=t=in:d=0.3,afade=t=out:st={d-1.6}:d=1.6"
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostdin", "-i", src, "-af", pre + ",loudnorm=I=-14:TP=-1:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr
+    js = json.loads(r[r.rindex("{"):r.rindex("}") + 1])
+    ln = (f"loudnorm=I=-14:TP=-1:LRA=11:measured_I={js['input_i']}:measured_TP={js['input_tp']}:measured_LRA={js['input_lra']}:"
+          f"measured_thresh={js['input_thresh']}:offset={js['target_offset']}:linear=true")
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", tmp, "-i", src, "-filter_complex", f"[1:a]{pre},{ln},aresample=48000[a]",
+                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-t", f"{d:.3f}", "-movflags", "+faststart", out], check=True)
+    os.remove(tmp)
+
+if __name__ == "__main__":
+    if sys.argv[1] == "snap":
+        rl = Reel(sys.argv[2]); od = sys.argv[4]; os.makedirs(od, exist_ok=True)
+        for t in [float(x) for x in sys.argv[3].split(",")]:
+            rl.frame(t).convert("RGB").save(f"{od}/v{sys.argv[2]}_{t:06.2f}.jpg", quality=85)
+    else:
+        render(sys.argv[2], sys.argv[3])
