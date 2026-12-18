@@ -29,6 +29,14 @@ REELS["04"] = dict(t0=40.6, t1=73.6, song_end=69.3, guess=["HARK! THE HERALD", "
    scenes=[(0, "star"), (54.8, "lights"), (64.4, "star")],
    singers=[(45.0, 54.6, ["buster", "scout"]), (54.8, 64.0, ["gavel", "ratchet"]),
             (64.6, 69.3, ["ratchet", "scout", "blastcaptain", "gavel", "buster"])])
+REELS["05"] = dict(t0=50.6, t1=75.6, song_end=71.6,
+   hook=["HAND-MOTIONS CHALLENGE!", "DO THE MOVES WITH US!"], hook_y=420,
+   scenes=[(0, "snow"), (53.6, "lights"), (65.4, "snow")],
+   cues=[(53.7, 56.4, "SHAKE YOUR BELLS!"), (56.4, 57.85, "SURF YOUR BOARD!"), (57.85, 59.7, "ARMS UP HIGH!"),
+         (59.7, 62.5, "RING THEM LOUD!"), (62.5, 65.4, "POINT UP HIGH!"), (65.5, 68.1, "SHAKE YOUR BELLS!"),
+         (68.1, 69.6, "SURF YOUR BOARD!"), (69.6, 71.5, "ARMS UP HIGH!")],
+   singers=[(50.7, 53.5, ["blastcaptain"]), (53.9, 59.7, ["buster", "gavel"]), (59.8, 65.4, ["scout", "ratchet"]),
+            (65.6, 71.5, ["ratchet", "scout", "blastcaptain", "gavel", "buster"])])
 NAMES = {"buster": "BUSTER", "scout": "SCOUT", "gavel": "GAVEL", "ratchet": "RATCHET", "blastcaptain": "BLAST CAPTAIN"}
 FEET = 1470
 
@@ -104,10 +112,25 @@ class Reel:
             for i, (txt, sz, col) in enumerate([(self.c["hook"][0], 92, R.GOLD), (self.c["hook"][1], 64, R.WHITE)]):
                 img = R.text_img(txt, sz, col)
                 if img.width > 940: img = R.scaled(img, 940 / img.width)
-                R.paste_c(im, R.scaled(img, max(0.02, R.ease_back((t - i * 0.12) / 0.4))), W / 2, 330 + i * 100, alpha=a)
+                R.paste_c(im, R.scaled(img, max(0.02, R.ease_back((t - i * 0.12) / 0.4))), W / 2, self.c.get("hook_y", 330) + i * 100, alpha=a)
+        self.cue(im, st)
         self.singers(im, st)
         self.ly.draw(im, st)
         return im
+
+    def cue(self, im, st):
+        for (a, b, txt) in self.c.get("cues", []):
+            if st < a or st > b: continue
+            t = R.text_img(txt, 70, R.WHITE, stroke=7)
+            if t.width > 900: t = R.scaled(t, 900 / t.width)
+            lb = R.text_img("DO THIS MOVE:", 40, R.GOLD, stroke=5)
+            pw, ph = max(t.width, lb.width) + 60, t.height + lb.height + 20
+            p = Image.new("RGBA", (pw, ph), (0, 0, 0, 0))
+            ImageDraw.Draw(p).rounded_rectangle((4, 4, pw - 4, ph - 4), radius=40, fill=(20, 140, 60, 235), outline=(255, 255, 255, 255), width=6)
+            p.alpha_composite(lb, ((pw - lb.width) // 2, 6)); p.alpha_composite(t, ((pw - t.width) // 2, lb.height - 4))
+            pin = R.ease_back((st - a) / 0.3); pul = 1 + 0.04 * math.sin((st - a) * 2 * math.pi * 2.1)
+            out = min(1, max(0, (b - st) / 0.15))
+            R.paste_c(im, R.scaled(p, max(0.02, pin * pul)), W / 2, 450, alpha=out)
 
     def singers(self, im, st):
         for (a, b, names) in self.c["singers"]:
