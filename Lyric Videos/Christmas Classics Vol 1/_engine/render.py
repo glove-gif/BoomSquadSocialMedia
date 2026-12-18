@@ -452,7 +452,7 @@ class Song:
         self.ly.draw(im, st)
         return im
 
-def render(key, out, t0=None, t1=None, workers=2):
+def render(key, out, t0=None, t1=None, workers=4):
     s = Song(key)
     n = int(round(s.total * FPS))
     a = 0 if t0 is None else int(t0 * FPS); b = n if t1 is None else int(t1 * FPS)

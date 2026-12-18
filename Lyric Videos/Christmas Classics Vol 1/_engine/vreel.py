@@ -20,6 +20,10 @@ REELS = {
             (71.0, 73.5, ["ratchet"]), (73.5, 79.4, ["blastcaptain"]),
             (79.4, 91.6, ["ratchet", "scout", "blastcaptain", "gavel", "buster"])]),
 }
+REELS["03"] = dict(t0=80.6, t1=110.6, song_end=106.6, countdown=True,
+   hook=["KARAOKE TIME!", "SING THE CHORUS"],
+   scenes=[(0, "lights"), (95.1, "star")],
+   singers=[(84.1, 95.0, ["scout", "gavel"]), (95.1, 106.5, ["blastcaptain", "ratchet"])])
 NAMES = {"buster": "BUSTER", "scout": "SCOUT", "gavel": "GAVEL", "ratchet": "RATCHET", "blastcaptain": "BLAST CAPTAIN"}
 FEET = 1470
 
@@ -59,7 +63,19 @@ class Reel:
             im = Image.blend(R.scene_frame(prev, st), im, R.ease((st - ts) / 0.6))
         R.paste_c(im, R.cover(120, radius=14, border=4), W - 120, 250)
         t = st - self.c["t0"]
-        if t < 3.0:  # hook banner
+        if self.c.get("countdown") and t < 2.9:
+            hd = R.text_img(self.c["hook"][0], 96, R.GOLD)
+            if hd.width > 940: hd = R.scaled(hd, 940 / hd.width)
+            ha = max(0, 1 - (t - 2.6) / 0.25) if t > 2.6 else 1.0
+            R.paste_c(im, R.scaled(hd, max(0.02, R.ease_back(t / 0.4))), W / 2, 330, alpha=ha)
+            sb = R.text_img(self.c["hook"][1], 62, R.WHITE)
+            R.paste_c(im, R.scaled(sb, max(0.02, R.ease_back((t - 0.12) / 0.4))), W / 2, 440, alpha=ha)
+            k = int(t // 0.75); lt = t - k * 0.75
+            txt = ["3", "2", "1", "SING!"][min(k, 3)]
+            num = R.text_img(txt, 330 if k < 3 else 210, R.WHITE if k < 3 else R.GOLD, stroke=26)
+            sc = max(0.02, R.ease_back(lt / 0.3)) * (1 - 0.15 * min(1, lt / 0.75))
+            R.paste_c(im, R.scaled(num, sc), W / 2, 1000, alpha=(max(0, 1 - (t - 2.6) / 0.25) if k == 3 else (1.0 if lt < 0.6 else max(0, 1 - (lt - 0.6) / 0.15))))
+        elif t < 3.0 and not self.c.get("countdown"):  # hook banner
             a = min(1, max(0, (3.0 - t) / 0.35))
             for i, (txt, sz, col) in enumerate([(self.c["hook"][0], 92, R.GOLD), (self.c["hook"][1], 64, R.WHITE)]):
                 img = R.text_img(txt, sz, col)
@@ -109,7 +125,7 @@ def render(key, out):
     p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
     from multiprocessing import Pool
-    with Pool(2, initializer=_init, initargs=(key,)) as pool:
+    with Pool(4, initializer=_init, initargs=(key,)) as pool:
         for k, buf in enumerate(pool.imap(_fb, range(n), chunksize=8)):
             p.stdin.write(buf)
             if k % 300 == 0: print(k, n, flush=True)
