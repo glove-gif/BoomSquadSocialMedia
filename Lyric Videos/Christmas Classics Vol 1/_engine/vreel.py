@@ -24,6 +24,11 @@ REELS["03"] = dict(t0=80.6, t1=110.6, song_end=106.6, countdown=True,
    hook=["KARAOKE TIME!", "SING THE CHORUS"],
    scenes=[(0, "lights"), (95.1, "star")],
    singers=[(84.1, 95.0, ["scout", "gavel"]), (95.1, 106.5, ["blastcaptain", "ratchet"])])
+REELS["04"] = dict(t0=40.6, t1=73.6, song_end=69.3, guess=["HARK! THE HERALD", "ANGELS SING"],
+   hook=["GUESS THE SONG!", "LISTEN CLOSE..."],
+   scenes=[(0, "star"), (54.8, "lights"), (64.4, "star")],
+   singers=[(45.0, 54.6, ["buster", "scout"]), (54.8, 64.0, ["gavel", "ratchet"]),
+            (64.6, 69.3, ["ratchet", "scout", "blastcaptain", "gavel", "buster"])])
 NAMES = {"buster": "BUSTER", "scout": "SCOUT", "gavel": "GAVEL", "ratchet": "RATCHET", "blastcaptain": "BLAST CAPTAIN"}
 FEET = 1470
 
@@ -75,7 +80,26 @@ class Reel:
             num = R.text_img(txt, 330 if k < 3 else 210, R.WHITE if k < 3 else R.GOLD, stroke=26)
             sc = max(0.02, R.ease_back(lt / 0.3)) * (1 - 0.15 * min(1, lt / 0.75))
             R.paste_c(im, R.scaled(num, sc), W / 2, 1000, alpha=(max(0, 1 - (t - 2.6) / 0.25) if k == 3 else (1.0 if lt < 0.6 else max(0, 1 - (lt - 0.6) / 0.15))))
-        elif t < 3.0 and not self.c.get("countdown"):  # hook banner
+        elif self.c.get("guess") and t < 3.9:
+            ha = max(0, 1 - (t - 3.6) / 0.25) if t > 3.6 else 1.0
+            if t < 2.4:
+                hd = R.text_img(self.c["hook"][0], 100, R.GOLD)
+                if hd.width > 960: hd = R.scaled(hd, 960 / hd.width)
+                R.paste_c(im, R.scaled(hd, max(0.02, R.ease_back(t / 0.4))), W / 2, 380)
+                sb = R.text_img(self.c["hook"][1], 64, R.WHITE)
+                R.paste_c(im, R.scaled(sb, max(0.02, R.ease_back((t - 0.15) / 0.4))), W / 2, 500)
+                q = R.text_img("?", 420, R.WHITE, stroke=30)
+                pul = 1 + 0.08 * math.sin(t * 2 * math.pi * 2)
+                R.paste_c(im, R.scaled(q, max(0.02, R.ease_back((t - 0.2) / 0.4)) * pul), W / 2, 950, alpha=max(0, 1 - (t - 2.2) / 0.2) if t > 2.2 else 1)
+            else:
+                e = t - 2.4
+                it = R.text_img("IT'S...", 80, R.WHITE)
+                R.paste_c(im, R.scaled(it, max(0.02, R.ease_back(e / 0.3))), W / 2, 520, alpha=ha)
+                for i, ln in enumerate(self.c["guess"]):
+                    g = R.text_img(ln, 110, R.GOLD if i else R.WHITE, stroke=12)
+                    if g.width > 980: g = R.scaled(g, 980 / g.width)
+                    R.paste_c(im, R.scaled(g, max(0.02, R.ease_back((e - 0.15 - i * 0.12) / 0.4))), W / 2, 700 + i * 130, alpha=ha)
+        elif t < 3.0 and not self.c.get("countdown") and not self.c.get("guess"):  # hook banner
             a = min(1, max(0, (3.0 - t) / 0.35))
             for i, (txt, sz, col) in enumerate([(self.c["hook"][0], 92, R.GOLD), (self.c["hook"][1], 64, R.WHITE)]):
                 img = R.text_img(txt, sz, col)
