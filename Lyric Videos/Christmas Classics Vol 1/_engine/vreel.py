@@ -47,6 +47,11 @@ REELS["06"] = dict(t0=78.6, t1=108.8, song_end=104.8,
          (101.85, 104.6, "SING IT LOUD!", "YOUR TURN:")],
    singers=[(79.0, 85.1, ["blastcaptain"]), (85.3, 91.6, ["gavel", "scout"]), (91.9, 98.3, ["buster", "ratchet"]),
             (98.5, 104.6, ["ratchet", "scout", "blastcaptain", "gavel", "buster"])])
+REELS["08"] = dict(t0=51.0, t1=86.0, song_end=82.7,
+   hook=["SING-ALONG TIME!", "SING IT SOFT WITH THE SQUAD"],
+   scenes=[(0, "snow"), (76.2, "star")],
+   singers=[(51.5, 63.5, ["scout", "ratchet"]), (63.9, 75.6, ["gavel", "buster"]),
+            (76.3, 82.7, ["ratchet", "scout", "blastcaptain", "gavel", "buster"])])
 NAMES = {"buster": "BUSTER", "scout": "SCOUT", "gavel": "GAVEL", "ratchet": "RATCHET", "blastcaptain": "BLAST CAPTAIN"}
 FEET = 1470
 
