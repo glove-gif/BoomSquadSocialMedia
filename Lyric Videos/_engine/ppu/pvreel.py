@@ -1,0 +1,53 @@
+"""Vertical 1080x1920 Power Power Up song reel (uses prender theme + vreel engine).
+python3 pvreel.py render KEY out.mp4 | python3 pvreel.py snap KEY t1,t2 outdir"""
+import sys, os, math
+import prender as P
+import render as R
+import vreel as V
+from PIL import Image
+
+V.REELS["02"] = dict(t0=21.7, t1=54.4, song_end=50.9,
+   hook=["HAND-MOTIONS CHALLENGE!", "DO THE MOVES WITH US!"], hook_y=420,
+   scenes=[(0, "halftone"), (34.4, "rays"), (43.6, "sky")],
+   cues=[(25.22, 27.15, "CLAP YOUR HANDS!"), (27.34, 29.4, "STOMP YOUR FEET!"), (29.6, 33.6, "BOUNCE TO THE BEAT!"),
+         (34.64, 38.2, "FISTS UP! POWER UP!"), (38.36, 42.3, "HAND ON YOUR HEART!"), (42.4, 43.62, "STOMP! STOMP! STOMP!"),
+         (43.72, 46.66, "JUMP UP HIGH!"), (46.74, 50.8, "HANDS UP HIGH!")],
+   singers=[(21.8, 24.6, ["blastcaptain"]), (25.3, 33.6, ["buster", "scout"]), (34.7, 42.3, ["gavel", "ratchet"]),
+            (42.4, 50.8, ["ratchet", "scout", "blastcaptain", "gavel", "buster"])])
+
+_orig = V.Reel.song_frame
+def song_frame(self, st):
+    im = _orig(self, st)
+    R.paste_c(im, P.logo(250), 175, 250)
+    return im
+
+def end_card(self, e):
+    W, H = R.W, R.H
+    im = P.scene_frame("rays", e + 300)
+    R.paste_c(im, R.scaled(P.cover(520), max(0.02, R.ease_back(e / 0.5))), W / 2, 600)
+    rows = [("STREAM IT EVERYWHERE", 84, R.GOLD, 990), ("POWER POWER UP!", 66, R.WHITE, 1090), ("JOIN THE SQUAD!", 96, R.WHITE, 1200)]
+    for i, (txt, s, col, y) in enumerate(rows):
+        img = R.text_img(txt, s, col)
+        if img.width > 960: img = R.scaled(img, 960 / img.width)
+        R.paste_c(im, R.scaled(img, max(0.02, R.ease_back((e - 0.2 - i * 0.15) / 0.45))), W / 2, y)
+    order = ["ratchet", "scout", "blastcaptain", "gavel", "buster"]
+    for k, (n, x) in enumerate(zip(order, [150, 340, 540, 740, 930])):
+        p = R.ease_back((e - 0.6 - k * 0.12) / 0.45)
+        if p <= 0: continue
+        sp = R.sprite(n, 300)
+        R.paste_c(im, sp, x, 1640 - sp.height / 2 + 24 + (1 - p) * 400)
+    tail = self.total - (self.c["song_end"] - self.c["t0"])
+    if e > tail - 0.4:
+        im.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, int(255 * min(1, (e - (tail - 0.4)) / 0.4)))))
+    return im
+
+V.Reel.song_frame = song_frame
+V.Reel.end_card = end_card
+
+if __name__ == "__main__":
+    if sys.argv[1] == "snap":
+        rl = V.Reel(sys.argv[2]); od = sys.argv[4]; os.makedirs(od, exist_ok=True)
+        for t in [float(x) for x in sys.argv[3].split(",")]:
+            rl.frame(t).convert("RGB").save(f"{od}/v{sys.argv[2]}_{t:06.2f}.jpg", quality=85)
+    else:
+        V.render(sys.argv[2], sys.argv[3])
