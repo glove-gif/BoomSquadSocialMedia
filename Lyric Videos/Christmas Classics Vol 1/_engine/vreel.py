@@ -37,6 +37,16 @@ REELS["05"] = dict(t0=50.6, t1=75.6, song_end=71.6,
          (68.1, 69.6, "SURF YOUR BOARD!"), (69.6, 71.5, "ARMS UP HIGH!")],
    singers=[(50.7, 53.5, ["blastcaptain"]), (53.9, 59.7, ["buster", "gavel"]), (59.8, 65.4, ["scout", "ratchet"]),
             (65.6, 71.5, ["ratchet", "scout", "blastcaptain", "gavel", "buster"])])
+REELS["06"] = dict(t0=78.6, t1=108.8, song_end=104.8,
+   hook=["LEARN THE WORDS!", "GLORIA IN EXCELSIS DEO"],
+   scenes=[(0, "snow"), (85.0, "tree"), (91.6, "star")],
+   cues=[(85.3, 91.6, "GLORY TO GOD!", "LEARN THE WORDS:"),
+         (91.9, 95.2, "GLORY!", "GLORIA MEANS:"),
+         (95.3, 98.3, "TO GOD IN THE HIGHEST!", "IN EXCELSIS DEO MEANS:"),
+         (98.5, 101.7, "SING GLORIA!", "YOUR TURN:"),
+         (101.85, 104.6, "SING IT LOUD!", "YOUR TURN:")],
+   singers=[(79.0, 85.1, ["blastcaptain"]), (85.3, 91.6, ["gavel", "scout"]), (91.9, 98.3, ["buster", "ratchet"]),
+            (98.5, 104.6, ["ratchet", "scout", "blastcaptain", "gavel", "buster"])])
 NAMES = {"buster": "BUSTER", "scout": "SCOUT", "gavel": "GAVEL", "ratchet": "RATCHET", "blastcaptain": "BLAST CAPTAIN"}
 FEET = 1470
 
@@ -119,11 +129,13 @@ class Reel:
         return im
 
     def cue(self, im, st):
-        for (a, b, txt) in self.c.get("cues", []):
+        for cu in self.c.get("cues", []):
+            a, b, txt = cu[:3]
+            label = cu[3] if len(cu) > 3 else "DO THIS MOVE:"
             if st < a or st > b: continue
             t = R.text_img(txt, 70, R.WHITE, stroke=7)
             if t.width > 900: t = R.scaled(t, 900 / t.width)
-            lb = R.text_img("DO THIS MOVE:", 40, R.GOLD, stroke=5)
+            lb = R.text_img(label, 40, R.GOLD, stroke=5)
             pw, ph = max(t.width, lb.width) + 60, t.height + lb.height + 20
             p = Image.new("RGBA", (pw, ph), (0, 0, 0, 0))
             ImageDraw.Draw(p).rounded_rectangle((4, 4, pw - 4, ph - 4), radius=40, fill=(20, 140, 60, 235), outline=(255, 255, 255, 255), width=6)
