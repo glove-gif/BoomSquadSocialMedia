@@ -15,6 +15,13 @@ V.REELS["02"] = dict(t0=21.7, t1=54.4, song_end=50.9,
    singers=[(21.8, 24.6, ["blastcaptain"]), (25.3, 33.6, ["buster", "scout"]), (34.7, 42.3, ["gavel", "ratchet"]),
             (42.4, 50.8, ["ratchet", "scout", "blastcaptain", "gavel", "buster"])])
 
+V.REELS["05"] = dict(t0=77.0, t1=105.6, song_end=101.6,
+   hook=["HEROES TAKE TURNS!", "SING THE NEXT LINE"], hook_y=360,
+   scenes=[(0, "city"), (90.1, "rays"), (93.8, "halftone")],
+   singers=[(77.4, 80.2, ["blastcaptain"]), (80.3, 83.5, ["buster"]), (83.6, 87.0, ["scout", "gavel"]),
+            (87.3, 90.1, ["ratchet"]), (90.2, 93.6, ["gavel", "scout"]),
+            (93.8, 101.5, ["ratchet", "scout", "blastcaptain", "gavel", "buster"])])
+
 _orig = V.Reel.song_frame
 def song_frame(self, st):
     im = _orig(self, st)
