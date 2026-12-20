@@ -12,7 +12,7 @@ Built Dec 20 2026 from HOTB1-cover.png and the book pages only (no sprites added
 4. **Image quality.** The pages are 674 x 1018 px (110 dpi). They look sharp in the carousels. In the 1080x1920 reels they are enlarged about 1.5x and look a little soft up close. If you can send higher-resolution page exports (300 dpi), I'll rebuild the reels with them.
 
 ## 1. Launch reel
-- File: `reel-launch-1080x1920.mp4` (27 s, 1080x1920). Music: "Power Power Up" (from 1:40).
+- File: `reel-launch-1080x1920.mp4` (27 s, 1080x1920). Music: "Power Power Up" from 0:30, verse into chorus (Aaron, Dec 20: "some verse and some chorus, not just guitar"). Sung: "With a power-up glove and a heart that's true... Go, go, Boom Squad!" then the chorus "Power, power up!" through "Watch the heroes fly!"
 - Flow: cover pops in on a burst with "NEW! 3 Bible adventures in 1 comic book!", then "3 stories in 1" (Noah, Moses, David title pages), then 9 preview pages one story at a time with slow Ken Burns pans and flip transitions (Noah p7, 14, 15; Moses p27, 31, 34; David p46, 49, 56), then an end card with the cover and "Paperback, hardcover and Kindle on Amazon. Link in bio!"
 - Proposed: **Mon Dec 21, 12:15 PM CT**: BoomSquad IG, FB, TikTok, YouTube Short. AaronGlover IG, TikTok, YouTube Short at a free mid-day slot (12:45 PM CT suggested).
 
