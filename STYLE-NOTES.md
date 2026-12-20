@@ -40,3 +40,30 @@ JESUS (Aaron's request, Dec 19 2026): feature the BSB Jesus sprites often across
 - Files: base-, walk-, run-, dance-, pray-, react-, sp-, water-jesus-bsb*.png, BSB-Jesus-Sheet.png (character sheet), Jesus-BSB-sprites-overview.jpg. Master copy: iCloud "Boom Squad Web starter graphics 08.06.26/assets/BSB/Jesus/" (42 files).
 - Some files are 2x2 sprite sheets on a magenta background: key out the magenta and use one frame.
 - If the Jesus files are not in the Drive "BSB Sprites" folder yet, skip Jesus for that run; never draw or generate him.
+
+## Character voices (Aaron, Dec 20 2026)
+
+> "For all of the Boom Squad reels ... right now none of them have voices, but you can utilize all the Boom Squad voices that I have set up in ElevenLabs ... add those in. That would really make them stand out a lot more, to hear the actual character voices, because they're very short lines that they say. They don't talk all the time."
+
+Official ElevenLabs voices (Aaron's own; generate with creative_generate_speech, generations_count 1):
+
+| Character | Voice ID |
+|---|---|
+| Baboom | WGK1NRgYR0PbBClMkH5f |
+| Buster | PRWRVe8T7uGJBmViuA2a |
+| Scout | dzq1XyqrpxKxFYH869w2 |
+| Ratchet | Eloy7nJ6QFqfWy6UIHEk |
+| Gavel | vn7I84inh8FT8ksP3qty (v2, newest; older alt ITxXRNkVtKZKIGuvG7cN) |
+| BeBot | aIrSGkTu8rKcznFdSx61 (v2, newest; older alt GndZt58dFihgzboWVVSK) |
+| Blast Captain | Lb94B3OMuZzAaZdVGrX0 |
+
+Rules:
+- Keep it light: 1 to 3 very short lines per reel or video post (a hook, a reaction, a sign-off like "Power up!"), each under about 8 words, never constant talking.
+- Only the character on screen speaks. BeBot lines may include "Beep boop!".
+- Show every spoken line as a matching caption or speech bubble with a correct, attached tail pointing at the speaker (never over a face).
+- Duck the music under the voice (about -6 dB), keep the voice clearly on top; overall -14 LUFS.
+- Jesus never gets a generated voice (show Scripture as text instead). Villains (Vylex, No-Bots) have no official voice, so they don't speak.
+- Song lyric videos: voices only in a short intro or outro, never over the singing.
+- Credits: at most about 1,500 ElevenLabs credits per run for voices; reuse a line's audio when a line repeats; if remaining credits would fall below 15,000, skip voices and say so.
+- Heroes of the Bible book posts still need Aaron's approval before scheduling.
+- Sample: Samples/voiced-sample-2026-12-20.mp4 (Christmas Bell Rescue reel with a Gavel line and a Scout line).
