@@ -1,0 +1,2193 @@
+{
+ "lines": [
+  {
+   "text": "Boom Squad on vacation! Hey, hey, hey!",
+   "start": 5.76,
+   "end": 8.1,
+   "words": [
+    {
+     "w": "Boom",
+     "start": 5.76,
+     "end": 5.94
+    },
+    {
+     "w": "Squad",
+     "start": 6.02,
+     "end": 6.5
+    },
+    {
+     "w": "on",
+     "start": 6.66,
+     "end": 6.84
+    },
+    {
+     "w": "vacation!",
+     "start": 6.9,
+     "end": 7.98
+    },
+    {
+     "w": "Hey,",
+     "start": 7.98,
+     "end": 8.1
+    },
+    {
+     "w": "hey,",
+     "start": 7.98,
+     "end": 8.1
+    },
+    {
+     "w": "hey!",
+     "start": 7.98,
+     "end": 8.1
+    }
+   ]
+  },
+  {
+   "text": "Sun is shining, ocean's blue,",
+   "start": 9.46,
+   "end": 11.56,
+   "words": [
+    {
+     "w": "Sun",
+     "start": 9.46,
+     "end": 9.78
+    },
+    {
+     "w": "is",
+     "start": 9.82,
+     "end": 9.94
+    },
+    {
+     "w": "shining,",
+     "start": 10.02,
+     "end": 10.52
+    },
+    {
+     "w": "ocean's",
+     "start": 10.68,
+     "end": 11.14
+    },
+    {
+     "w": "blue,",
+     "start": 11.2,
+     "end": 11.56
+    }
+   ]
+  },
+  {
+   "text": "Sandy toes and a coconut too!",
+   "start": 13.42,
+   "end": 16.18,
+   "words": [
+    {
+     "w": "Sandy",
+     "start": 13.42,
+     "end": 13.92
+    },
+    {
+     "w": "toes",
+     "start": 14,
+     "end": 14.62
+    },
+    {
+     "w": "and",
+     "start": 14.68,
+     "end": 14.92
+    },
+    {
+     "w": "a",
+     "start": 14.98,
+     "end": 15.1
+    },
+    {
+     "w": "coconut",
+     "start": 15.18,
+     "end": 15.68
+    },
+    {
+     "w": "too!",
+     "start": 15.76,
+     "end": 16.18
+    }
+   ]
+  },
+  {
+   "text": "Baboom builds a castle, Scout finds a shell! Oh!",
+   "start": 17.76,
+   "end": 21.32,
+   "words": [
+    {
+     "w": "Baboom",
+     "start": 17.76,
+     "end": 18.16
+    },
+    {
+     "w": "builds",
+     "start": 18.22,
+     "end": 18.46
+    },
+    {
+     "w": "a",
+     "start": 18.48,
+     "end": 18.6
+    },
+    {
+     "w": "castle,",
+     "start": 18.64,
+     "end": 19.1
+    },
+    {
+     "w": "Scout",
+     "start": 19.4,
+     "end": 19.68
+    },
+    {
+     "w": "finds",
+     "start": 19.78,
+     "end": 20.06
+    },
+    {
+     "w": "a",
+     "start": 20.1,
+     "end": 20.220000000000002
+    },
+    {
+     "w": "shell!",
+     "start": 20.3,
+     "end": 20.76
+    },
+    {
+     "w": "Oh!",
+     "start": 21.02,
+     "end": 21.32
+    }
+   ]
+  },
+  {
+   "text": "Buster splashes everybody, oh well!",
+   "start": 22.62,
+   "end": 25.34,
+   "words": [
+    {
+     "w": "Buster",
+     "start": 22.62,
+     "end": 23.02
+    },
+    {
+     "w": "splashes",
+     "start": 23.12,
+     "end": 23.74
+    },
+    {
+     "w": "everybody,",
+     "start": 23.8,
+     "end": 24.48
+    },
+    {
+     "w": "oh",
+     "start": 24.68,
+     "end": 24.86
+    },
+    {
+     "w": "well!",
+     "start": 24.94,
+     "end": 25.34
+    }
+   ]
+  },
+  {
+   "text": "Look at the waves, look at the sky!",
+   "start": 27.18,
+   "end": 29.32,
+   "words": [
+    {
+     "w": "Look",
+     "start": 27.18,
+     "end": 27.32
+    },
+    {
+     "w": "at",
+     "start": 27.36,
+     "end": 27.48
+    },
+    {
+     "w": "the",
+     "start": 27.5,
+     "end": 27.62
+    },
+    {
+     "w": "waves,",
+     "start": 27.74,
+     "end": 28.28
+    },
+    {
+     "w": "look",
+     "start": 28.34,
+     "end": 28.46
+    },
+    {
+     "w": "at",
+     "start": 28.5,
+     "end": 28.62
+    },
+    {
+     "w": "the",
+     "start": 28.64,
+     "end": 28.76
+    },
+    {
+     "w": "sky!",
+     "start": 28.88,
+     "end": 29.32
+    }
+   ]
+  },
+  {
+   "text": "Who made all of it? Me, oh my!",
+   "start": 29.48,
+   "end": 31.58,
+   "words": [
+    {
+     "w": "Who",
+     "start": 29.48,
+     "end": 29.6
+    },
+    {
+     "w": "made",
+     "start": 29.66,
+     "end": 29.92
+    },
+    {
+     "w": "all",
+     "start": 29.98,
+     "end": 30.18
+    },
+    {
+     "w": "of",
+     "start": 30.24,
+     "end": 30.36
+    },
+    {
+     "w": "it?",
+     "start": 30.4,
+     "end": 30.52
+    },
+    {
+     "w": "Me,",
+     "start": 30.62,
+     "end": 30.78
+    },
+    {
+     "w": "oh",
+     "start": 30.94,
+     "end": 31.1
+    },
+    {
+     "w": "my!",
+     "start": 31.2,
+     "end": 31.58
+    }
+   ]
+  },
+  {
+   "text": "God made the ocean, God made the sun,",
+   "start": 31.66,
+   "end": 33.74,
+   "words": [
+    {
+     "w": "God",
+     "start": 31.66,
+     "end": 31.84
+    },
+    {
+     "w": "made",
+     "start": 31.94,
+     "end": 32.159
+    },
+    {
+     "w": "the",
+     "start": 32.2,
+     "end": 32.32
+    },
+    {
+     "w": "ocean,",
+     "start": 32.4,
+     "end": 32.7
+    },
+    {
+     "w": "God",
+     "start": 32.78,
+     "end": 33
+    },
+    {
+     "w": "made",
+     "start": 33.06,
+     "end": 33.28
+    },
+    {
+     "w": "the",
+     "start": 33.32,
+     "end": 33.44
+    },
+    {
+     "w": "sun,",
+     "start": 33.48,
+     "end": 33.74
+    }
+   ]
+  },
+  {
+   "text": "God made the island for everyone!",
+   "start": 33.92,
+   "end": 36,
+   "words": [
+    {
+     "w": "God",
+     "start": 33.92,
+     "end": 34.16
+    },
+    {
+     "w": "made",
+     "start": 34.22,
+     "end": 34.44
+    },
+    {
+     "w": "the",
+     "start": 34.5,
+     "end": 34.62
+    },
+    {
+     "w": "island",
+     "start": 34.64,
+     "end": 34.86
+    },
+    {
+     "w": "for",
+     "start": 34.92,
+     "end": 35.14
+    },
+    {
+     "w": "everyone!",
+     "start": 35.28,
+     "end": 36
+    }
+   ]
+  },
+  {
+   "text": "Swing your arms like a palm tree, sway, sway!",
+   "start": 36.28,
+   "end": 38.54,
+   "words": [
+    {
+     "w": "Swing",
+     "start": 36.28,
+     "end": 36.58
+    },
+    {
+     "w": "your",
+     "start": 36.62,
+     "end": 36.739999999999995
+    },
+    {
+     "w": "arms",
+     "start": 36.8,
+     "end": 37.06
+    },
+    {
+     "w": "like",
+     "start": 37.12,
+     "end": 37.32
+    },
+    {
+     "w": "a",
+     "start": 37.36,
+     "end": 37.48
+    },
+    {
+     "w": "palm",
+     "start": 37.48,
+     "end": 37.7
+    },
+    {
+     "w": "tree,",
+     "start": 37.74,
+     "end": 37.9
+    },
+    {
+     "w": "sway,",
+     "start": 38.02,
+     "end": 38.2
+    },
+    {
+     "w": "sway!",
+     "start": 38.3,
+     "end": 38.54
+    }
+   ]
+  },
+  {
+   "text": "Island heroes, praise Him today!",
+   "start": 38.8,
+   "end": 40.56,
+   "words": [
+    {
+     "w": "Island",
+     "start": 38.8,
+     "end": 39.14
+    },
+    {
+     "w": "heroes,",
+     "start": 39.2,
+     "end": 39.54
+    },
+    {
+     "w": "praise",
+     "start": 39.6,
+     "end": 39.9
+    },
+    {
+     "w": "Him",
+     "start": 39.92,
+     "end": 40.04
+    },
+    {
+     "w": "today!",
+     "start": 40.08,
+     "end": 40.56
+    }
+   ]
+  },
+  {
+   "text": "God made the ocean, God made the sea,",
+   "start": 40.76,
+   "end": 42.84,
+   "words": [
+    {
+     "w": "God",
+     "start": 40.76,
+     "end": 41
+    },
+    {
+     "w": "made",
+     "start": 41.06,
+     "end": 41.28
+    },
+    {
+     "w": "the",
+     "start": 41.32,
+     "end": 41.44
+    },
+    {
+     "w": "ocean,",
+     "start": 41.54,
+     "end": 41.84
+    },
+    {
+     "w": "God",
+     "start": 41.92,
+     "end": 42.12
+    },
+    {
+     "w": "made",
+     "start": 42.2,
+     "end": 42.4
+    },
+    {
+     "w": "the",
+     "start": 42.44,
+     "end": 42.559999999999995
+    },
+    {
+     "w": "sea,",
+     "start": 42.62,
+     "end": 42.84
+    }
+   ]
+  },
+  {
+   "text": "God made you and God made me!",
+   "start": 43.2,
+   "end": 45.1,
+   "words": [
+    {
+     "w": "God",
+     "start": 43.2,
+     "end": 43.42
+    },
+    {
+     "w": "made",
+     "start": 43.48,
+     "end": 43.7
+    },
+    {
+     "w": "you",
+     "start": 43.8,
+     "end": 43.96
+    },
+    {
+     "w": "and",
+     "start": 44.04,
+     "end": 44.16
+    },
+    {
+     "w": "God",
+     "start": 44.2,
+     "end": 44.4
+    },
+    {
+     "w": "made",
+     "start": 44.48,
+     "end": 44.8
+    },
+    {
+     "w": "me!",
+     "start": 44.9,
+     "end": 45.1
+    }
+   ]
+  },
+  {
+   "text": "Boom, boom, boom, Boom Squad!",
+   "start": 45.2,
+   "end": 47.5,
+   "words": [
+    {
+     "w": "Boom,",
+     "start": 45.2,
+     "end": 45.66
+    },
+    {
+     "w": "boom,",
+     "start": 45.76,
+     "end": 46.38
+    },
+    {
+     "w": "boom,",
+     "start": 46.38,
+     "end": 46.5
+    },
+    {
+     "w": "Boom",
+     "start": 46.38,
+     "end": 46.5
+    },
+    {
+     "w": "Squad!",
+     "start": 46.52,
+     "end": 47.5
+    }
+   ]
+  },
+  {
+   "text": "Island heroes! Hey, hey, hey, hey!",
+   "start": 47.78,
+   "end": 50.54,
+   "words": [
+    {
+     "w": "Island",
+     "start": 47.78,
+     "end": 48.26
+    },
+    {
+     "w": "heroes!",
+     "start": 48.34,
+     "end": 49.18
+    },
+    {
+     "w": "Hey,",
+     "start": 49.22,
+     "end": 49.42
+    },
+    {
+     "w": "hey,",
+     "start": 49.96,
+     "end": 50.08
+    },
+    {
+     "w": "hey,",
+     "start": 50.06,
+     "end": 50.26
+    },
+    {
+     "w": "hey!",
+     "start": 50.36,
+     "end": 50.54
+    }
+   ]
+  },
+  {
+   "text": "Island heroes! Hey, hey, hey, hey!",
+   "start": 56.96,
+   "end": 59.56,
+   "words": [
+    {
+     "w": "Island",
+     "start": 56.96,
+     "end": 57.38
+    },
+    {
+     "w": "heroes!",
+     "start": 57.46,
+     "end": 58.22
+    },
+    {
+     "w": "Hey,",
+     "start": 58.32,
+     "end": 59.08
+    },
+    {
+     "w": "hey,",
+     "start": 59.08,
+     "end": 59.199999999999996
+    },
+    {
+     "w": "hey,",
+     "start": 59.18,
+     "end": 59.32
+    },
+    {
+     "w": "hey!",
+     "start": 59.44,
+     "end": 59.56
+    }
+   ]
+  },
+  {
+   "text": "Ratchet's surfing on his hoverboard!",
+   "start": 59.72,
+   "end": 61.7,
+   "words": [
+    {
+     "w": "Ratchet's",
+     "start": 59.72,
+     "end": 60.22
+    },
+    {
+     "w": "surfing",
+     "start": 60.26,
+     "end": 60.56
+    },
+    {
+     "w": "on",
+     "start": 60.62,
+     "end": 60.739999999999995
+    },
+    {
+     "w": "his",
+     "start": 60.74,
+     "end": 60.86
+    },
+    {
+     "w": "hoverboard!",
+     "start": 60.9,
+     "end": 61.7
+    }
+   ]
+  },
+  {
+   "text": "Gavel's in a hammock going, \"Thank you, Lord!\"",
+   "start": 61.98,
+   "end": 63.92,
+   "words": [
+    {
+     "w": "Gavel's",
+     "start": 61.98,
+     "end": 62.28
+    },
+    {
+     "w": "in",
+     "start": 62.32,
+     "end": 62.44
+    },
+    {
+     "w": "a",
+     "start": 62.46,
+     "end": 62.58
+    },
+    {
+     "w": "hammock",
+     "start": 62.58,
+     "end": 62.8
+    },
+    {
+     "w": "going,",
+     "start": 62.86,
+     "end": 63.06
+    },
+    {
+     "w": "\"Thank",
+     "start": 63.1,
+     "end": 63.38
+    },
+    {
+     "w": "you,",
+     "start": 63.46,
+     "end": 63.58
+    },
+    {
+     "w": "Lord!\"",
+     "start": 63.68,
+     "end": 63.92
+    }
+   ]
+  },
+  {
+   "text": "Blast Captain fished him out, \"Rub-a-dub-dub!\"",
+   "start": 66.22,
+   "end": 68.16,
+   "words": [
+    {
+     "w": "Blast",
+     "start": 66.22,
+     "end": 66.46
+    },
+    {
+     "w": "Captain",
+     "start": 66.52,
+     "end": 66.76
+    },
+    {
+     "w": "fished",
+     "start": 66.82,
+     "end": 66.96
+    },
+    {
+     "w": "him",
+     "start": 67,
+     "end": 67.12
+    },
+    {
+     "w": "out,",
+     "start": 67.16,
+     "end": 67.28
+    },
+    {
+     "w": "\"Rub-a-dub-dub!\"",
+     "start": 67.36,
+     "end": 68.16
+    }
+   ]
+  },
+  {
+   "text": "Look at the waves, look at the sky!",
+   "start": 68.24,
+   "end": 70.42,
+   "words": [
+    {
+     "w": "Look",
+     "start": 68.24,
+     "end": 68.36
+    },
+    {
+     "w": "at",
+     "start": 68.4,
+     "end": 68.52000000000001
+    },
+    {
+     "w": "the",
+     "start": 68.54,
+     "end": 68.68
+    },
+    {
+     "w": "waves,",
+     "start": 68.78,
+     "end": 69.32
+    },
+    {
+     "w": "look",
+     "start": 69.38,
+     "end": 69.52
+    },
+    {
+     "w": "at",
+     "start": 69.56,
+     "end": 69.68
+    },
+    {
+     "w": "the",
+     "start": 69.68,
+     "end": 69.80000000000001
+    },
+    {
+     "w": "sky!",
+     "start": 69.92,
+     "end": 70.42
+    }
+   ]
+  },
+  {
+   "text": "Who made all of it? Me, oh my!",
+   "start": 70.52,
+   "end": 72.66,
+   "words": [
+    {
+     "w": "Who",
+     "start": 70.52,
+     "end": 70.64
+    },
+    {
+     "w": "made",
+     "start": 70.66,
+     "end": 70.94
+    },
+    {
+     "w": "all",
+     "start": 71.02,
+     "end": 71.2
+    },
+    {
+     "w": "of",
+     "start": 71.28,
+     "end": 71.4
+    },
+    {
+     "w": "it?",
+     "start": 71.42,
+     "end": 71.54
+    },
+    {
+     "w": "Me,",
+     "start": 71.64,
+     "end": 71.8
+    },
+    {
+     "w": "oh",
+     "start": 71.98,
+     "end": 72.14
+    },
+    {
+     "w": "my!",
+     "start": 72.22,
+     "end": 72.66
+    }
+   ]
+  },
+  {
+   "text": "Sway with me!",
+   "start": 74.44,
+   "end": 75.54,
+   "words": [
+    {
+     "w": "Sway",
+     "start": 74.44,
+     "end": 74.7
+    },
+    {
+     "w": "with",
+     "start": 74.78,
+     "end": 74.96
+    },
+    {
+     "w": "me!",
+     "start": 75.08,
+     "end": 75.54
+    }
+   ]
+  },
+  {
+   "text": "Like the trees!",
+   "start": 76.72,
+   "end": 77.82,
+   "words": [
+    {
+     "w": "Like",
+     "start": 76.72,
+     "end": 76.96
+    },
+    {
+     "w": "the",
+     "start": 77.04,
+     "end": 77.16000000000001
+    },
+    {
+     "w": "trees!",
+     "start": 77.28,
+     "end": 77.82
+    }
+   ]
+  },
+  {
+   "text": "Every wave and every breeze",
+   "start": 77.96,
+   "end": 80.02,
+   "words": [
+    {
+     "w": "Every",
+     "start": 77.96,
+     "end": 78.24
+    },
+    {
+     "w": "wave",
+     "start": 78.32,
+     "end": 78.72
+    },
+    {
+     "w": "and",
+     "start": 78.78,
+     "end": 78.92
+    },
+    {
+     "w": "every",
+     "start": 79.12,
+     "end": 79.38
+    },
+    {
+     "w": "breeze",
+     "start": 79.44,
+     "end": 80.02
+    }
+   ]
+  },
+  {
+   "text": "says that God is good to me!",
+   "start": 80.12,
+   "end": 82.06,
+   "words": [
+    {
+     "w": "says",
+     "start": 80.12,
+     "end": 80.38
+    },
+    {
+     "w": "that",
+     "start": 80.44,
+     "end": 80.66
+    },
+    {
+     "w": "God",
+     "start": 80.74,
+     "end": 81
+    },
+    {
+     "w": "is",
+     "start": 81.08,
+     "end": 81.22
+    },
+    {
+     "w": "good",
+     "start": 81.28,
+     "end": 81.5
+    },
+    {
+     "w": "to",
+     "start": 81.58,
+     "end": 81.7
+    },
+    {
+     "w": "me!",
+     "start": 81.86,
+     "end": 82.06
+    }
+   ]
+  },
+  {
+   "text": "Hey, clap! Hey, clap!",
+   "start": 82.16,
+   "end": 83.78,
+   "words": [
+    {
+     "w": "Hey,",
+     "start": 82.16,
+     "end": 82.32
+    },
+    {
+     "w": "clap!",
+     "start": 82.68,
+     "end": 82.94
+    },
+    {
+     "w": "Hey,",
+     "start": 83.26,
+     "end": 83.42
+    },
+    {
+     "w": "clap!",
+     "start": 83.52,
+     "end": 83.78
+    }
+   ]
+  },
+  {
+   "text": "Wave your hands like the ocean!",
+   "start": 84.12,
+   "end": 85.68,
+   "words": [
+    {
+     "w": "Wave",
+     "start": 84.12,
+     "end": 84.36
+    },
+    {
+     "w": "your",
+     "start": 84.42,
+     "end": 84.6
+    },
+    {
+     "w": "hands",
+     "start": 84.68,
+     "end": 84.92
+    },
+    {
+     "w": "like",
+     "start": 84.96,
+     "end": 85.08
+    },
+    {
+     "w": "the",
+     "start": 85.1,
+     "end": 85.22
+    },
+    {
+     "w": "ocean!",
+     "start": 85.3,
+     "end": 85.68
+    }
+   ]
+  },
+  {
+   "text": "Clap, clap, clap, hey! Clap! Hey, clap!",
+   "start": 85.76,
+   "end": 88.3,
+   "words": [
+    {
+     "w": "Clap,",
+     "start": 85.76,
+     "end": 85.98
+    },
+    {
+     "w": "clap,",
+     "start": 85.98,
+     "end": 86.10000000000001
+    },
+    {
+     "w": "clap,",
+     "start": 87.2,
+     "end": 87.42
+    },
+    {
+     "w": "hey!",
+     "start": 87.78,
+     "end": 87.9
+    },
+    {
+     "w": "Clap!",
+     "start": 87.88,
+     "end": 88.0
+    },
+    {
+     "w": "Hey,",
+     "start": 87.88,
+     "end": 88.0
+    },
+    {
+     "w": "clap!",
+     "start": 88.04,
+     "end": 88.3
+    }
+   ]
+  },
+  {
+   "text": "Island heroes, where you at?",
+   "start": 88.7,
+   "end": 90.48,
+   "words": [
+    {
+     "w": "Island",
+     "start": 88.7,
+     "end": 89.12
+    },
+    {
+     "w": "heroes,",
+     "start": 89.2,
+     "end": 89.78
+    },
+    {
+     "w": "where",
+     "start": 89.88,
+     "end": 90.08
+    },
+    {
+     "w": "you",
+     "start": 90.14,
+     "end": 90.26
+    },
+    {
+     "w": "at?",
+     "start": 90.34,
+     "end": 90.48
+    }
+   ]
+  },
+  {
+   "text": "God made the ocean, God made the sun,",
+   "start": 90.74,
+   "end": 92.78,
+   "words": [
+    {
+     "w": "God",
+     "start": 90.74,
+     "end": 90.96
+    },
+    {
+     "w": "made",
+     "start": 91.02,
+     "end": 91.22
+    },
+    {
+     "w": "the",
+     "start": 91.28,
+     "end": 91.4
+    },
+    {
+     "w": "ocean,",
+     "start": 91.48,
+     "end": 91.78
+    },
+    {
+     "w": "God",
+     "start": 91.88,
+     "end": 92.08
+    },
+    {
+     "w": "made",
+     "start": 92.14,
+     "end": 92.34
+    },
+    {
+     "w": "the",
+     "start": 92.38,
+     "end": 92.5
+    },
+    {
+     "w": "sun,",
+     "start": 92.56,
+     "end": 92.78
+    }
+   ]
+  },
+  {
+   "text": "God made the island for everyone!",
+   "start": 92.98,
+   "end": 95,
+   "words": [
+    {
+     "w": "God",
+     "start": 92.98,
+     "end": 93.2
+    },
+    {
+     "w": "made",
+     "start": 93.28,
+     "end": 93.48
+    },
+    {
+     "w": "the",
+     "start": 93.54,
+     "end": 93.66000000000001
+    },
+    {
+     "w": "island",
+     "start": 93.68,
+     "end": 93.9
+    },
+    {
+     "w": "for",
+     "start": 93.96,
+     "end": 94.18
+    },
+    {
+     "w": "everyone!",
+     "start": 94.32,
+     "end": 95
+    }
+   ]
+  },
+  {
+   "text": "Swing your arms like a palm tree, sway, sway!",
+   "start": 95.28,
+   "end": 97.56,
+   "words": [
+    {
+     "w": "Swing",
+     "start": 95.28,
+     "end": 95.58
+    },
+    {
+     "w": "your",
+     "start": 95.62,
+     "end": 95.74000000000001
+    },
+    {
+     "w": "arms",
+     "start": 95.8,
+     "end": 96.06
+    },
+    {
+     "w": "like",
+     "start": 96.1,
+     "end": 96.3
+    },
+    {
+     "w": "a",
+     "start": 96.36,
+     "end": 96.48
+    },
+    {
+     "w": "palm",
+     "start": 96.48,
+     "end": 96.68
+    },
+    {
+     "w": "tree,",
+     "start": 96.74,
+     "end": 96.88
+    },
+    {
+     "w": "sway,",
+     "start": 96.98,
+     "end": 97.18
+    },
+    {
+     "w": "sway!",
+     "start": 97.28,
+     "end": 97.56
+    }
+   ]
+  },
+  {
+   "text": "Island heroes, praise Him today!",
+   "start": 97.78,
+   "end": 99.5,
+   "words": [
+    {
+     "w": "Island",
+     "start": 97.78,
+     "end": 98.12
+    },
+    {
+     "w": "heroes,",
+     "start": 98.16,
+     "end": 98.5
+    },
+    {
+     "w": "praise",
+     "start": 98.56,
+     "end": 98.82
+    },
+    {
+     "w": "Him",
+     "start": 98.86,
+     "end": 98.98
+    },
+    {
+     "w": "today!",
+     "start": 99.02,
+     "end": 99.5
+    }
+   ]
+  },
+  {
+   "text": "God made the ocean, God made the sea,",
+   "start": 99.68,
+   "end": 101.72,
+   "words": [
+    {
+     "w": "God",
+     "start": 99.68,
+     "end": 99.92
+    },
+    {
+     "w": "made",
+     "start": 99.98,
+     "end": 100.2
+    },
+    {
+     "w": "the",
+     "start": 100.24,
+     "end": 100.36
+    },
+    {
+     "w": "ocean,",
+     "start": 100.44,
+     "end": 100.74
+    },
+    {
+     "w": "God",
+     "start": 100.82,
+     "end": 101.02
+    },
+    {
+     "w": "made",
+     "start": 101.08,
+     "end": 101.28
+    },
+    {
+     "w": "the",
+     "start": 101.32,
+     "end": 101.44
+    },
+    {
+     "w": "sea,",
+     "start": 101.5,
+     "end": 101.72
+    }
+   ]
+  },
+  {
+   "text": "God made you and God made me!",
+   "start": 102.06,
+   "end": 103.94,
+   "words": [
+    {
+     "w": "God",
+     "start": 102.06,
+     "end": 102.28
+    },
+    {
+     "w": "made",
+     "start": 102.36,
+     "end": 102.56
+    },
+    {
+     "w": "you",
+     "start": 102.66,
+     "end": 102.82
+    },
+    {
+     "w": "and",
+     "start": 102.88,
+     "end": 103.0
+    },
+    {
+     "w": "God",
+     "start": 103.04,
+     "end": 103.26
+    },
+    {
+     "w": "made",
+     "start": 103.34,
+     "end": 103.66
+    },
+    {
+     "w": "me!",
+     "start": 103.74,
+     "end": 103.94
+    }
+   ]
+  },
+  {
+   "text": "Boom, boom, boom, Boom Squad!",
+   "start": 104.04,
+   "end": 106.38,
+   "words": [
+    {
+     "w": "Boom,",
+     "start": 104.04,
+     "end": 104.2
+    },
+    {
+     "w": "boom,",
+     "start": 104.32,
+     "end": 104.5
+    },
+    {
+     "w": "boom,",
+     "start": 104.6,
+     "end": 104.74
+    },
+    {
+     "w": "Boom",
+     "start": 104.88,
+     "end": 105.24
+    },
+    {
+     "w": "Squad!",
+     "start": 105.32,
+     "end": 106.38
+    }
+   ]
+  },
+  {
+   "text": "Island heroes! Hey, hey, hey!",
+   "start": 106.58,
+   "end": 109.02,
+   "words": [
+    {
+     "w": "Island",
+     "start": 106.58,
+     "end": 107.02
+    },
+    {
+     "w": "heroes!",
+     "start": 107.08,
+     "end": 107.9
+    },
+    {
+     "w": "Hey,",
+     "start": 107.96,
+     "end": 108.16
+    },
+    {
+     "w": "hey,",
+     "start": 108.52,
+     "end": 108.74
+    },
+    {
+     "w": "hey!",
+     "start": 108.8,
+     "end": 109.02
+    }
+   ]
+  },
+  {
+   "text": "God made the ocean, God made the sun,",
+   "start": 117.6,
+   "end": 119.64,
+   "words": [
+    {
+     "w": "God",
+     "start": 117.6,
+     "end": 117.8
+    },
+    {
+     "w": "made",
+     "start": 117.86,
+     "end": 118.08
+    },
+    {
+     "w": "the",
+     "start": 118.14,
+     "end": 118.26
+    },
+    {
+     "w": "ocean,",
+     "start": 118.34,
+     "end": 118.62
+    },
+    {
+     "w": "God",
+     "start": 118.7,
+     "end": 118.9
+    },
+    {
+     "w": "made",
+     "start": 118.98,
+     "end": 119.18
+    },
+    {
+     "w": "the",
+     "start": 119.24,
+     "end": 119.36
+    },
+    {
+     "w": "sun,",
+     "start": 119.38,
+     "end": 119.64
+    }
+   ]
+  },
+  {
+   "text": "God made the island for everyone!",
+   "start": 119.82,
+   "end": 121.86,
+   "words": [
+    {
+     "w": "God",
+     "start": 119.82,
+     "end": 120.04
+    },
+    {
+     "w": "made",
+     "start": 120.1,
+     "end": 120.32
+    },
+    {
+     "w": "the",
+     "start": 120.36,
+     "end": 120.48
+    },
+    {
+     "w": "island",
+     "start": 120.5,
+     "end": 120.74
+    },
+    {
+     "w": "for",
+     "start": 120.8,
+     "end": 121
+    },
+    {
+     "w": "everyone!",
+     "start": 121.14,
+     "end": 121.86
+    }
+   ]
+  },
+  {
+   "text": "Swing your arms like a palm tree, sway, sway!",
+   "start": 122.12,
+   "end": 124.38,
+   "words": [
+    {
+     "w": "Swing",
+     "start": 122.12,
+     "end": 122.4
+    },
+    {
+     "w": "your",
+     "start": 122.44,
+     "end": 122.58
+    },
+    {
+     "w": "arms",
+     "start": 122.64,
+     "end": 122.88
+    },
+    {
+     "w": "like",
+     "start": 122.94,
+     "end": 123.12
+    },
+    {
+     "w": "a",
+     "start": 123.18,
+     "end": 123.30000000000001
+    },
+    {
+     "w": "palm",
+     "start": 123.32,
+     "end": 123.5
+    },
+    {
+     "w": "tree,",
+     "start": 123.56,
+     "end": 123.7
+    },
+    {
+     "w": "sway,",
+     "start": 123.82,
+     "end": 124
+    },
+    {
+     "w": "sway!",
+     "start": 124.1,
+     "end": 124.38
+    }
+   ]
+  },
+  {
+   "text": "Island heroes, praise Him today!",
+   "start": 124.64,
+   "end": 126.32,
+   "words": [
+    {
+     "w": "Island",
+     "start": 124.64,
+     "end": 124.92
+    },
+    {
+     "w": "heroes,",
+     "start": 124.98,
+     "end": 125.3
+    },
+    {
+     "w": "praise",
+     "start": 125.38,
+     "end": 125.64
+    },
+    {
+     "w": "Him",
+     "start": 125.68,
+     "end": 125.80000000000001
+    },
+    {
+     "w": "today!",
+     "start": 125.82,
+     "end": 126.32
+    }
+   ]
+  },
+  {
+   "text": "God made the ocean, God made the sea,",
+   "start": 126.5,
+   "end": 128.52,
+   "words": [
+    {
+     "w": "God",
+     "start": 126.5,
+     "end": 126.72
+    },
+    {
+     "w": "made",
+     "start": 126.8,
+     "end": 127.02
+    },
+    {
+     "w": "the",
+     "start": 127.06,
+     "end": 127.18
+    },
+    {
+     "w": "ocean,",
+     "start": 127.26,
+     "end": 127.54
+    },
+    {
+     "w": "God",
+     "start": 127.62,
+     "end": 127.84
+    },
+    {
+     "w": "made",
+     "start": 127.9,
+     "end": 128.1
+    },
+    {
+     "w": "the",
+     "start": 128.139,
+     "end": 128.25900000000001
+    },
+    {
+     "w": "sea,",
+     "start": 128.3,
+     "end": 128.52
+    }
+   ]
+  },
+  {
+   "text": "God made you and God made me!",
+   "start": 128.88,
+   "end": 130.74,
+   "words": [
+    {
+     "w": "God",
+     "start": 128.88,
+     "end": 129.06
+    },
+    {
+     "w": "made",
+     "start": 129.16,
+     "end": 129.38
+    },
+    {
+     "w": "you",
+     "start": 129.479,
+     "end": 129.62
+    },
+    {
+     "w": "and",
+     "start": 129.68,
+     "end": 129.8
+    },
+    {
+     "w": "God",
+     "start": 129.86,
+     "end": 130.039
+    },
+    {
+     "w": "made",
+     "start": 130.139,
+     "end": 130.46
+    },
+    {
+     "w": "me!",
+     "start": 130.539,
+     "end": 130.74
+    }
+   ]
+  },
+  {
+   "text": "Boom, boom, boom, Boom Squad!",
+   "start": 130.82,
+   "end": 133.16,
+   "words": [
+    {
+     "w": "Boom,",
+     "start": 130.82,
+     "end": 131
+    },
+    {
+     "w": "boom,",
+     "start": 131.3,
+     "end": 131.42000000000002
+    },
+    {
+     "w": "boom,",
+     "start": 131.4,
+     "end": 131.56
+    },
+    {
+     "w": "Boom",
+     "start": 131.68,
+     "end": 132.02
+    },
+    {
+     "w": "Squad!",
+     "start": 132.1,
+     "end": 133.16
+    }
+   ]
+  },
+  {
+   "text": "Island heroes! Hey, hey, hey!",
+   "start": 133.38,
+   "end": 135.94,
+   "words": [
+    {
+     "w": "Island",
+     "start": 133.38,
+     "end": 133.82
+    },
+    {
+     "w": "heroes!",
+     "start": 133.94,
+     "end": 134.68
+    },
+    {
+     "w": "Hey,",
+     "start": 134.72,
+     "end": 134.94
+    },
+    {
+     "w": "hey,",
+     "start": 135.28,
+     "end": 135.4
+    },
+    {
+     "w": "hey!",
+     "start": 135.32,
+     "end": 135.94
+    }
+   ]
+  },
+  {
+   "text": "God made the ocean, God made the sun,",
+   "start": 136.38,
+   "end": 139.9,
+   "words": [
+    {
+     "w": "God",
+     "start": 136.38,
+     "end": 136.74
+    },
+    {
+     "w": "made",
+     "start": 136.82,
+     "end": 137.04
+    },
+    {
+     "w": "the",
+     "start": 137.1,
+     "end": 137.22
+    },
+    {
+     "w": "ocean,",
+     "start": 137.28,
+     "end": 137.68
+    },
+    {
+     "w": "God",
+     "start": 138.62,
+     "end": 138.96
+    },
+    {
+     "w": "made",
+     "start": 139.02,
+     "end": 139.26
+    },
+    {
+     "w": "the",
+     "start": 139.28,
+     "end": 139.4
+    },
+    {
+     "w": "sun,",
+     "start": 139.44,
+     "end": 139.9
+    }
+   ]
+  },
+  {
+   "text": "God made the island for everyone!",
+   "start": 140.84,
+   "end": 144.26,
+   "words": [
+    {
+     "w": "God",
+     "start": 140.84,
+     "end": 141.18
+    },
+    {
+     "w": "made",
+     "start": 141.26,
+     "end": 141.48
+    },
+    {
+     "w": "the",
+     "start": 141.54,
+     "end": 141.66
+    },
+    {
+     "w": "island",
+     "start": 141.74,
+     "end": 142.14
+    },
+    {
+     "w": "for",
+     "start": 142.24,
+     "end": 142.72
+    },
+    {
+     "w": "everyone!",
+     "start": 143.12,
+     "end": 144.26
+    }
+   ]
+  },
+  {
+   "text": "Swing your arms like a palm tree, sway, sway!",
+   "start": 144.42,
+   "end": 146.64,
+   "words": [
+    {
+     "w": "Swing",
+     "start": 144.42,
+     "end": 144.66
+    },
+    {
+     "w": "your",
+     "start": 144.7,
+     "end": 144.82
+    },
+    {
+     "w": "arms",
+     "start": 144.88,
+     "end": 145.14
+    },
+    {
+     "w": "like",
+     "start": 145.2,
+     "end": 145.38
+    },
+    {
+     "w": "a",
+     "start": 145.44,
+     "end": 145.56
+    },
+    {
+     "w": "palm",
+     "start": 145.56,
+     "end": 145.76
+    },
+    {
+     "w": "tree,",
+     "start": 145.82,
+     "end": 145.96
+    },
+    {
+     "w": "sway,",
+     "start": 146.06,
+     "end": 146.26
+    },
+    {
+     "w": "sway!",
+     "start": 146.36,
+     "end": 146.64
+    }
+   ]
+  },
+  {
+   "text": "Island heroes, praise Him today!",
+   "start": 146.88,
+   "end": 148.58,
+   "words": [
+    {
+     "w": "Island",
+     "start": 146.88,
+     "end": 147.18
+    },
+    {
+     "w": "heroes,",
+     "start": 147.24,
+     "end": 147.54
+    },
+    {
+     "w": "praise",
+     "start": 147.6,
+     "end": 147.88
+    },
+    {
+     "w": "Him",
+     "start": 147.92,
+     "end": 148.04
+    },
+    {
+     "w": "today!",
+     "start": 148.08,
+     "end": 148.58
+    }
+   ]
+  },
+  {
+   "text": "God made the ocean, God made the sea,",
+   "start": 148.74,
+   "end": 150.76,
+   "words": [
+    {
+     "w": "God",
+     "start": 148.74,
+     "end": 148.96
+    },
+    {
+     "w": "made",
+     "start": 149.04,
+     "end": 149.24
+    },
+    {
+     "w": "the",
+     "start": 149.3,
+     "end": 149.42000000000002
+    },
+    {
+     "w": "ocean,",
+     "start": 149.5,
+     "end": 149.78
+    },
+    {
+     "w": "God",
+     "start": 149.86,
+     "end": 150.06
+    },
+    {
+     "w": "made",
+     "start": 150.14,
+     "end": 150.32
+    },
+    {
+     "w": "the",
+     "start": 150.38,
+     "end": 150.5
+    },
+    {
+     "w": "sea,",
+     "start": 150.52,
+     "end": 150.76
+    }
+   ]
+  },
+  {
+   "text": "God made you and God made me!",
+   "start": 151.12,
+   "end": 152.94,
+   "words": [
+    {
+     "w": "God",
+     "start": 151.12,
+     "end": 151.32
+    },
+    {
+     "w": "made",
+     "start": 151.4,
+     "end": 151.6
+    },
+    {
+     "w": "you",
+     "start": 151.72,
+     "end": 151.86
+    },
+    {
+     "w": "and",
+     "start": 151.92,
+     "end": 152.04
+    },
+    {
+     "w": "God",
+     "start": 152.08,
+     "end": 152.3
+    },
+    {
+     "w": "made",
+     "start": 152.36,
+     "end": 152.68
+    },
+    {
+     "w": "me!",
+     "start": 152.76,
+     "end": 152.94
+    }
+   ]
+  },
+  {
+   "text": "Boom, boom, boom, Boom Squad!",
+   "start": 153.06,
+   "end": 155.38,
+   "words": [
+    {
+     "w": "Boom,",
+     "start": 153.06,
+     "end": 153.22
+    },
+    {
+     "w": "boom,",
+     "start": 153.32,
+     "end": 153.44
+    },
+    {
+     "w": "boom,",
+     "start": 153.42,
+     "end": 153.54
+    },
+    {
+     "w": "Boom",
+     "start": 153.9,
+     "end": 154.22
+    },
+    {
+     "w": "Squad!",
+     "start": 154.32,
+     "end": 155.38
+    }
+   ]
+  },
+  {
+   "text": "Island heroes! Hey, hey, hey!",
+   "start": 155.62,
+   "end": 158.22,
+   "words": [
+    {
+     "w": "Island",
+     "start": 155.62,
+     "end": 156.04
+    },
+    {
+     "w": "heroes!",
+     "start": 156.12,
+     "end": 156.9
+    },
+    {
+     "w": "Hey,",
+     "start": 156.96,
+     "end": 157.18
+    },
+    {
+     "w": "hey,",
+     "start": 157.46,
+     "end": 157.72
+    },
+    {
+     "w": "hey!",
+     "start": 158.08,
+     "end": 158.22
+    }
+   ]
+  },
+  {
+   "text": "God made the ocean,",
+   "start": 160.8,
+   "end": 162.18,
+   "words": [
+    {
+     "w": "God",
+     "start": 160.8,
+     "end": 161.14
+    },
+    {
+     "w": "made",
+     "start": 161.22,
+     "end": 161.44
+    },
+    {
+     "w": "the",
+     "start": 161.5,
+     "end": 161.62
+    },
+    {
+     "w": "ocean,",
+     "start": 161.7,
+     "end": 162.18
+    }
+   ]
+  },
+  {
+   "text": "God made the sun!",
+   "start": 164.12,
+   "end": 165.2,
+   "words": [
+    {
+     "w": "God",
+     "start": 164.12,
+     "end": 164.32
+    },
+    {
+     "w": "made",
+     "start": 164.4,
+     "end": 164.62
+    },
+    {
+     "w": "the",
+     "start": 164.7,
+     "end": 164.82
+    },
+    {
+     "w": "sun!",
+     "start": 164.94,
+     "end": 165.2
+    }
+   ]
+  },
+  {
+   "text": "Island heroes!",
+   "start": 166.1,
+   "end": 168.12,
+   "words": [
+    {
+     "w": "Island",
+     "start": 166.1,
+     "end": 167.08
+    },
+    {
+     "w": "heroes!",
+     "start": 167.2,
+     "end": 168.12
+    }
+   ]
+  },
+  {
+   "text": "God made heroes, God made everyone!",
+   "start": 168.84,
+   "end": 171.86,
+   "words": [
+    {
+     "w": "God",
+     "start": 168.84,
+     "end": 169.08
+    },
+    {
+     "w": "made",
+     "start": 169.14,
+     "end": 169.36
+    },
+    {
+     "w": "heroes,",
+     "start": 169.42,
+     "end": 170.18
+    },
+    {
+     "w": "God",
+     "start": 170.52,
+     "end": 170.72
+    },
+    {
+     "w": "made",
+     "start": 170.8,
+     "end": 171.08
+    },
+    {
+     "w": "everyone!",
+     "start": 171.16,
+     "end": 171.86
+    }
+   ]
+  }
+ ]
+}

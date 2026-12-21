@@ -75,15 +75,14 @@ HSCALE = {"blastcaptain": 1.0, "buster": 0.880, "gavel": 0.867, "scout": 0.773, 
 
 @functools.lru_cache(None)
 def sprite(name, h):
-    im = Image.open(os.path.join(BASE, "spr", SPRITES[name])).convert("RGBA")
-    im = im.crop(im.getbbox())
+    # Rule 2 (Dec 20 2026): load only through sprite_layer (clean single outline, premultiplied resize,
+    # no engine stroke or drop shadow). Transparent 24 px pad kept so layout offsets stay the same.
+    import sys as _s; _s.path.insert(0, "/home/claude/boomsquadsocialmedia/bsb-sprite-refs/tools")
+    from sprite_layer import load_character
     hh = int(h * HSCALE[name])
-    im = im.resize((int(im.width * hh / im.height), hh), Image.LANCZOS)
-    # soft drop shadow
+    im = load_character(os.path.join(BASE, "spr", SPRITES[name]), height=hh)
     pad = 24
     out = Image.new("RGBA", (im.width + pad * 2, im.height + pad * 2), (0, 0, 0, 0))
-    sh = Image.new("RGBA", out.size, (0, 0, 0, 0)); sh.paste((0, 0, 25, 120), (pad + 8, pad + 12), im.getchannel("A"))
-    out.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)))
     out.alpha_composite(im, (pad, pad))
     return out
 

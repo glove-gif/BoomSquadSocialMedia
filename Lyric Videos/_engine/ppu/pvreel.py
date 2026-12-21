@@ -22,6 +22,12 @@ V.REELS["05"] = dict(t0=77.0, t1=105.6, song_end=101.6,
             (87.3, 90.1, ["ratchet"]), (90.2, 93.6, ["gavel", "scout"]),
             (93.8, 101.5, ["ratchet", "scout", "blastcaptain", "gavel", "buster"])])
 
+V.REELS["04"] = dict(t0=26.8, t1=54.6, song_end=50.6,
+   hook=["SING-ALONG TIME!", "SING THE CHORUS WITH US!"], hook_y=360,
+   scenes=[(0, "sky"), (31.6, "rays"), (43.1, "halftone")],
+   singers=[(27.2, 35.9, ["scout", "buster"]), (36.2, 42.8, ["gavel", "ratchet"]),
+            (43.2, 50.5, ["ratchet", "scout", "blastcaptain", "gavel", "buster"])])
+
 _orig = V.Reel.song_frame
 def song_frame(self, st):
     im = _orig(self, st)
