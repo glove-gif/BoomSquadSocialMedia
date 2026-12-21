@@ -12,9 +12,9 @@ Every scheduled task and every engine in this repo follows these rules. They sit
   - Lullaby Songs Vol. 1 (when its files are in the repo)
 - Every other Boom Squad track must be INSTRUMENTAL ONLY: the older uploads made before the DistroKid albums (theme songs, rap tracks, Suno demos and alternate takes, background beds, anything else). If a track has singing or rap, it is not used, even for 2 seconds.
 - Approved instrumentals live in `music/instrumentals/`. `music/instrumentals/README.md` lists every track as LYRICS OK (album) or INSTRUMENTAL ONLY, and which files are safe to use as they are.
-- If only a vocal version of a non-album song exists, make an instrumental (ElevenLabs stem separation when the workspace offers it; check `creative_get_flow_node_types` and estimate first, max 1,500 credits) or use a different instrumental track. As of Dec 20 2026 the ElevenLabs workspace offers only Voice Isolator (keeps the voice), not instrumental stems, so use a track from `music/instrumentals/`.
+- If only a vocal version of a non-album song exists, make an instrumental (ElevenLabs stem separation when the workspace offers it; check `creative_get_flow_node_types` and estimate first, max 1,500 credits) or use a different instrumental track. As of Dec 20 2026 the ElevenLabs workspace offers only Voice Isolator (keeps the voice), not instrumental stems; the free local option is the UVR MDX instrumental stem (see `music/instrumentals/README.md`), or simply use a track from `music/instrumentals/`. Never use anything in `music/_vocal-not-allowed/`.
 - Character voice lines (the official ElevenLabs Boom Squad voices in `STYLE-NOTES.md`) are fine: this rule is about sung music.
-- Check before scheduling: transcribe the final mix (`python3 bsb-sprite-refs/tools/vox_check.py FILE`); any sung words in a non-album track = rebuild with an instrumental.
+- Check before scheduling: `python3 bsb-sprite-refs/tools/vox_check.py FILE` on the final mix. Whisper misses rap under a busy mix, so the source track must also be on the instrumental list; any singing from a non-album track = rebuild with an instrumental.
 
 ## Rule 2: clean outlines (Aaron, Dec 20 2026)
 
@@ -30,6 +30,10 @@ Every scheduled task and every engine in this repo follows these rules. They sit
 ## Why (cause found Dec 20 2026)
 
 The Dec 9 "Vylex broke the Christmas countdown" reel (posted Dec 20) was built by a one-off in-session engine. Its sprites came from small game frames that were blown up, scaled with plain (not premultiplied) RGBA resampling, and given an extra black stroke on every layer, so Scout's outline turned lumpy and speckled and the hex shield and rocket bursts got outlines. The art cleaner only rebuilt white strokes, so the source art's broken black strokes passed. All of that is fixed in the shared tools above; engines made in a session must use them.
+
+## Reels withdrawn Dec 20 2026
+
+Files in `Hero Reel/_withdrawn/` broke Rule 1 or Rule 2 and were pulled from the schedule. Never re-book them, never use them in an episode. See `FIXES-2026-12-20.md`.
 
 ## Not covered here
 
