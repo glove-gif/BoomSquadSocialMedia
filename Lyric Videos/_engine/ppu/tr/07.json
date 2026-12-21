@@ -1,0 +1,1432 @@
+{
+  "words": [
+    {
+      "text": "Whoa-oh-oh.",
+      "type": "word",
+      "start": 3.22,
+      "end": 4.26
+    },
+    {
+      "text": "Whoa-oh-oh.",
+      "type": "word",
+      "start": 6,
+      "end": 7.04
+    },
+    {
+      "text": "Spark",
+      "type": "word",
+      "start": 9,
+      "end": 9.5
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 9.54,
+      "end": 9.68
+    },
+    {
+      "text": "up!",
+      "type": "word",
+      "start": 9.82,
+      "end": 10
+    },
+    {
+      "text": "I'm",
+      "type": "word",
+      "start": 12.8,
+      "end": 12.9
+    },
+    {
+      "text": "just",
+      "type": "word",
+      "start": 12.98,
+      "end": 13.12
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 13.16,
+      "end": 13.26
+    },
+    {
+      "text": "kid",
+      "type": "word",
+      "start": 13.34,
+      "end": 13.66
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 13.7,
+      "end": 13.78
+    },
+    {
+      "text": "mega",
+      "type": "word",
+      "start": 13.86,
+      "end": 14.26
+    },
+    {
+      "text": "big",
+      "type": "word",
+      "start": 14.38,
+      "end": 14.6
+    },
+    {
+      "text": "city.",
+      "type": "word",
+      "start": 14.68,
+      "end": 15.16
+    },
+    {
+      "text": "I'm",
+      "type": "word",
+      "start": 15.6,
+      "end": 15.68
+    },
+    {
+      "text": "not",
+      "type": "word",
+      "start": 15.72,
+      "end": 15.86
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 15.9,
+      "end": 16
+    },
+    {
+      "text": "biggest,",
+      "type": "word",
+      "start": 16.1,
+      "end": 16.379
+    },
+    {
+      "text": "I'm",
+      "type": "word",
+      "start": 16.46,
+      "end": 16.56
+    },
+    {
+      "text": "not",
+      "type": "word",
+      "start": 16.62,
+      "end": 17.04
+    },
+    {
+      "text": "that",
+      "type": "word",
+      "start": 17.12,
+      "end": 17.32
+    },
+    {
+      "text": "strong.",
+      "type": "word",
+      "start": 17.42,
+      "end": 17.96
+    },
+    {
+      "text": "But",
+      "type": "word",
+      "start": 18.34,
+      "end": 18.46
+    },
+    {
+      "text": "there's",
+      "type": "word",
+      "start": 18.52,
+      "end": 18.68
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 18.7,
+      "end": 18.74
+    },
+    {
+      "text": "spark",
+      "type": "word",
+      "start": 18.84,
+      "end": 19.14
+    },
+    {
+      "text": "that",
+      "type": "word",
+      "start": 19.18,
+      "end": 19.32
+    },
+    {
+      "text": "God",
+      "type": "word",
+      "start": 19.4,
+      "end": 19.64
+    },
+    {
+      "text": "put",
+      "type": "word",
+      "start": 19.74,
+      "end": 20.08
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 20.16,
+      "end": 20.34
+    },
+    {
+      "text": "me.",
+      "type": "word",
+      "start": 20.44,
+      "end": 20.66
+    },
+    {
+      "text": "It's",
+      "type": "word",
+      "start": 20.72,
+      "end": 20.88
+    },
+    {
+      "text": "been",
+      "type": "word",
+      "start": 20.96,
+      "end": 21.28
+    },
+    {
+      "text": "there",
+      "type": "word",
+      "start": 21.66,
+      "end": 21.96
+    },
+    {
+      "text": "all",
+      "type": "word",
+      "start": 22.42,
+      "end": 22.68
+    },
+    {
+      "text": "along.",
+      "type": "word",
+      "start": 22.72,
+      "end": 23.52
+    },
+    {
+      "text": "Higher,",
+      "type": "word",
+      "start": 23.72,
+      "end": 24.08
+    },
+    {
+      "text": "higher,",
+      "type": "word",
+      "start": 24.24,
+      "end": 24.64
+    },
+    {
+      "text": "light",
+      "type": "word",
+      "start": 25.1,
+      "end": 25.46
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 25.54,
+      "end": 25.78
+    },
+    {
+      "text": "up.",
+      "type": "word",
+      "start": 25.92,
+      "end": 26.12
+    },
+    {
+      "text": "Brighter,",
+      "type": "word",
+      "start": 26.46,
+      "end": 26.82
+    },
+    {
+      "text": "brighter,",
+      "type": "word",
+      "start": 26.98,
+      "end": 27.4
+    },
+    {
+      "text": "never",
+      "type": "word",
+      "start": 27.7,
+      "end": 28.14
+    },
+    {
+      "text": "give",
+      "type": "word",
+      "start": 28.24,
+      "end": 28.56
+    },
+    {
+      "text": "up.",
+      "type": "word",
+      "start": 28.66,
+      "end": 28.86
+    },
+    {
+      "text": "Hero",
+      "type": "word",
+      "start": 29.24,
+      "end": 29.8
+    },
+    {
+      "text": "spark,",
+      "type": "word",
+      "start": 29.88,
+      "end": 30.18
+    },
+    {
+      "text": "shine",
+      "type": "word",
+      "start": 30.26,
+      "end": 30.56
+    },
+    {
+      "text": "bright.",
+      "type": "word",
+      "start": 30.64,
+      "end": 31.04
+    },
+    {
+      "text": "Hey.",
+      "type": "word",
+      "start": 31.18,
+      "end": 31.4
+    },
+    {
+      "text": "Let",
+      "type": "word",
+      "start": 31.66,
+      "end": 31.84
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 31.88,
+      "end": 31.96
+    },
+    {
+      "text": "light",
+      "type": "word",
+      "start": 32.06,
+      "end": 32.54
+    },
+    {
+      "text": "up",
+      "type": "word",
+      "start": 32.659,
+      "end": 32.82
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 32.92,
+      "end": 33.2
+    },
+    {
+      "text": "night.",
+      "type": "word",
+      "start": 33.42,
+      "end": 34.42
+    },
+    {
+      "text": "Hero",
+      "type": "word",
+      "start": 34.8,
+      "end": 35.34
+    },
+    {
+      "text": "spark,",
+      "type": "word",
+      "start": 35.4,
+      "end": 35.72
+    },
+    {
+      "text": "hands",
+      "type": "word",
+      "start": 35.82,
+      "end": 36.14
+    },
+    {
+      "text": "high.",
+      "type": "word",
+      "start": 36.2,
+      "end": 36.56
+    },
+    {
+      "text": "God",
+      "type": "word",
+      "start": 36.7,
+      "end": 36.98
+    },
+    {
+      "text": "made",
+      "type": "word",
+      "start": 37.06,
+      "end": 37.32
+    },
+    {
+      "text": "me,",
+      "type": "word",
+      "start": 37.4,
+      "end": 37.7
+    },
+    {
+      "text": "now",
+      "type": "word",
+      "start": 37.9,
+      "end": 38.06
+    },
+    {
+      "text": "I'm",
+      "type": "word",
+      "start": 38.1,
+      "end": 38.22
+    },
+    {
+      "text": "ready",
+      "type": "word",
+      "start": 38.28,
+      "end": 38.56
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 38.6,
+      "end": 38.68
+    },
+    {
+      "text": "fly.",
+      "type": "word",
+      "start": 38.76,
+      "end": 39.08
+    },
+    {
+      "text": "Whoa,",
+      "type": "word",
+      "start": 40.3,
+      "end": 40.62
+    },
+    {
+      "text": "oh-oh-oh.",
+      "type": "word",
+      "start": 40.76,
+      "end": 41.66
+    },
+    {
+      "text": "Oh-oh-oh.",
+      "type": "word",
+      "start": 41.88,
+      "end": 42.66
+    },
+    {
+      "text": "I'm",
+      "type": "word",
+      "start": 42.8,
+      "end": 42.9
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 42.96,
+      "end": 43
+    },
+    {
+      "text": "hero,",
+      "type": "word",
+      "start": 43.1,
+      "end": 44.26
+    },
+    {
+      "text": "now",
+      "type": "word",
+      "start": 44.46,
+      "end": 44.74
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 44.92,
+      "end": 45.06
+    },
+    {
+      "text": "know.",
+      "type": "word",
+      "start": 45.16,
+      "end": 45.62
+    },
+    {
+      "text": "Hero",
+      "type": "word",
+      "start": 45.84,
+      "end": 46.38
+    },
+    {
+      "text": "spark,",
+      "type": "word",
+      "start": 46.46,
+      "end": 46.7
+    },
+    {
+      "text": "shine",
+      "type": "word",
+      "start": 46.84,
+      "end": 47.16
+    },
+    {
+      "text": "bright.",
+      "type": "word",
+      "start": 47.22,
+      "end": 47.72
+    },
+    {
+      "text": "Boom",
+      "type": "word",
+      "start": 47.92,
+      "end": 48.4
+    },
+    {
+      "text": "squad,",
+      "type": "word",
+      "start": 48.5,
+      "end": 49.1
+    },
+    {
+      "text": "light",
+      "type": "word",
+      "start": 49.3,
+      "end": 49.64
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 49.76,
+      "end": 49.98
+    },
+    {
+      "text": "up",
+      "type": "word",
+      "start": 50.12,
+      "end": 50.82
+    },
+    {
+      "text": "tonight.",
+      "type": "word",
+      "start": 51.02,
+      "end": 51.68
+    },
+    {
+      "text": "When",
+      "type": "word",
+      "start": 53.24,
+      "end": 53.42
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 53.54,
+      "end": 53.68
+    },
+    {
+      "text": "fall",
+      "type": "word",
+      "start": 53.76,
+      "end": 54.04
+    },
+    {
+      "text": "down,",
+      "type": "word",
+      "start": 54.12,
+      "end": 54.44
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 54.68,
+      "end": 54.74
+    },
+    {
+      "text": "get",
+      "type": "word",
+      "start": 54.82,
+      "end": 55.08
+    },
+    {
+      "text": "back",
+      "type": "word",
+      "start": 55.16,
+      "end": 55.5
+    },
+    {
+      "text": "up.",
+      "type": "word",
+      "start": 55.62,
+      "end": 55.78
+    },
+    {
+      "text": "When",
+      "type": "word",
+      "start": 56,
+      "end": 56.18
+    },
+    {
+      "text": "I'm",
+      "type": "word",
+      "start": 56.3,
+      "end": 56.52
+    },
+    {
+      "text": "afraid,",
+      "type": "word",
+      "start": 56.62,
+      "end": 57.72
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 57.92,
+      "end": 58
+    },
+    {
+      "text": "pray.",
+      "type": "word",
+      "start": 58.08,
+      "end": 58.52
+    },
+    {
+      "text": "Jesus",
+      "type": "word",
+      "start": 58.94,
+      "end": 59.56
+    },
+    {
+      "text": "gives",
+      "type": "word",
+      "start": 59.66,
+      "end": 60.12
+    },
+    {
+      "text": "me",
+      "type": "word",
+      "start": 60.34,
+      "end": 60.72
+    },
+    {
+      "text": "courage",
+      "type": "word",
+      "start": 60.82,
+      "end": 61.46
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 61.52,
+      "end": 61.62
+    },
+    {
+      "text": "be",
+      "type": "word",
+      "start": 61.72,
+      "end": 62
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 62.14,
+      "end": 62.3
+    },
+    {
+      "text": "hero",
+      "type": "word",
+      "start": 62.4,
+      "end": 63.02
+    },
+    {
+      "text": "every",
+      "type": "word",
+      "start": 63.14,
+      "end": 63.46
+    },
+    {
+      "text": "day.",
+      "type": "word",
+      "start": 63.62,
+      "end": 64.04
+    },
+    {
+      "text": "Higher,",
+      "type": "word",
+      "start": 65.16,
+      "end": 65.519
+    },
+    {
+      "text": "higher,",
+      "type": "word",
+      "start": 65.68,
+      "end": 66.06
+    },
+    {
+      "text": "light",
+      "type": "word",
+      "start": 66.5,
+      "end": 66.88
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 66.98,
+      "end": 67.2
+    },
+    {
+      "text": "up.",
+      "type": "word",
+      "start": 67.34,
+      "end": 67.52
+    },
+    {
+      "text": "Brighter,",
+      "type": "word",
+      "start": 67.88,
+      "end": 68.24
+    },
+    {
+      "text": "brighter,",
+      "type": "word",
+      "start": 68.4,
+      "end": 68.82
+    },
+    {
+      "text": "never",
+      "type": "word",
+      "start": 69.12,
+      "end": 69.56
+    },
+    {
+      "text": "give",
+      "type": "word",
+      "start": 69.66,
+      "end": 69.96
+    },
+    {
+      "text": "up.",
+      "type": "word",
+      "start": 70.08,
+      "end": 70.62
+    },
+    {
+      "text": "Whoa,",
+      "type": "word",
+      "start": 72.74,
+      "end": 73.04
+    },
+    {
+      "text": "oh-oh.",
+      "type": "word",
+      "start": 74.08,
+      "end": 75.46
+    },
+    {
+      "text": "Whoa,",
+      "type": "word",
+      "start": 75.5,
+      "end": 75.8
+    },
+    {
+      "text": "oh-oh.",
+      "type": "word",
+      "start": 76.46,
+      "end": 76.74
+    },
+    {
+      "text": "Whoa,",
+      "type": "word",
+      "start": 76.74,
+      "end": 76.74
+    },
+    {
+      "text": "oh-oh.",
+      "type": "word",
+      "start": 76.74,
+      "end": 76.82
+    },
+    {
+      "text": "Whoa,",
+      "type": "word",
+      "start": 76.88,
+      "end": 77.16
+    },
+    {
+      "text": "oh-oh.",
+      "type": "word",
+      "start": 80.86,
+      "end": 81
+    },
+    {
+      "text": "You",
+      "type": "word",
+      "start": 81.06,
+      "end": 81.22
+    },
+    {
+      "text": "are",
+      "type": "word",
+      "start": 81.4,
+      "end": 81.6
+    },
+    {
+      "text": "loved.",
+      "type": "word",
+      "start": 81.7,
+      "end": 82.24
+    },
+    {
+      "text": "You",
+      "type": "word",
+      "start": 82.42,
+      "end": 82.58
+    },
+    {
+      "text": "are",
+      "type": "word",
+      "start": 82.76,
+      "end": 82.96
+    },
+    {
+      "text": "made.",
+      "type": "word",
+      "start": 83.02,
+      "end": 83.56
+    },
+    {
+      "text": "You",
+      "type": "word",
+      "start": 83.8,
+      "end": 84.06
+    },
+    {
+      "text": "don't",
+      "type": "word",
+      "start": 84.12,
+      "end": 84.34
+    },
+    {
+      "text": "have",
+      "type": "word",
+      "start": 84.46,
+      "end": 84.72
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 84.78,
+      "end": 84.9
+    },
+    {
+      "text": "be",
+      "type": "word",
+      "start": 85,
+      "end": 85.26
+    },
+    {
+      "text": "afraid.",
+      "type": "word",
+      "start": 85.42,
+      "end": 86.8
+    },
+    {
+      "text": "Three,",
+      "type": "word",
+      "start": 87.1,
+      "end": 87.44
+    },
+    {
+      "text": "two,",
+      "type": "word",
+      "start": 87.84,
+      "end": 88.12
+    },
+    {
+      "text": "one,",
+      "type": "word",
+      "start": 88.54,
+      "end": 88.82
+    },
+    {
+      "text": "spark.",
+      "type": "word",
+      "start": 89.08,
+      "end": 89.54
+    },
+    {
+      "text": "Hero",
+      "type": "word",
+      "start": 89.9,
+      "end": 90.46
+    },
+    {
+      "text": "spark,",
+      "type": "word",
+      "start": 90.56,
+      "end": 90.82
+    },
+    {
+      "text": "shine",
+      "type": "word",
+      "start": 90.9,
+      "end": 91.22
+    },
+    {
+      "text": "bright.",
+      "type": "word",
+      "start": 91.3,
+      "end": 91.72
+    },
+    {
+      "text": "Let",
+      "type": "word",
+      "start": 92.32,
+      "end": 92.48
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 92.52,
+      "end": 92.6
+    },
+    {
+      "text": "light",
+      "type": "word",
+      "start": 92.68,
+      "end": 93.16
+    },
+    {
+      "text": "up",
+      "type": "word",
+      "start": 93.3,
+      "end": 93.44
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 93.56,
+      "end": 93.84
+    },
+    {
+      "text": "night.",
+      "type": "word",
+      "start": 94.04,
+      "end": 95.08
+    },
+    {
+      "text": "Hero",
+      "type": "word",
+      "start": 95.4,
+      "end": 95.96
+    },
+    {
+      "text": "spark,",
+      "type": "word",
+      "start": 96.06,
+      "end": 96.32
+    },
+    {
+      "text": "hands",
+      "type": "word",
+      "start": 96.44,
+      "end": 96.74
+    },
+    {
+      "text": "high.",
+      "type": "word",
+      "start": 96.8,
+      "end": 97.1
+    },
+    {
+      "text": "God",
+      "type": "word",
+      "start": 97.3,
+      "end": 97.56
+    },
+    {
+      "text": "made",
+      "type": "word",
+      "start": 97.64,
+      "end": 97.9
+    },
+    {
+      "text": "me,",
+      "type": "word",
+      "start": 97.98,
+      "end": 98.24
+    },
+    {
+      "text": "now",
+      "type": "word",
+      "start": 98.5,
+      "end": 98.64
+    },
+    {
+      "text": "I'm",
+      "type": "word",
+      "start": 98.7,
+      "end": 98.8
+    },
+    {
+      "text": "ready",
+      "type": "word",
+      "start": 98.86,
+      "end": 99.14
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 99.18,
+      "end": 99.28
+    },
+    {
+      "text": "fly.",
+      "type": "word",
+      "start": 99.36,
+      "end": 100.56
+    },
+    {
+      "text": "Whoa,",
+      "type": "word",
+      "start": 100.86,
+      "end": 101.22
+    },
+    {
+      "text": "oh-oh-oh.",
+      "type": "word",
+      "start": 101.3,
+      "end": 103.22
+    },
+    {
+      "text": "Oh-oh-oh.",
+      "type": "word",
+      "start": 103.22,
+      "end": 103.22
+    },
+    {
+      "text": "I'm",
+      "type": "word",
+      "start": 103.34,
+      "end": 103.44
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 103.5,
+      "end": 103.54
+    },
+    {
+      "text": "hero,",
+      "type": "word",
+      "start": 103.64,
+      "end": 104.78
+    },
+    {
+      "text": "now",
+      "type": "word",
+      "start": 104.98,
+      "end": 105.3
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 105.44,
+      "end": 105.58
+    },
+    {
+      "text": "know.",
+      "type": "word",
+      "start": 105.66,
+      "end": 106.1
+    },
+    {
+      "text": "Hero",
+      "type": "word",
+      "start": 106.38,
+      "end": 106.9
+    },
+    {
+      "text": "spark,",
+      "type": "word",
+      "start": 107,
+      "end": 107.24
+    },
+    {
+      "text": "shine",
+      "type": "word",
+      "start": 107.36,
+      "end": 107.66
+    },
+    {
+      "text": "bright.",
+      "type": "word",
+      "start": 107.74,
+      "end": 108.26
+    },
+    {
+      "text": "Boom",
+      "type": "word",
+      "start": 108.44,
+      "end": 108.92
+    },
+    {
+      "text": "squad,",
+      "type": "word",
+      "start": 109.02,
+      "end": 109.64
+    },
+    {
+      "text": "light",
+      "type": "word",
+      "start": 109.76,
+      "end": 110.16
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 110.26,
+      "end": 110.44
+    },
+    {
+      "text": "up",
+      "type": "word",
+      "start": 110.6,
+      "end": 111.38
+    },
+    {
+      "text": "tonight.",
+      "type": "word",
+      "start": 111.48,
+      "end": 112.16
+    },
+    {
+      "text": "Hero",
+      "type": "word",
+      "start": 114.58,
+      "end": 115.12
+    },
+    {
+      "text": "spark,",
+      "type": "word",
+      "start": 115.18,
+      "end": 115.48
+    },
+    {
+      "text": "shine",
+      "type": "word",
+      "start": 115.58,
+      "end": 115.88
+    },
+    {
+      "text": "bright.",
+      "type": "word",
+      "start": 115.96,
+      "end": 116.18
+    },
+    {
+      "text": "Shine",
+      "type": "word",
+      "start": 116.3,
+      "end": 116.56
+    },
+    {
+      "text": "bright.",
+      "type": "word",
+      "start": 116.66,
+      "end": 116.88
+    },
+    {
+      "text": "Let",
+      "type": "word",
+      "start": 116.98,
+      "end": 117.12
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 117.16,
+      "end": 117.24
+    },
+    {
+      "text": "light",
+      "type": "word",
+      "start": 117.34,
+      "end": 117.82
+    },
+    {
+      "text": "up",
+      "type": "word",
+      "start": 117.94,
+      "end": 118.1
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 118.2,
+      "end": 118.46
+    },
+    {
+      "text": "night.",
+      "type": "word",
+      "start": 118.68,
+      "end": 119.68
+    },
+    {
+      "text": "Hero",
+      "type": "word",
+      "start": 120.08,
+      "end": 120.6
+    },
+    {
+      "text": "spark,",
+      "type": "word",
+      "start": 120.68,
+      "end": 121.02
+    },
+    {
+      "text": "hands",
+      "type": "word",
+      "start": 121.1,
+      "end": 121.4
+    },
+    {
+      "text": "high.",
+      "type": "word",
+      "start": 121.46,
+      "end": 121.88
+    },
+    {
+      "text": "God",
+      "type": "word",
+      "start": 121.96,
+      "end": 122.22
+    },
+    {
+      "text": "made",
+      "type": "word",
+      "start": 122.28,
+      "end": 122.56
+    },
+    {
+      "text": "me,",
+      "type": "word",
+      "start": 122.64,
+      "end": 122.9
+    },
+    {
+      "text": "now",
+      "type": "word",
+      "start": 123.14,
+      "end": 123.3
+    },
+    {
+      "text": "I'm",
+      "type": "word",
+      "start": 123.34,
+      "end": 123.48
+    },
+    {
+      "text": "ready",
+      "type": "word",
+      "start": 123.5,
+      "end": 123.78
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 123.82,
+      "end": 123.92
+    },
+    {
+      "text": "fly.",
+      "type": "word",
+      "start": 124,
+      "end": 124.32
+    },
+    {
+      "text": "Whoa,",
+      "type": "word",
+      "start": 125.54,
+      "end": 125.82
+    },
+    {
+      "text": "oh-oh-oh.",
+      "type": "word",
+      "start": 125.98,
+      "end": 126.2
+    },
+    {
+      "text": "Oh-oh-oh.",
+      "type": "word",
+      "start": 127.1,
+      "end": 127.9
+    },
+    {
+      "text": "I'm",
+      "type": "word",
+      "start": 128.02,
+      "end": 128.1
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 128.16,
+      "end": 128.199
+    },
+    {
+      "text": "hero,",
+      "type": "word",
+      "start": 128.3,
+      "end": 129.44
+    },
+    {
+      "text": "now",
+      "type": "word",
+      "start": 129.639,
+      "end": 129.94
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 130.039,
+      "end": 130.24
+    },
+    {
+      "text": "know.",
+      "type": "word",
+      "start": 130.34,
+      "end": 130.78
+    },
+    {
+      "text": "Hero",
+      "type": "word",
+      "start": 131,
+      "end": 131.54
+    },
+    {
+      "text": "spark,",
+      "type": "word",
+      "start": 131.62,
+      "end": 131.92
+    },
+    {
+      "text": "shine",
+      "type": "word",
+      "start": 132,
+      "end": 132.3
+    },
+    {
+      "text": "bright.",
+      "type": "word",
+      "start": 132.38,
+      "end": 132.92
+    },
+    {
+      "text": "Boom",
+      "type": "word",
+      "start": 133.06,
+      "end": 133.54
+    },
+    {
+      "text": "squad,",
+      "type": "word",
+      "start": 133.64,
+      "end": 134.3
+    },
+    {
+      "text": "light",
+      "type": "word",
+      "start": 134.42,
+      "end": 134.78
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 134.88,
+      "end": 135.12
+    },
+    {
+      "text": "up",
+      "type": "word",
+      "start": 135.26,
+      "end": 136.02
+    },
+    {
+      "text": "tonight.",
+      "type": "word",
+      "start": 136.12,
+      "end": 136.7
+    },
+    {
+      "text": "Hero",
+      "type": "word",
+      "start": 138.56,
+      "end": 139.12
+    },
+    {
+      "text": "spark,",
+      "type": "word",
+      "start": 139.2,
+      "end": 139.98
+    },
+    {
+      "text": "shine",
+      "type": "word",
+      "start": 140.18,
+      "end": 140.74
+    },
+    {
+      "text": "bright.",
+      "type": "word",
+      "start": 140.8,
+      "end": 141.54
+    },
+    {
+      "text": "Boom",
+      "type": "word",
+      "start": 141.62,
+      "end": 142.18
+    },
+    {
+      "text": "squad,",
+      "type": "word",
+      "start": 142.28,
+      "end": 143.04
+    },
+    {
+      "text": "light",
+      "type": "word",
+      "start": 143.18,
+      "end": 143.58
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 143.68,
+      "end": 144
+    },
+    {
+      "text": "up",
+      "type": "word",
+      "start": 144.16,
+      "end": 145.06
+    },
+    {
+      "text": "tonight.",
+      "type": "word",
+      "start": 145.16,
+      "end": 145.86
+    }
+  ]
+}
