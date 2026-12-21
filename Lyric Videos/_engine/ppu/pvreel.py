@@ -28,6 +28,12 @@ V.REELS["04"] = dict(t0=26.8, t1=54.6, song_end=50.6,
    singers=[(27.2, 35.9, ["scout", "buster"]), (36.2, 42.8, ["gavel", "ratchet"]),
             (43.2, 50.5, ["ratchet", "scout", "blastcaptain", "gavel", "buster"])])
 
+V.REELS["07"] = dict(t0=78.2, t1=104.0, song_end=100.6, countdown=True,
+   hook=["KARAOKE TIME!", "SING HERO SPARK!"],
+   scenes=[(0, "sky"), (86.9, "rays"), (95.3, "halftone")],
+   singers=[(81.0, 86.8, ["scout"]), (87.1, 89.6, ["blastcaptain"]), (89.9, 94.9, ["gavel", "buster"]),
+            (95.4, 100.5, ["ratchet", "scout", "blastcaptain", "gavel", "buster"])])
+
 _orig = V.Reel.song_frame
 def song_frame(self, st):
     im = _orig(self, st)
