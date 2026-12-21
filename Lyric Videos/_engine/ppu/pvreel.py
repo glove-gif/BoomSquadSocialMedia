@@ -34,6 +34,15 @@ V.REELS["07"] = dict(t0=78.2, t1=104.0, song_end=100.6, countdown=True,
    singers=[(81.0, 86.8, ["scout"]), (87.1, 89.6, ["blastcaptain"]), (89.9, 94.9, ["gavel", "buster"]),
             (95.4, 100.5, ["ratchet", "scout", "blastcaptain", "gavel", "buster"])])
 
+V.REELS["06"] = dict(t0=36.4, t1=70.3, song_end=66.3,
+   hook=["HAND-MOTIONS CHALLENGE!", "DO THE ROBOT WITH US!"], hook_y=420,
+   scenes=[(0, "halftone"), (46.3, "rays"), (57.6, "sky")],
+   cues=[(39.78, 42.6, "ROBOT ARMS!"), (43.04, 45.92, "ARMS UP! HOP, HOP!"), (46.36, 49.26, "KEEP ON DANCING!"),
+         (49.36, 52.9, "GET READY... DROP LOW!"), (53.4, 56.1, "WIGGLE, THEN JUMP!"), (57.66, 59.5, "DROP DOWN LOW!"),
+         (59.78, 63.04, "ROBOT ARMS!"), (63.06, 66.28, "POWER DROP!")],
+   singers=[(36.5, 39.6, ["blastcaptain"]), (39.8, 46.0, ["buster", "scout"]), (46.3, 52.9, ["gavel", "ratchet"]),
+            (53.3, 66.2, ["ratchet", "scout", "blastcaptain", "gavel", "buster"])])
+
 _orig = V.Reel.song_frame
 def song_frame(self, st):
     im = _orig(self, st)

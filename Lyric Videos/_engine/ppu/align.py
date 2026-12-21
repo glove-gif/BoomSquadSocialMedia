@@ -1,5 +1,5 @@
 import json, re, sys
-ALIAS={'bebot':{'beep','bebop','bebob'},'sun':{'son'},'risen':{'risn'},'100':{'100'},'baboom':{'baboom','bye','baboons','baboon','baboms'},'gavels':{'gambles','gables'},'bebots':{'bebots'},'board':{'boy'}}
+ALIAS={'bebot':{'beep','bebop','bebob'},'sun':{'son'},'risen':{'risn'},'100':{'100'},'baboom':{'baboom','bye','baboons','baboon','baboms'},'gavels':{'gambles','gables'},'bebots':{'bebots'},'board':{'boy'},'gavel':{'gabble','scabble','gable','gamble'}}
 def norm(w):
     w=w.lower().replace("'","").replace('’','')
     w=re.sub(r'[^a-z0-9]','',w)
@@ -26,13 +26,14 @@ def align(song):
             for j in range(cur,min(cur+8,len(T))):
                 if eq(d,tn[j]): hit=(j,1,None);break
                 if k+1<len(disp) and d+norm(disp[k+1])==tn[j]: hit=(j,2,None);break
+                if j+1<len(T) and d==tn[j]+tn[j+1]: hit=(j,1,j+1);break
             if hit is None:
                 words.append({'w':disp[k],'start':None,'end':None}); problems.append((raw,disp[k])); k+=1; continue
-            j,n,_=hit; s,e=T[j]['start'],T[j]['end']
+            j,n,j2=hit; s,e=T[j]['start'],T[j2 if j2 else j]['end']
             if n==2:
                 m=(s+e)/2; words.append({'w':disp[k],'start':s,'end':m}); words.append({'w':disp[k+1],'start':m,'end':e})
             else: words.append({'w':disp[k],'start':s,'end':e})
-            cur=j+1; k+=n
+            cur=(j2 or j)+1; k+=n
         # interpolate missing
         for i,w in enumerate(words):
             if w['start'] is None:
