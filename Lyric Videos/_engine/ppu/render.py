@@ -86,6 +86,50 @@ def sprite(name, h):
     out.alpha_composite(im, (pad, pad))
     return out
 
+# ---------------- Rule 3 (Aaron, Dec 21 2026): sprites move to the beat ----------------
+# Cycle the 4 dance frames of the SAME character, swapping pose every 2 beats, with a small squash on
+# every beat. Frame k height = calibrated height x (bbox_k / bbox_ref) so every pose keeps the same scale.
+BEATS = []
+def set_beats(key):
+    global BEATS
+    p = os.path.join(BASE, "beats", key + ".json")
+    BEATS = json.load(open(p))["beats"] if os.path.exists(p) else []
+    if len(BEATS) > 8:  # continue the grid past the song so end cards keep dancing
+        d = (BEATS[-1] - BEATS[-9]) / 8
+        BEATS = BEATS + [BEATS[-1] + d * (k + 1) for k in range(int(20 / d))]
+
+@functools.lru_cache(None)
+def _bbox_h(fname):
+    im = Image.open(os.path.join(BASE, "spr", fname)); bb = im.getchannel("A").point(lambda v: 255 if v > 20 else 0).getbbox()
+    return bb[3] - bb[1]
+
+@functools.lru_cache(None)
+def frame_sprite(name, h, k):
+    fname = f"dance-{name}-bsb-{k}.png"
+    if not os.path.exists(os.path.join(BASE, "spr", fname)): return sprite(name, h)
+    import sys as _s; _s.path.insert(0, "/home/claude/boomsquadsocialmedia/bsb-sprite-refs/tools")
+    from sprite_layer import load_character
+    hh = int(h * HSCALE[name] * _bbox_h(fname) / _bbox_h(SPRITES[name]))
+    im = load_character(os.path.join(BASE, "spr", fname), height=hh)
+    pad = 24
+    out = Image.new("RGBA", (im.width + pad * 2, im.height + pad * 2), (0, 0, 0, 0))
+    out.alpha_composite(im, (pad, pad))
+    return out
+
+SEQ = [0, 1, 2, 3]
+def dance_sprite(name, h, st, seed=0):
+    """Pose for song time st: swap every 2 beats, squash on each beat (feet stay planted when pasted by height)."""
+    if not BEATS: return sprite(name, h)
+    import bisect
+    i = bisect.bisect_right(BEATS, st) - 1
+    if i < 0: return frame_sprite(name, h, SEQ[seed % 4])
+    k = SEQ[(i // 2 + seed) % 4]
+    sp = frame_sprite(name, h, k)
+    dt = st - BEATS[i]
+    q = math.exp(-dt * 9.0) * 0.06
+    if q < 0.004: return sp
+    return sp.resize((int(sp.width * (1 + q * 0.6)), int(sp.height * (1 - q))), Image.BILINEAR)
+
 # ---------------- backgrounds ----------------
 def radial(c_center, c_edge, cy=0.45, k=1.15):
     yy, xx = np.mgrid[0:H, 0:W]
@@ -361,8 +405,8 @@ def characters(frame, t, events, h=400):
             pin = ease_back((t - t0 - si * 0.15) / 0.5)
             pout = ease(min(1, max(0, (t - t1) / 0.45)))
             if pin <= 0: continue
-            sp = sprite(name, h)
-            bob = abs(math.sin((t - t0) * 2 * math.pi * 0.9 + si)) * 14
+            sp = dance_sprite(name, h, t, si * 2 + len(name) % 3) if BEATS else sprite(name, h)
+            bob = abs(math.sin((t - t0) * 2 * math.pi * 0.9 + si)) * 14 if not BEATS else 0
             cx, by = SLOTS[si]
             y_off = (1 - pin) * (sp.height + 60) + pout * (sp.height + 80)
             tilt = 3 * math.sin((t - t0) * 3.0 + si)
@@ -414,6 +458,7 @@ class Song:
         self.ly = Lyrics(L)
         self.scenes = self.p["scenes"]; self.events = self.p["chars"]
         self.calm = self.p.get("calm", False)
+        set_beats(key); globals()["SONG_DUR"] = self.dur
         self.total = INTRO + self.dur + OUTRO
 
     def scene_at(self, st):
@@ -451,7 +496,7 @@ class Song:
         self.ly.draw(im, st)
         return im
 
-def render(key, out, t0=None, t1=None, workers=2):
+def render(key, out, t0=None, t1=None, workers=int(os.environ.get("RW", "2"))):
     s = Song(key)
     n = int(round(s.total * FPS))
     a = 0 if t0 is None else int(t0 * FPS); b = n if t1 is None else int(t1 * FPS)

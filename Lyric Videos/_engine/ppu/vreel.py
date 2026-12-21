@@ -68,6 +68,7 @@ class Reel:
         L = [l for l in L if l["start"] >= self.c["t0"] + 0.3 and l["end"] <= self.c["song_end"] + 0.3]
         self.ly = R.Lyrics(L, size=100, maxw=900, cy=720); self.ly.prev_max = 880
         self.total = self.c["t1"] - self.c["t0"]
+        R.set_beats(key)
 
     def scene_at(self, st):
         cur, ts = self.c["scenes"][0][1], 0; prev = None
@@ -158,8 +159,8 @@ class Reel:
             for i, (nm, x) in enumerate(zip(names, xs)):
                 pin = R.ease_back((st - a - i * 0.1) / 0.45); pout = R.ease(min(1, max(0, (st - b) / 0.35)))
                 if pin <= 0: continue
-                sp = R.sprite(nm, h)
-                bob = abs(math.sin((st - a) * 2 * math.pi * 0.9 + i)) * 12
+                sp = R.dance_sprite(nm, h, st, i) if R.BEATS else R.sprite(nm, h)
+                bob = abs(math.sin((st - a) * 2 * math.pi * 0.9 + i)) * 12 if not R.BEATS else 0
                 y = FEET - sp.height / 2 + 24 - bob + (1 - pin) * 500 + pout * 600
                 R.paste_c(im, sp, x, y)
                 if n <= 2:

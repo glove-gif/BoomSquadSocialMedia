@@ -122,7 +122,60 @@ def scene_base(scene, w, h):
                 d.ellipse((x - r, y - r, x + r, y + r), fill=(255, 255, 255, 46))
         im.alpha_composite(lay)
         return im
+    if scene == "camp":  # Campfire Heroes (Dec 21 2026): starry night, moon, hills, campfire
+        im = vgrad_wh(w, h, (18, 22, 70), (70, 40, 120))
+        d = ImageDraw.Draw(im); rnd = random.Random(9)
+        for _ in range(int(w * h / 9000)):
+            x, y, r = rnd.random() * w, rnd.random() * h * 0.62, rnd.uniform(1.0, 2.8)
+            d.ellipse((x - r, y - r, x + r, y + r), fill=(255, 250, 220, rnd.randint(150, 255)))
+        mx, my, mr = w * 0.70, h * 0.15, min(w, h) * 0.07
+        g = Image.new("RGBA", (w, h), (0, 0, 0, 0)); ImageDraw.Draw(g).ellipse((mx - mr * 2.2, my - mr * 2.2, mx + mr * 2.2, my + mr * 2.2), fill=(255, 245, 190, 70))
+        im.alpha_composite(g.filter(ImageFilter.GaussianBlur(30)))
+        d = ImageDraw.Draw(im)
+        d.ellipse((mx - mr, my - mr, mx + mr, my + mr), fill=(255, 240, 170, 255))
+        d.ellipse((mx - mr * 0.55, my - mr * 1.1, mx + mr * 1.45, my + mr * 0.9), fill=(26, 28, 78, 255))
+        for base, amp, col, seed in [(h * 0.80, 45, (30, 70, 70, 255), 5), (h * 0.88, 30, (20, 50, 55, 255), 12)]:
+            rnd2 = random.Random(seed); ph = [rnd2.random() * 6 for _ in range(3)]
+            pts = [(x, base - amp * (0.5 * math.sin(x / 300 + ph[0]) + 0.3 * math.sin(x / 130 + ph[1]) + 0.2 * math.sin(x / 70 + ph[2]))) for x in range(0, w + 10, 10)]
+            d.polygon(pts + [(w, h), (0, h)], fill=col)
+        return im
     raise ValueError(scene)
+
+def campfire(im, t, w, h):
+    """Small animated campfire, bottom centre. Plain shapes, no outline or halo ring (Rule 2)."""
+    cx, by = w / 2, h - min(w, h) * 0.06
+    s = min(w, h) / 1080
+    g = Image.new("RGBA", (w, h), (0, 0, 0, 0)); gd = ImageDraw.Draw(g)
+    fl = 1 + 0.08 * math.sin(t * 11) + 0.05 * math.sin(t * 17 + 1)
+    R0 = 230 * s * fl
+    gd.ellipse((cx - R0, by - R0 * 0.9, cx + R0, by + R0 * 0.5), fill=(255, 150, 40, 70))
+    im.alpha_composite(g.filter(ImageFilter.GaussianBlur(40 * s)))
+    d = ImageDraw.Draw(im, "RGBA")
+    for ang in (-0.32, 0.32):
+        L, T = 150 * s, 22 * s
+        dx, dy = math.cos(ang) * L / 2, math.sin(ang) * L / 2
+        nx, ny = -math.sin(ang) * T / 2, math.cos(ang) * T / 2
+        d.polygon([(cx - dx - nx, by - dy - ny), (cx + dx - nx, by + dy - ny), (cx + dx + nx, by + dy + ny), (cx - dx + nx, by - dy + ny)], fill=(110, 60, 30, 255))
+    for k, (col, hh, ww) in enumerate([((255, 90, 30, 235), 120, 62), ((255, 170, 40, 240), 88, 44), ((255, 235, 120, 245), 52, 24)]):
+        H_ = hh * s * (1 + 0.12 * math.sin(t * 9 + k)); Wd = ww * s
+        sway = math.sin(t * 6 + k * 1.7) * 8 * s
+        pts = []
+        for j in range(21):
+            u = j / 20; a = math.pi * u
+            r = Wd * math.sin(a) ** 0.8
+            pts.append((cx - r, by - 6 * s - H_ * (1 - math.cos(a)) / 2 + sway * u))
+        pts += [(cx + sway, by - 6 * s - H_)]
+        for j in range(20, -1, -1):
+            u = j / 20; a = math.pi * u
+            r = Wd * math.sin(a) ** 0.8
+            pts.append((cx + r, by - 6 * s - H_ * (1 - math.cos(a)) / 2 + sway * u))
+        d.polygon(pts, fill=col)
+    rnd = random.Random(int(t * 3))
+    for i in range(6):
+        ph = (t * 0.7 + i / 6) % 1
+        x = cx + math.sin(i * 2.3 + t * 2) * 50 * s; y = by - 120 * s - ph * 260 * s
+        r = 4 * s * (1 - ph)
+        d.ellipse((x - r, y - r, x + r, y + r), fill=(255, 200, 80, int(230 * (1 - ph))))
 
 @functools.lru_cache(None)
 def ray_layer(w, h, cy):
@@ -165,7 +218,10 @@ def scene_frame(scene, t, calm=False):
             for i, (y, cw, sp) in enumerate([(0.12, 420, 22), (0.30, 300, 14), (0.20, 360, 18)]):
                 c = cloud(cw); x = ((i * 0.37 * (w + cw) + t * sp) % (w + cw)) - cw
                 im.alpha_composite(c, (int(x), int(h * y)))
-    confetti(im, t, w, h)
+    if scene == "camp":
+        campfire(im, t, w, h)
+    else:
+        confetti(im, t, w, h)
     return im
 
 # ---------- cards ----------
@@ -194,8 +250,11 @@ def end_card(t):
     for k, (n, x) in enumerate(zip(order, [620, 820, 1010, 1200, 1390])):
         p = R.ease_back((t - 0.6 - k * 0.12) / 0.45)
         if p <= 0: continue
-        sp = R.sprite(n, 250)
-        R.paste_c(im, sp, x, 1010 - sp.height / 2 + 24 - abs(math.sin(t * 4 + k)) * 8 + (1 - p) * 300)
+        if R.BEATS and getattr(R, "SONG_DUR", None):
+            sp = R.dance_sprite(n, 250, R.SONG_DUR + t, k); bob = 0
+        else:
+            sp = R.sprite(n, 250); bob = abs(math.sin(t * 4 + k)) * 8
+        R.paste_c(im, sp, x, 1010 - sp.height / 2 + 24 - bob + (1 - p) * 300)
     if t > R.OUTRO - 0.5:
         im.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, int(255 * (t - (R.OUTRO - 0.5)) / 0.5))))
     return im

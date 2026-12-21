@@ -3,8 +3,8 @@ import prender as P
 import render as R
 from PIL import Image, ImageDraw
 R.W, R.H = 1000, 1500
-def make(out, title_lines, chorus, char):
-    im = P.scene_frame("rays", 2.2)
+def make(out, title_lines, chorus, char, scene="rays"):
+    im = P.scene_frame(scene, 2.2) if scene != "camp" else P.scene_base("camp", R.W, R.H).copy()
     R.paste_c(im, P.logo(330), 500, 110)
     y = 300
     for i, ln in enumerate(title_lines):

@@ -3,9 +3,9 @@ import prender as P
 import render as R
 from PIL import Image, ImageDraw
 TW, TH = 1280, 720
-def make(out, lines, char):
+def make(out, lines, char, scene="rays"):
     R.W, R.H = TW, TH
-    bg = P.scene_frame("rays", 3.0)
+    bg = P.scene_frame(scene, 3.0)
     R.paste_c(bg, P.logo(300), 200, 95)
     n = len(lines); size = 150
     top = 300

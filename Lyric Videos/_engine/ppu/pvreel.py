@@ -43,6 +43,12 @@ V.REELS["06"] = dict(t0=36.4, t1=70.3, song_end=66.3,
    singers=[(36.5, 39.6, ["blastcaptain"]), (39.8, 46.0, ["buster", "scout"]), (46.3, 52.9, ["gavel", "ratchet"]),
             (53.3, 66.2, ["ratchet", "scout", "blastcaptain", "gavel", "buster"])])
 
+V.REELS["08"] = dict(t0=34.9, t1=56.8, song_end=53.2, guess=["CAMPFIRE", "HEROES!"],
+   hook=["GUESS THE SONG!", "LISTEN CLOSE..."],
+   scenes=[(0, "camp"), (39.3, "rays"), (50.6, "halftone")],
+   singers=[(39.4, 45.7, ["scout", "buster"]), (45.8, 50.6, ["gavel", "ratchet"]),
+            (50.7, 53.1, ["ratchet", "scout", "blastcaptain", "gavel", "buster"])])
+
 _orig = V.Reel.song_frame
 def song_frame(self, st):
     im = _orig(self, st)
@@ -62,7 +68,7 @@ def end_card(self, e):
     for k, (n, x) in enumerate(zip(order, [150, 340, 540, 740, 930])):
         p = R.ease_back((e - 0.6 - k * 0.12) / 0.45)
         if p <= 0: continue
-        sp = R.sprite(n, 300)
+        sp = R.dance_sprite(n, 300, self.c["song_end"] + e, k) if R.BEATS else R.sprite(n, 300)
         R.paste_c(im, sp, x, 1640 - sp.height / 2 + 24 + (1 - p) * 400)
     tail = self.total - (self.c["song_end"] - self.c["t0"])
     if e > tail - 0.4:
