@@ -302,7 +302,131 @@ def rebuild_white_stroke(rgb, mask):
     return out, new_mask, wr
 
 
-def clean(img, verbose=False):
+# ---------------------------------------------------------------------------
+# Dark outline rebuild + effect protection (Aaron, Dec 20 2026: "the black
+# stroke around Scout is really sketchy and messy" and "there's an outline
+# around the blue things Blast Captain is shielding up"). Every character
+# gets ONE smooth, solid, uniform black outline; effects (energy shields,
+# glows, bursts, sparks, beams) never get an outline at all.
+# ---------------------------------------------------------------------------
+INK = (14, 14, 18)
+MAX_DARK_GAPS = 0.04     # share of non-black pixels inside the outer black stroke
+MAX_ROUGH = 1.22         # contour length / smoothed contour length
+
+
+def effect_mask(rgb, alpha0, mask):
+    """Pixels that belong to an effect or prop glow, not to a character.
+
+    Effects are bright and either glowing-saturated (cyan/blue/magenta/gold
+    energy) or pure white bursts, or were semi-transparent in the source.
+    Only LARGE connected regions count (so eye whites, shoe soles and the
+    sticker stroke stay character).
+    """
+    R, G, B = [rgb[..., i].astype(int) for i in range(3)]
+    L, S = lum(rgb), sat(rgb)
+    glow = (np.maximum(np.maximum(R, G), B) > 200) & (S > 60) & (L > 140)
+    burst = (L > 235) & (S < 25)
+    trans = (alpha0 > 15) & (alpha0 < 230)
+    cand = mask & (glow | burst | trans)
+    cand = ndi.binary_opening(cand, disk(1))
+    lab, n = ndi.label(cand, EIGHT)
+    if n == 0:
+        return np.zeros_like(mask)
+    sizes = ndi.sum(cand, lab, range(1, n + 1))
+    total = max(int(mask.sum()), 1)
+    din = ndi.distance_transform_edt(mask)
+    near = ndi.maximum(din <= 6, lab, range(1, n + 1))
+    keep = [i + 1 for i in range(n) if sizes[i] >= 0.004 * total and near[i]]
+    eff = np.isin(lab, keep)
+    return ndi.binary_dilation(eff, disk(2)) & mask
+
+
+def dark_band_width(rgb, mask, eff=None):
+    """Outer black stroke: (width px, gap fraction).
+
+    width = how many 1-px rings in from the edge are at least 85% near-black.
+    gaps  = share of pixels inside that band that are NOT near-black (broken,
+    speckled or sketchy stroke). Edges next to effects are ignored.
+    """
+    L, S = lum(rgb), sat(rgb)
+    din = ndi.distance_transform_edt(mask)
+    black = mask & (L < 40) & (S < 45)
+    use = mask.copy()
+    if eff is not None and eff.any():
+        use &= ndi.distance_transform_edt(~eff) > 6
+    w = 0
+    for d in range(1, 21):
+        ring = use & (din > d - 1) & (din <= d)
+        if ring.sum() < 50:
+            break
+        if black[ring].mean() >= 0.85:
+            w = d
+        else:
+            break
+    edge_black = black[use & (din <= 1.0)].mean() if (use & (din <= 1.0)).any() else 0
+    if w < 2 or edge_black < 0.6:
+        return None, None
+    band = use & (din <= w)
+    gaps = float((~black[band]).mean())
+    return float(w), gaps
+
+
+def roughness(mask):
+    """Contour length divided by the length of a smoothed contour (1.0 = smooth)."""
+    def perim(m):
+        return float((m & ~ndi.binary_erosion(m, EIGHT)).sum())
+    sm = ndi.gaussian_filter(mask.astype(np.float32), 4.0) >= 0.5
+    p0, p1 = perim(mask), perim(sm)
+    return p0 / max(p1, 1.0)
+
+
+def rebuild_dark_stroke(rgb, mask, alpha0):
+    """Replace a sketchy/broken/speckled black outer stroke with one smooth solid stroke.
+
+    body = the art inside the stroke (the mask eroded by the stroke width,
+    smoothed so bumps and nicks disappear); new stroke = body grown by the same
+    width, smoothed, filled with solid INK. Where the body is an EFFECT (energy,
+    glow, burst) the stroke is not drawn: effects keep a clean soft edge and no
+    outline.
+    """
+    eff = effect_mask(rgb, alpha0, mask)
+    med, gaps = dark_band_width(rgb, mask)
+    med2, _ = dark_band_width(rgb, mask, eff)
+    if med is None and med2 is None:
+        return rgb, mask, None, eff
+    w = float(np.clip(min(x for x in (med, med2) if x is not None), 3, 8))
+    din = ndi.distance_transform_edt(mask)
+    body = mask & ((din > w) | eff)
+    body = ndi.binary_closing(body, disk(2))
+    body = ndi.gaussian_filter(body.astype(np.float32), 2.0) >= 0.5
+    body, _ = keep_components(body)
+    body = ndi.binary_fill_holes(body) & (mask | ndi.binary_dilation(mask, disk(1)))
+    dist_out = ndi.distance_transform_edt(~body)
+    grown = ndi.gaussian_filter((dist_out <= w).astype(np.float32), 1.2) >= 0.5
+    stroke = grown & ~body
+    # no outline next to effects: the stroke stops (with a soft taper) near any effect
+    if eff.any():
+        d_eff = ndi.distance_transform_edt(~eff)
+        stroke &= d_eff > w + 1.5
+    new_mask = body | stroke
+    new_mask = smooth_silhouette(new_mask, 1.0)
+    if eff.any():
+        # old black outline left hugging an effect: remove it (effects get no outline)
+        d_edge = ndi.distance_transform_edt(new_mask)
+        d_eff = ndi.distance_transform_edt(~ndi.binary_erosion(eff, disk(2)))
+        sliver = new_mask & ~stroke & (lum(rgb) < 45) & (d_edge <= w + 1) & (d_eff <= w + 3)
+        new_mask &= ~sliver
+        new_mask = smooth_silhouette(new_mask, 0.8)
+    out = rgb.copy()
+    out[stroke & new_mask] = INK
+    # the body edge that used to sit under the old stroke: recolour from the interior
+    ring = body & (ndi.distance_transform_edt(body) <= 1.5) & ~eff & (lum(rgb) > 60)
+    out[ring] = INK
+    return out, new_mask, w, eff
+
+
+
+def clean(img, verbose=False, effects_only=False):
     a0 = np.array(img.convert("RGBA"))
     stats = {}
     # (a) key colour, then the 8 px crop-edge border. Art that really runs
@@ -323,6 +447,19 @@ def clean(img, verbose=False):
     stats["border_px_cleared"] = int((kill & m0).sum())
     rgb = a[..., :3].copy()
     alpha = a[..., 3]
+    if effects_only:
+        # effect / prop layer: keep its own soft alpha, drop specks and any
+        # dark outline ring hugging its edge. Never add a stroke.
+        m = alpha >= 20
+        m, stats["fragments_removed"] = keep_components(m)
+        din = ndi.distance_transform_edt(m)
+        ring = m & (din <= 8) & (lum(rgb) < 45) & (sat(rgb) < 50)
+        stats["effect_outline_px_removed"] = int(ring.sum())
+        m &= ~ring
+        out_alpha = np.where(m, alpha, 0).astype(np.uint8)
+        out_alpha = np.minimum(out_alpha, (ndi.gaussian_filter(m.astype(np.float32), 0.8) * 255).astype(np.uint8))
+        rgb[out_alpha == 0] = 0
+        return Image.fromarray(np.dstack([rgb, out_alpha]), "RGBA"), stats
     style_white = detect_white_stroke(rgb, alpha)
     stats["white_stroke"] = bool(style_white)
     mask = alpha >= 128
@@ -351,7 +488,22 @@ def clean(img, verbose=False):
         rgb = fill_band_colors(rgb, inner, gband)
         stats["green_fringe_px"] = int(gband.sum())
     stats["specks_in_outline"] = despeckle_outline(rgb, mask)
-    # (e) white sticker stroke
+    # (e) dark outline: one smooth, solid, uniform black stroke; effects get none
+    alpha_src = alpha.copy()
+    eff = np.zeros_like(mask)
+    if not style_white and not effects_only:
+        med, gaps = dark_band_width(rgb, mask)
+        rough = roughness(mask)
+        stats["dark_stroke_px"] = None if med is None else round(med, 1)
+        stats["dark_stroke_gaps"] = None if gaps is None else round(gaps, 3)
+        stats["rough"] = round(rough, 3)
+        if med is not None:
+            rgb, mask, wr, eff = rebuild_dark_stroke(rgb, mask, alpha_src)
+            if wr is not None:
+                stats["dark_stroke_rebuilt"] = round(wr, 1)
+    elif effects_only:
+        eff = mask.copy()
+    # (f) white sticker stroke
     if style_white:
         med, sd = stroke_stats(rgb, mask)
         stats["stroke_px"] = None if med is None else round(med, 1)
@@ -364,6 +516,11 @@ def clean(img, verbose=False):
             else:
                 stats["stroke_rebuild_skipped"] = changed
     out_alpha = aa_alpha(mask)
+    # effects keep their own soft/translucent alpha (never a hard cut-out edge)
+    if eff.any():
+        soft = eff & (alpha_src < 245)
+        out_alpha = np.where(soft, np.minimum(out_alpha, alpha_src), out_alpha).astype(np.uint8)
+        stats["effect_px"] = int(eff.sum())
     rgb[out_alpha == 0] = 0
     out = np.dstack([rgb, out_alpha])
     return Image.fromarray(out, "RGBA"), stats
@@ -382,11 +539,12 @@ def check(img):
     mask = alpha >= 128
     dist_to_edge = np.minimum(ndi.distance_transform_edt(mask), ndi.distance_transform_edt(~mask))
     semi = (alpha >= 10) & (alpha <= 245)
-    far_fringe = int((semi & (dist_to_edge > 2)).sum())
+    glowing = (sat(a[..., :3]) > 60) | (lum(a[..., :3]) > 235)   # effect glow, allowed to be soft
+    far_fringe = int((semi & ~glowing & (dist_to_edge > 2)).sum())
     border = int(alpha[:BORDER].sum() + alpha[-BORDER:].sum() + alpha[:, :BORDER].sum() + alpha[:, -BORDER:].sum() > 0)
     # light fringe outside a dark outline: light, low-sat, semi-transparent
     L, S = lum(a[..., :3]), sat(a[..., :3])
-    gray_fringe = int((semi & (L > 110) & (S < 40) & (not detect_white_stroke(a[..., :3], alpha))).sum())
+    gray_fringe = int((semi & (L > 110) & (L < 230) & (S < 40) & (not detect_white_stroke(a[..., :3], alpha))).sum())
     m = {"specks": specks, "fragments": fragments, "far_fringe": far_fringe,
          "border_px": border, "gray_fringe": gray_fringe}
     stroke_std = None
@@ -406,6 +564,17 @@ def check(img):
         fails.append("gray_fringe")
     if stroke_std is not None and stroke_std > MAX_STROKE_STD:
         fails.append("stroke_width")
+    if not detect_white_stroke(a[..., :3], alpha):
+        med, gaps = dark_band_width(a[..., :3], mask)
+        rough = roughness(mask)
+        m["rough"] = round(rough, 3)
+        if med is not None:
+            m["dark_stroke_px"] = round(med, 1)
+            m["dark_stroke_gaps"] = round(gaps, 3)
+            if gaps > MAX_DARK_GAPS:
+                fails.append("dark_stroke")
+        if rough > MAX_ROUGH:
+            fails.append("rough_outline")
     m["fails"] = fails
     return not fails, m
 

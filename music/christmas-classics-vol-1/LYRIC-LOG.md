@@ -1,5 +1,7 @@
 # Christmas Classics, Vol. 1: song-of-the-day log
 
+> **READ FIRST (Aaron, Dec 20 2026): `BOOM-SQUAD-RULES.md` at the repo root.** Rule 1: sung lyrics only from the DistroKid albums (Christmas Classics Vol. 1, Power Power Up, Lullaby Songs Vol. 1); every other track instrumental only (`music/instrumentals/`). Rule 2: one smooth, solid, clean black outline on every sprite, no outline or glow halo on effects (shields, glows, bursts); load art only with `bsb-sprite-refs/tools/sprite_layer.py`, QA with `bsb-sprite-refs/tools/qa_zoom.py` before scheduling.
+
 One song a day, all posting the day after the run (America/Chicago). Order: 01 Joy to the World, 02 Go Tell It on the Mountain, 03 Deck the Halls, 04 Hark the Herald Angels Sing, 05 Jingle Bells, 06 Angels We Have Heard on High, 07 O Come All Ye Faithful, 08 Silent Night.
 Files: `Lyric Videos/Christmas Classics Vol 1/<Song>/`. Engine: `Lyric Videos/Christmas Classics Vol 1/_engine/` (render.py full 16:9, vreel.py vertical reel, pin.py Pinterest card, thumb.py).
 Pinterest board "Boom Squad Songs": 236579855364965505 (created 2026-12-17). YouTube playlists: Boom Squad Songs (Lyric Videos) PLP1-zk2tsakA, Boom Squad Music PLWheVZqKkRbw, Boom Squad Christmas PLKHptLEESJqU.

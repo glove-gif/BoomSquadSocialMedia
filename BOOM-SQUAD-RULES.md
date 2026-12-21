@@ -1,0 +1,36 @@
+# Boom Squad rules (read before making ANY Boom Squad reel, video, short, post or pin)
+
+Every scheduled task and every engine in this repo follows these rules. They sit on top of `STYLE-NOTES.md` (art rules) and `SCHEDULE.md` (posting plan). If a task prompt, playbook or older note disagrees, these rules win.
+
+## Rule 1: music with sung lyrics (Aaron, Dec 20 2026)
+
+> "only the BOOM SQUAD album songs that we've got from that are on distro kid are allowed to have lyrics in them. The other ones that I've uploaded previously before the distro kid albums those all need to be instrumentals only"
+
+- Music WITH SUNG LYRICS is allowed ONLY from the DistroKid albums:
+  - Christmas Classics Vol. 1: `music/christmas-classics-vol-1/`
+  - Power Power Up: `music/album-power-power-up/`
+  - Lullaby Songs Vol. 1 (when its files are in the repo)
+- Every other Boom Squad track must be INSTRUMENTAL ONLY: the older uploads made before the DistroKid albums (theme songs, rap tracks, Suno demos and alternate takes, background beds, anything else). If a track has singing or rap, it is not used, even for 2 seconds.
+- Approved instrumentals live in `music/instrumentals/`. `music/instrumentals/README.md` lists every track as LYRICS OK (album) or INSTRUMENTAL ONLY, and which files are safe to use as they are.
+- If only a vocal version of a non-album song exists, make an instrumental (ElevenLabs stem separation when the workspace offers it; check `creative_get_flow_node_types` and estimate first, max 1,500 credits) or use a different instrumental track. As of Dec 20 2026 the ElevenLabs workspace offers only Voice Isolator (keeps the voice), not instrumental stems, so use a track from `music/instrumentals/`.
+- Character voice lines (the official ElevenLabs Boom Squad voices in `STYLE-NOTES.md`) are fine: this rule is about sung music.
+- Check before scheduling: transcribe the final mix (`python3 bsb-sprite-refs/tools/vox_check.py FILE`); any sung words in a non-album track = rebuild with an instrumental.
+
+## Rule 2: clean outlines (Aaron, Dec 20 2026)
+
+> "the black stroke around scout is really sketchy and messy" and "for some reason there's an outline around the blue things that blast captain is shielding up in front of him"
+
+- Every sprite has ONE smooth, solid, clean black outline. No sketchy, broken, jagged, doubled or speckled strokes.
+- Never add a stroke, outline, glow halo or drop-shadow ring around effects or props (energy shields, glows, bursts, sparks, beams, smoke, rocket fire). Outlines come only from the sprite art itself; effects get none.
+- Never add your own stroke/dilate/"sticker" pass to any layer. Load and place art only through `bsb-sprite-refs/tools/sprite_layer.py` (PIL engines: `load_character`, `load_effect`, `place`; canvas/HTML engines: run `python3 bsb-sprite-refs/tools/sprite_layer.py prep IN OUT` first and draw with `drawImage` only: no `shadowBlur`, strokes, glow passes or CSS `drop-shadow` on sprites or effects).
+- Use the original hi-res sprites from Drive "BSB Sprites" (id `1wxgzf_E02G6j_l9qsnkiYZTEtLh6oKFi`; never `_old-versions` or `_not-in-icloud`). Never upscale a small sprite more than 10% (`sprite_layer` refuses); resize with premultiplied alpha (no dark fringe).
+- `clean_sprite.py` now rebuilds a broken black outline as one uniform stroke, removes any outline hugging an effect and keeps effects' soft alpha. Its checker FAILS sketchy strokes (`dark_stroke`) and jagged silhouettes (`rough_outline`).
+- QA before scheduling: `python3 bsb-sprite-refs/tools/qa_zoom.py FILE OUT_DIR` (frames every 0.5 s, 3x zooms of every outline-heavy area). Look at `summary.png` and the zoom sheets. Any messy outline or outlined effect = fix and re-render. A sketch score above about 2.0 on a frame usually means speckled outlines; look at it.
+
+## Why (cause found Dec 20 2026)
+
+The Dec 9 "Vylex broke the Christmas countdown" reel (posted Dec 20) was built by a one-off in-session engine. Its sprites came from small game frames that were blown up, scaled with plain (not premultiplied) RGBA resampling, and given an extra black stroke on every layer, so Scout's outline turned lumpy and speckled and the hex shield and rocket bursts got outlines. The art cleaner only rebuilt white strokes, so the source art's broken black strokes passed. All of that is fixed in the shared tools above; engines made in a session must use them.
+
+## Not covered here
+
+Heroes of the Bible book posts still need Aaron's approval before scheduling (STYLE-NOTES.md).

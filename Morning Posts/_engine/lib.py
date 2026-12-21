@@ -8,6 +8,11 @@ F_FRED4 = '/tmp/fnt/fredoka400.ttf'
 LOGO = '/home/claude/boomsquadsocialmedia/bsb-comic-assets/BSB00-v2/bsbv1-logo-tbs-only.png'
 
 
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', '..', 'bsb-sprite-refs', 'tools'))
+from clean_sprite import clean as _bsb_clean  # noqa: E402  (Dec 20 2026 outline fix)
+
+
 def font(path, size):
     return ImageFont.truetype(path, size)
 
@@ -36,13 +41,25 @@ def clean_sprite(path, min_area=400, strip_border=False):
             keep[lab == i] = 1
     a[..., 3] = a[..., 3] * keep
     im = Image.fromarray(a)
+    # Dec 20 2026 (Aaron: Scout's outline "sketchy and messy"): every sprite
+    # gets ONE smooth, solid black outline from the shared cleaner; effects
+    # inside the sprite (shields, glows, bursts) get no outline. Never add a
+    # stroke, glow or dilate pass on top of this in a post script.
+    im, _ = _bsb_clean(im)
     return im.crop(im.getbbox())
 
 
 def fit(im, h=None, w=None):
+    """Premultiplied-alpha resize (no dark fringe). Sprites are never blown up more than 10%."""
     if h:
-        return im.resize((int(im.width * h / im.height), h), Image.LANCZOS)
-    return im.resize((w, int(im.height * w / im.width)), Image.LANCZOS)
+        size = (int(im.width * h / im.height), h)
+    else:
+        size = (w, int(im.height * w / im.width))
+    if im.mode == 'RGBA':
+        if size[1] > im.height * 1.10:
+            raise ValueError(f'sprite upscaled {size[1] / im.height:.2f}x: use the hi-res original from Drive BSB Sprites')
+        return im.convert('RGBa').resize(size, Image.LANCZOS).convert('RGBA')
+    return im.resize(size, Image.LANCZOS)
 
 
 def logo(width):

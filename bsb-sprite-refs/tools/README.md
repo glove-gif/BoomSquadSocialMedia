@@ -9,6 +9,9 @@ Made Dec 12 2026 after Aaron's Dec 11 report (stray lines beside sprites, noisy 
 | `speech_bubble.py` | Bubble renderer for PIL/Python engines (hero reels, posts). |
 | `speech_bubble.js` | Bubble renderer for the HTML/canvas engine (60 s reels). |
 | `speech_bubble_audit.md` | Audit of every reel and post from Nov 12 to Dec 11 2026. |
+| `sprite_layer.py` | Dec 20 2026: the ONLY way engines load and place art (`load_character`, `load_effect`, `place`, `prep` for canvas engines). Never adds a stroke, refuses >10% upscales, premultiplied resize. |
+| `qa_zoom.py` | Dec 20 2026: frames every 0.5 s + 3x zoom sheets of every outline-heavy area (`summary.png` first). Run before scheduling any reel/post. |
+| `vox_check.py` | Dec 20 2026: does a track or finished reel have sung words? (Rule 1: lyrics only from the DistroKid albums.) |
 
 ## Sprites
 
@@ -22,6 +25,8 @@ python3 bsb-sprite-refs/tools/clean_sprite.py --check OUT.png     # exit 0 PASS,
 ```
 
 Open the QA sheet (mid-blue and black backgrounds, 3x edge zooms) and look at it. A FAIL sprite is not used.
+
+Dec 20 2026 additions: rebuilds a sketchy/broken/speckled BLACK outline as one smooth, solid, uniform stroke; detects effects (energy shields, glows, bursts) and strips any outline hugging them, keeping their soft alpha; `clean(img, effects_only=True)` for pure effect layers. New checker fails: `dark_stroke` (gaps in the outer black stroke) and `rough_outline` (jagged silhouette).
 
 What it does: clears the 8 px crop border (keeping art that really reaches the edge), removes leftover key colour that is connected to the background (never magenta costume parts like Vylex's), keeps the largest piece plus pieces over 2% of it, deletes thin slivers hanging off the body, smooths the silhouette and re-applies 1-2 px anti-aliasing only on the true edge, recolours the fringe band from solid interior colour (removes gray/white/green halos), despeckles the dark outline, and rebuilds the white sticker stroke as one uniform stroke only when the existing one is noisy (never stacks a second stroke). Sprite sheets (whole grids) are skipped.
 

@@ -1,5 +1,7 @@
 # Boom Squad Style Notes
 
+> **READ FIRST (Aaron, Dec 20 2026): `BOOM-SQUAD-RULES.md` at the repo root.** Rule 1: sung lyrics only from the DistroKid albums (Christmas Classics Vol. 1, Power Power Up, Lullaby Songs Vol. 1); every other track instrumental only (`music/instrumentals/`). Rule 2: one smooth, solid, clean black outline on every sprite, no outline or glow halo on effects (shields, glows, bursts); load art only with `bsb-sprite-refs/tools/sprite_layer.py`, QA with `bsb-sprite-refs/tools/qa_zoom.py` before scheduling.
+
 Art rules for every Boom Squad and BSB graphic, reel, video, thumbnail and pin.
 
 ## Groups and overlap (Aaron, Dec 17 2026)
@@ -67,3 +69,12 @@ Rules:
 - Credits: at most about 1,500 ElevenLabs credits per run for voices; reuse a line's audio when a line repeats; if remaining credits would fall below 15,000, skip voices and say so.
 - Heroes of the Bible book posts still need Aaron's approval before scheduling.
 - Sample: Samples/voiced-sample-2026-12-20.mp4 (Christmas Bell Rescue reel with a Gavel line and a Scout line).
+
+## Clean outlines and instrumental music (Aaron, Dec 20 2026)
+
+> "the black stroke around scout is really sketchy and messy ... there's an outline around the blue things that blast captain is shielding up in front of him" / "only the BOOM SQUAD album songs that we've got from that are on distro kid are allowed to have lyrics in them"
+
+- Every sprite: ONE smooth, solid, clean black outline. Effects and props (energy shields, glows, bursts, sparks, beams, smoke) never get a stroke, outline or glow halo.
+- Art goes through `bsb-sprite-refs/tools/sprite_layer.py` (no engine adds its own stroke); QA with `bsb-sprite-refs/tools/qa_zoom.py` at 3x before scheduling.
+- Music with singing only from the DistroKid albums; everything else instrumental (`music/instrumentals/README.md`).
+- Full text: `BOOM-SQUAD-RULES.md`.

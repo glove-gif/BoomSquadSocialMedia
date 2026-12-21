@@ -37,7 +37,7 @@ def sprite(hero, kid_h):
         im = Image.open(f"{SP}/{POSE[hero]}.png").convert("RGBA")
         im = im.crop(im.getbbox())
         th = int(kid_h * HEIGHT_FACTOR[hero])
-        _spr[k] = im.resize((int(im.width * th / im.height), th), Image.LANCZOS)
+        _spr[k] = im.convert("RGBa").resize((int(im.width * th / im.height), th), Image.LANCZOS).convert("RGBA")  # premultiplied: no dark fringe
     return _spr[k]
 
 def paste_sprite(img, hero, kid_h, cx, bottom, alpha=1.0):

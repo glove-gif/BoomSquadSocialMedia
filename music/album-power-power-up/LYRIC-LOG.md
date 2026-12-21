@@ -1,5 +1,7 @@
 # Power Power Up: weekly lyric video log
 
+> **READ FIRST (Aaron, Dec 20 2026): `BOOM-SQUAD-RULES.md` at the repo root.** Rule 1: sung lyrics only from the DistroKid albums (Christmas Classics Vol. 1, Power Power Up, Lullaby Songs Vol. 1); every other track instrumental only (`music/instrumentals/`). Rule 2: one smooth, solid, clean black outline on every sprite, no outline or glow halo on effects (shields, glows, bursts); load art only with `bsb-sprite-refs/tools/sprite_layer.py`, QA with `bsb-sprite-refs/tools/qa_zoom.py` before scheduling.
+
 Order: 01, 03, 02, 05, 04, 07, 06, 08, then a full-album playlist promo (final run).
 Files live in `Lyric Videos/<Song>/`. Engine: `Lyric Videos/_engine/`. YouTube playlist "Boom Squad Songs (Lyric Videos)": PLP1-zk2tsakA (created 2026-12-14).
 

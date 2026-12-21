@@ -29,7 +29,8 @@ def sprite(fn, h):
     im = Image.open(SPR + fn).convert("RGBA")
     im = im.crop(im.getbbox())
     w = int(im.width * h / im.height)
-    return im.resize((w, h), Image.LANCZOS)
+    # premultiplied resize: no dark fringe on the outline (Dec 20 2026 outline fix)
+    return im.convert("RGBa").resize((w, h), Image.LANCZOS).convert("RGBA")
 
 @functools.lru_cache(None)
 def logo(w):
