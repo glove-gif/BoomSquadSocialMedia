@@ -41,3 +41,6 @@ Heroes of the Bible book posts still need Aaron's approval before scheduling (ST
 
 ## Rule 3: Sprites move to the beat (Aaron, Dec 21 2026)
 In song/lyric reels and lyric videos, never hold one still sprite for a whole section. Cycle through several frames of the SAME character (e.g. dance-bebot-0/1/2/3, base, atk, air) and swap pose on the beat (every beat or every 2 beats at the song's BPM), with a small bounce/squash on each beat, so the heroes look like they are dancing with the music. Same outline/height rules apply to every frame.
+
+## Rule 4: Voices (Aaron, Dec 22 2026)
+Aaron likes the ElevenLabs character voices (see Samples/voiced-sample-2026-12-20.mp4). Add character voices to Boom Squad reels going forward. Characters can talk throughout the reel, not just a line or two. Keep lines kid-friendly, never invent Scripture, and keep music under the voices (Rule 1 still applies to any sung lyrics).
