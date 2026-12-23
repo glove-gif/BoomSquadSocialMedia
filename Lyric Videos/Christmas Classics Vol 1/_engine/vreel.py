@@ -52,6 +52,12 @@ REELS["08"] = dict(t0=51.0, t1=86.0, song_end=82.7,
    scenes=[(0, "snow"), (76.2, "star")],
    singers=[(51.5, 63.5, ["scout", "ratchet"]), (63.9, 75.6, ["gavel", "buster"]),
             (76.3, 82.7, ["ratchet", "scout", "blastcaptain", "gavel", "buster"])])
+REELS["02"] = dict(t0=21.9, t1=51.2, song_end=46.95,
+   hook=["HEROES TAKE TURNS!", "GO TELL IT WITH US!"],
+   scenes=[(0, "star"), (36.6, "lights")],
+   singers=[(22.55, 24.85, ["scout"]), (24.85, 27.35, ["gavel"]), (27.35, 29.36, ["ratchet"]), (29.36, 32.1, ["buster"]),
+            (32.1, 36.85, ["blastcaptain"]),
+            (36.9, 46.95, ["ratchet", "scout", "blastcaptain", "gavel", "buster"])])
 NAMES = {"buster": "BUSTER", "scout": "SCOUT", "gavel": "GAVEL", "ratchet": "RATCHET", "blastcaptain": "BLAST CAPTAIN"}
 FEET = 1470
 
@@ -68,6 +74,7 @@ class Reel:
         L = [l for l in L if l["start"] >= self.c["t0"] + 0.3 and l["end"] <= self.c["song_end"] + 0.3]
         self.ly = R.Lyrics(L, size=100, maxw=900, cy=720); self.ly.prev_max = 880
         self.total = self.c["t1"] - self.c["t0"]
+        R.set_beats(key)
 
     def scene_at(self, st):
         cur, ts = self.c["scenes"][0][1], 0; prev = None
@@ -145,7 +152,7 @@ class Reel:
             p = Image.new("RGBA", (pw, ph), (0, 0, 0, 0))
             ImageDraw.Draw(p).rounded_rectangle((4, 4, pw - 4, ph - 4), radius=40, fill=(20, 140, 60, 235), outline=(255, 255, 255, 255), width=6)
             p.alpha_composite(lb, ((pw - lb.width) // 2, 6)); p.alpha_composite(t, ((pw - t.width) // 2, lb.height - 4))
-            pin = R.ease_back((st - a) / 0.3); pul = 1 + 0.04 * math.sin((st - a) * 2 * math.pi * 2.1)
+            pin = R.ease_back((st - a) / 0.3); pul = 1.0
             out = min(1, max(0, (b - st) / 0.15))
             R.paste_c(im, R.scaled(p, max(0.02, pin * pul)), W / 2, 450, alpha=out)
 
@@ -158,8 +165,8 @@ class Reel:
             for i, (nm, x) in enumerate(zip(names, xs)):
                 pin = R.ease_back((st - a - i * 0.1) / 0.45); pout = R.ease(min(1, max(0, (st - b) / 0.35)))
                 if pin <= 0: continue
-                sp = R.sprite(nm, h)
-                bob = abs(math.sin((st - a) * 2 * math.pi * 0.9 + i)) * 12
+                sp = R.dance_sprite(nm, h, st, i) if R.BEATS else R.sprite(nm, h)
+                bob = abs(math.sin((st - a) * 2 * math.pi * 0.9 + i)) * 12 if not R.BEATS else 0
                 y = FEET - sp.height / 2 + 24 - bob + (1 - pin) * 500 + pout * 600
                 R.paste_c(im, sp, x, y)
                 if n <= 2:

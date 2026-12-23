@@ -10,7 +10,7 @@ LINES = {"01": ["JOY TO", "THE WORLD"], "02": ["GO TELL IT", "ON THE", "MOUNTAIN
          "07": ["O COME,", "ALL YE", "FAITHFUL"], "08": ["SILENT", "NIGHT"]}
 
 def make(key, out):
-    bg = R.scene_frame(BG[key], 3.0).resize((TW, TH), R.Image.LANCZOS)
+    bg = R.scene_frame(BG[key], 3.0).resize((1344, 756), R.Image.LANCZOS).crop((32, 0, 32 + TW, TH))
     # darken left side a touch for contrast
     ov = Image.new("RGBA", (TW, TH), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     for x in range(0, 820, 4): d.rectangle((x, 0, x + 4, TH), fill=(0, 0, 20, int(110 * (1 - x / 820))))

@@ -24,7 +24,7 @@ Baboom on the rooftop, Gavel on the drum!
 @49.7
 Scout's got the message the Savior has come!
 @52.2
-BeBot beeps it in 100 languages!
+# 0:52.6 "BeBot beeps it in 100 languages!" held off screen until Aaron confirms the name (sung like "Be-Be-Bop")
 Good news for everyone, no one is left out of this!
 Born, born in a little manger,
 the King came humble and small.
