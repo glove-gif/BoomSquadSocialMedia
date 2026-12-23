@@ -49,6 +49,12 @@ V.REELS["08"] = dict(t0=34.9, t1=56.8, song_end=53.2, guess=["CAMPFIRE", "HEROES
    singers=[(39.4, 45.7, ["scout", "buster"]), (45.8, 50.6, ["gavel", "ratchet"]),
             (50.7, 53.1, ["ratchet", "scout", "blastcaptain", "gavel", "buster"])])
 
+V.REELS["03"] = dict(t0=32.4, t1=61.4, song_end=57.4,
+   hook=["SING-ALONG TIME!", "SING THE CHORUS WITH US!"], hook_y=360,
+   scenes=[(0, "city"), (37.6, "rays"), (47.6, "halftone")],
+   singers=[(32.5, 37.5, ["blastcaptain"]), (37.7, 47.3, ["scout", "buster"]),
+            (47.7, 57.3, ["ratchet", "scout", "blastcaptain", "gavel", "buster"])])
+
 _orig = V.Reel.song_frame
 def song_frame(self, st):
     im = _orig(self, st)

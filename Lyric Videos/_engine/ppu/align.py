@@ -1,5 +1,5 @@
 import json, re, sys
-ALIAS={'bebot':{'beep','bebop','bebob','bot','bbot'},'baboms':{'babons','babon'},'sun':{'son'},'risen':{'risn'},'100':{'100'},'baboom':{'baboom','bye','baboons','baboon','baboms'},'gavels':{'gambles','gables'},'bebots':{'bebots'},'board':{'boy'},'gavel':{'gabble','scabble','gable','gamble'}}
+ALIAS={'bebot':{'beep','bebop','bebob','bot','bbot'},'baboms':{'babons','babon'},'sun':{'son'},'risen':{'risn'},'100':{'100'},'baboom':{'baboom','bye','baboons','baboon','baboms','bababoom','bbom'},'gavels':{'gambles','gables','gable'},'bebots':{'bebots'},'board':{'boy'},'gavel':{'gabble','scabble','gable','gamble'}}
 def norm(w):
     w=w.lower().replace("'","").replace('’','')
     w=re.sub(r'[^a-z0-9]','',w)
