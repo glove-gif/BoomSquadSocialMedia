@@ -44,3 +44,12 @@ In song/lyric reels and lyric videos, never hold one still sprite for a whole se
 
 ## Rule 4: Voices (Aaron, Dec 22 2026)
 Aaron likes the ElevenLabs character voices (see Samples/voiced-sample-2026-12-20.mp4). Add character voices to Boom Squad reels going forward. Characters can talk throughout the reel, not just a line or two. Keep lines kid-friendly, never invent Scripture, and keep music under the voices (Rule 1 still applies to any sung lyrics).
+
+## Rule 5: YouTube growth reset (Aaron, Dec 23 2026)
+Data on Dec 23: 84 videos, 3 subscribers, 1,573 total views. Since the Shorts were marked Made for Kids (Nov 29), the 21-second rescue Shorts get 0-1 views each (before: 10-29). Lyric videos are the only thing working (Joy to the World 163, Power Power Up 67, Hark 45). Average view is 16 s on 21 s Shorts.
+- Keep cartoons Made for Kids. They are made for children, and the law (COPPA) requires the label. Never mark kids content "not for kids" to get reach.
+- YouTube focus = music: one lyric video or sing-along a day, and long compilations (10-30 min "Christmas Songs for Kids", "Power Power Up full album", "Lullabies for bedtime") made from the songs we have. Long, replayable music is how kids channels grow (Listener Kids model).
+- Rescue cartoon Shorts on YouTube: at most 3 a week (they still post daily on IG/FB/TikTok). Make them 30-45 s with character voices, a new beat in every 2-3 s, a 2-part or 3-part series when possible, and a different length each time (not the same 21 s template).
+- Every long video gets a custom thumbnail: one hero face big, 2-4 words, bright colors.
+- Put every new video into the right existing playlist (Boom Squad Christmas, Boom Squad Music, Songs (Lyric Videos), Full Episodes, Vylex Attacks).
+- Variety on all Boom Squad channels: one carousel a week for parents (devotional prompt, "3 questions to ask your kids", coloring page), a "Which hero are you?" or "Sing the next line" interactive post weekly, and a "Send this to a parent who..." line on one post a day.
