@@ -3,7 +3,7 @@ from PIL import Image, ImageDraw
 import render as R
 
 TW, TH = 1280, 720
-CH = {"01": "blastcaptain", "02": "gavel", "03": "ratchet", "04": "scout", "05": "buster", "06": "ratchet", "07": "gavel", "08": "scout"}
+CH = {"01": "blastcaptain", "02": "gavel", "03": "ratchet", "04": "scout", "05": "buster", "06": "ratchet", "07": "buster", "08": "scout"}
 BG = {"01": "lights", "02": "tree", "03": "tree", "04": "star", "05": "lights", "06": "star", "07": "lights", "08": "star"}
 LINES = {"01": ["JOY TO", "THE WORLD"], "02": ["GO TELL IT", "ON THE", "MOUNTAIN"], "03": ["DECK", "THE HALLS"],
          "04": ["HARK! THE", "HERALD", "ANGELS SING"], "05": ["JINGLE", "BELLS"], "06": ["ANGELS WE", "HAVE HEARD", "ON HIGH"],

@@ -240,10 +240,11 @@ def scene_base(scene):
         return im
     if scene == "tree":
         im = radial((18, 110, 60), (3, 32, 18), cy=0.5)
+        # soft rolling snow drift instead of a flat white floor strip (Dec 23 2026)
+        hills(im, (196, 214, 238, 255), H - 26, 22, 5)
+        hills(im, (232, 240, 252, 255), H - 12, 14, 8)
         im.alpha_composite(tree_layer(250, 1040, 640))
         im.alpha_composite(tree_layer(1680, 1040, 560))
-        d = ImageDraw.Draw(im)
-        d.rectangle((0, 1035, W, H), fill=(240, 245, 255, 255))
         return im
     if scene == "star":
         im = vgrad((6, 8, 34), (34, 28, 78))

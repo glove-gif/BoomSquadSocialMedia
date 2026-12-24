@@ -639,53 +639,6 @@
    ]
   },
   {
-   "text": "Ratchet and BeBot, Blast Captain, shout it out!",
-   "start": 72.0,
-   "end": 74.52,
-   "words": [
-    {
-     "w": "Ratchet",
-     "start": 72.0,
-     "end": 72.52
-    },
-    {
-     "w": "and",
-     "start": 72.56,
-     "end": 72.68
-    },
-    {
-     "w": "BeBot,",
-     "start": 72.74,
-     "end": 73.04
-    },
-    {
-     "w": "Blast",
-     "start": 73.1,
-     "end": 73.26
-    },
-    {
-     "w": "Captain,",
-     "start": 73.3,
-     "end": 73.6
-    },
-    {
-     "w": "shout",
-     "start": 73.68,
-     "end": 74.1
-    },
-    {
-     "w": "it",
-     "start": 74.16,
-     "end": 74.3
-    },
-    {
-     "w": "out!",
-     "start": 74.38,
-     "end": 74.52
-    }
-   ]
-  },
-  {
    "text": "Every hero comes to bow before the King,",
    "start": 74.9,
    "end": 77.6,

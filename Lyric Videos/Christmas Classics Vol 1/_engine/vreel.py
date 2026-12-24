@@ -58,6 +58,16 @@ REELS["02"] = dict(t0=21.9, t1=51.2, song_end=46.95,
    singers=[(22.55, 24.85, ["scout"]), (24.85, 27.35, ["gavel"]), (27.35, 29.36, ["ratchet"]), (29.36, 32.1, ["buster"]),
             (32.1, 36.85, ["blastcaptain"]),
             (36.9, 46.95, ["ratchet", "scout", "blastcaptain", "gavel", "buster"])])
+REELS["07"] = dict(t0=37.6, t1=72.2, song_end=68.2,
+   hook=["LEARN THE WORDS!", "WHAT DOES ADORE MEAN?"],
+   scenes=[(0, "star"), (55.8, "lights")],
+   cues=[(41.3, 44.0, "BIG, HAPPY JOY!", "EXULTATION MEANS:"),
+         (44.5, 49.6, "EVERYONE IN HEAVEN!", "CITIZENS OF HEAVEN MEANS:"),
+         (56.0, 61.9, "LOVE AND WORSHIP JESUS!", "ADORE HIM MEANS:"),
+         (62.1, 65.5, "SING IT WITH US!", "YOUR TURN:"),
+         (65.9, 68.0, "SING IT LOUD!", "YOUR TURN:")],
+   singers=[(37.7, 41.1, ["blastcaptain"]), (41.3, 49.6, ["gavel", "scout"]), (50.6, 55.9, ["buster", "ratchet"]),
+            (56.0, 68.1, ["ratchet", "scout", "blastcaptain", "gavel", "buster"])])
 NAMES = {"buster": "BUSTER", "scout": "SCOUT", "gavel": "GAVEL", "ratchet": "RATCHET", "blastcaptain": "BLAST CAPTAIN"}
 FEET = 1470
 
