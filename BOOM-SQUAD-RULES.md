@@ -53,3 +53,10 @@ Data on Dec 23: 84 videos, 3 subscribers, 1,573 total views. Since the Shorts we
 - Every long video gets a custom thumbnail: one hero face big, 2-4 words, bright colors.
 - Put every new video into the right existing playlist (Boom Squad Christmas, Boom Squad Music, Songs (Lyric Videos), Full Episodes, Vylex Attacks).
 - Variety on all Boom Squad channels: one carousel a week for parents (devotional prompt, "3 questions to ask your kids", coloring page), a "Which hero are you?" or "Sing the next line" interactive post weekly, and a "Send this to a parent who..." line on one post a day.
+
+## Rule 6: No hard-edged effects (Aaron, Dec 26 2026)
+Impacts, explosions and glows must never be cut off by a straight, square edge. Seen in reels: Gavel's hammer-impact burst cut off flat on one side (Christmas Tree reel), and the green glow around Baboom ending in a hard rectangle (He Is Born reel).
+- Draw every effect on a canvas padded at least 25% larger than the effect (glow radius x3 for blurs) before compositing, so the blur or burst can fade out fully.
+- An impact burst must be a complete shape with all its spikes; never crop it to the sprite box or a layer edge.
+- Glows fade to fully transparent on all sides; feather any mask edges.
+- Before rendering, check preview stills of every effect frame for straight cut lines. If one shows, fix it and re-check.
