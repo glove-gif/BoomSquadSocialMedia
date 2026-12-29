@@ -60,3 +60,11 @@ Impacts, explosions and glows must never be cut off by a straight, square edge. 
 - An impact burst must be a complete shape with all its spikes; never crop it to the sprite box or a layer edge.
 - Glows fade to fully transparent on all sides; feather any mask edges.
 - Before rendering, check preview stills of every effect frame for straight cut lines. If one shows, fix it and re-check.
+
+## Rule 7: Much more voice work (Aaron, Dec 29 2026)
+ElevenLabs credits reset (~124,000). Aaron wants to hear the characters talk and speak much more than they have been.
+- Every Boom Squad story/rescue reel gets voices, with several characters talking: at least 5-8 spoken lines in a 20-45 s reel (banter, reactions, a call to action, a closing line that points to Jesus or the Bible lesson). Talking throughout is good.
+- Give each hero a personality in how they talk (Scout bold, Ratchet joking, Gavel steady leader, BeBot "beep boop" cheerful, Blast Captain heroic). Use audio tags like [excited], [laughs], [whispering].
+- Add voices to other formats too: "Meet the hero" posts (the hero introduces themself), "Which hero are you?" posts (each hero says one line), parent posts (a hero says the question), and lyric-video intros/outros (never over the singing).
+- Spoken lines show as on-screen captions or clean speech bubbles. Villains and Jesus still don't speak (see STYLE-NOTES).
+- Still send any new reel type to Aaron for approval before scheduling.

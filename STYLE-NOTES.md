@@ -66,7 +66,7 @@ Rules:
 - Duck the music under the voice (about -6 dB), keep the voice clearly on top; overall -14 LUFS.
 - Jesus never gets a generated voice (show Scripture as text instead). Villains (Vylex, No-Bots) have no official voice, so they don't speak.
 - Song lyric videos: voices only in a short intro or outro, never over the singing.
-- Credits: at most about 1,500 ElevenLabs credits per run for voices; reuse a line's audio when a line repeats; if remaining credits would fall below 15,000, skip voices and say so.
+- Credits (updated Dec 29 2026, after the reset to ~124,000): voices are a priority now. Up to about 3,000 credits per run for Boom Squad voices; reuse a line's audio when a line repeats; only skip voices if remaining credits would fall below 10,000, and say so.
 - Heroes of the Bible book posts still need Aaron's approval before scheduling.
 - Sample: Samples/voiced-sample-2026-12-20.mp4 (Christmas Bell Rescue reel with a Gavel line and a Scout line).
 
